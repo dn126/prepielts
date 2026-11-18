@@ -1,0 +1,157 @@
+{
+  "id": "mock2-cacti",
+  "title": "Surviving the Desert: The Secrets of Cacti",
+  "topic": "science",
+  "level": "B2",
+  "minutes": 20,
+  "is_mock": true,
+  "sort_order": 2,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Deserts are among the harshest environments on Earth. Rain may fall only a few times a year, daytime temperatures can be extremely high, and the dry air quickly draws moisture out of any living thing. Yet the deserts of the Americas are home to a remarkable group of plants, the cacti, which not only survive these conditions but in some cases grow to the size of trees. Their success depends on a combination of features that allow them to collect water quickly, store it for long periods and lose as little of it as possible. Not all cacti live in deserts, however: some grow in tropical forests, attached to the branches of trees."
+    },
+    {
+      "label": "B",
+      "text": "The first challenge is collecting water when it does arrive. Most cacti have roots that spread out widely just below the surface of the ground rather than growing deep into the soil. Desert rain is often light and brief, and much of it evaporates before it can soak far down, so shallow roots are well placed to absorb it. Some species can also grow fine new roots very quickly after rainfall, increasing their ability to take up water, and then allow these roots to dry out and die back when the soil becomes dry again. In this way, the plant invests in new roots only when they are useful."
+    },
+    {
+      "label": "C",
+      "text": "Once collected, the water must be stored. The thick, fleshy stem of a cactus is essentially a reservoir. Its tissue contains cells that can hold large amounts of water, and many species have folds or ribs running down the stem that allow it to expand like an accordion as it fills and to shrink as the water is used. A large cactus may therefore look noticeably fatter after a period of rain. This store allows the plant to continue living through long dry periods during which no water at all can be obtained from the soil."
+    },
+    {
+      "label": "D",
+      "text": "Perhaps the most familiar feature of cacti is their spines, which are in fact highly modified leaves. Most plants lose a great deal of water through their leaves, so replacing them with spines greatly reduces the surface area from which water can escape. The spines also have other functions. They protect the water-rich stem from thirsty animals, and in some species they are so dense that they shade the surface of the plant, keeping it slightly cooler. In a few species, spines may even help to collect moisture from mist or dew, which then drips to the ground near the roots."
+    },
+    {
+      "label": "E",
+      "text": "Without true leaves, cacti carry out photosynthesis, the process by which plants use sunlight to make food, in their green stems. This creates a difficulty. To photosynthesise, a plant must take in carbon dioxide from the air through tiny openings called stomata, but whenever these openings are open, water vapour escapes. Most plants open their stomata during the day, when sunlight is available. In the heat of the desert, this would cost a cactus a great deal of water. Yet without carbon dioxide, it cannot produce the sugars it needs to grow."
+    },
+    {
+      "label": "F",
+      "text": "Cacti solve this problem with a special form of photosynthesis. They keep their stomata closed during the hot day and open them at night, when the air is cooler and more humid, so that far less water is lost. The carbon dioxide taken in at night is stored in the form of an acid inside the cells. When the sun rises and the stomata close again, the plant releases the carbon dioxide from this store and uses the energy of sunlight to complete the process. This two-stage system is slower than ordinary photosynthesis, which is one reason why many cacti grow very slowly."
+    },
+    {
+      "label": "G",
+      "text": "Finally, the surface of a cactus is covered by a thick, waxy layer that helps to seal water in. Combined with the shape of the plant, which in many species is close to a sphere or a column, this means that a large volume of water is protected by a relatively small surface. These adaptations have been so effective that cacti are now grown in dry regions around the world. Ironically, the qualities that help them survive in the desert also make them vulnerable elsewhere: many cacti kept as houseplants die not from a lack of water but from too much of it, as their roots rot in soil that never dries out."
+    }
+  ],
+  "groups": [
+    {
+      "key": "headings",
+      "type": "headings",
+      "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+      "options": [
+        { "key": "i", "text": "The search for deep underground water" },
+        { "key": "ii", "text": "A stem that swells and shrinks" },
+        { "key": "iii", "text": "Working the night shift" },
+        { "key": "iv", "text": "Leaves transformed" },
+        { "key": "v", "text": "Animals that depend on cacti" },
+        { "key": "vi", "text": "Gathering rainfall rapidly" },
+        { "key": "vii", "text": "A protective coating and an unexpected weakness" },
+        { "key": "viii", "text": "A hidden cost of making food" }
+      ],
+      "questions": [
+        {
+          "prompt": "Paragraph B",
+          "answer": ["vi"],
+          "explanation": "Paragraph B explains how shallow, fast-growing roots absorb brief desert rain. Heading i is wrong: the roots do not grow deep.",
+          "evidence": { "paragraph": "B", "quote": "The first challenge is collecting water when it does arrive." }
+        },
+        {
+          "prompt": "Paragraph C",
+          "answer": ["ii"],
+          "explanation": "The stem stores water and expands and shrinks like an accordion.",
+          "evidence": { "paragraph": "C", "quote": "allow it to expand like an accordion as it fills and to shrink as the water is used" }
+        },
+        {
+          "prompt": "Paragraph D",
+          "answer": ["iv"],
+          "explanation": "The paragraph explains that spines are modified leaves and describes their functions.",
+          "evidence": { "paragraph": "D", "quote": "their spines, which are in fact highly modified leaves" }
+        },
+        {
+          "prompt": "Paragraph E",
+          "answer": ["viii"],
+          "explanation": "Photosynthesis (making food) requires open stomata, which costs the plant water.",
+          "evidence": { "paragraph": "E", "quote": "In the heat of the desert, this would cost a cactus a great deal of water." }
+        },
+        {
+          "prompt": "Paragraph F",
+          "answer": ["iii"],
+          "explanation": "Cacti open their stomata at night instead of during the day.",
+          "evidence": { "paragraph": "F", "quote": "They keep their stomata closed during the hot day and open them at night" }
+        },
+        {
+          "prompt": "Paragraph G",
+          "answer": ["vii"],
+          "explanation": "The paragraph describes the waxy layer and then the weakness of cacti grown as houseplants.",
+          "evidence": { "paragraph": "G", "quote": "the surface of a cactus is covered by a thick, waxy layer that helps to seal water in" }
+        }
+      ]
+    },
+    {
+      "key": "short",
+      "type": "short_answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "What do the ribs on a cactus stem allow it to do as it fills with water?",
+          "answer": ["expand"],
+          "word_limit": 2,
+          "explanation": "The folds or ribs allow the stem to expand like an accordion as it fills.",
+          "evidence": { "paragraph": "C", "quote": "allow it to expand like an accordion" }
+        },
+        {
+          "prompt": "What do spines protect the stem of a cactus from?",
+          "answer": ["thirsty animals", "animals"],
+          "word_limit": 2,
+          "explanation": "Spines protect the water-rich stem from thirsty animals.",
+          "evidence": { "paragraph": "D", "quote": "They protect the water-rich stem from thirsty animals" }
+        },
+        {
+          "prompt": "What are the tiny openings through which plants take in carbon dioxide called?",
+          "answer": ["stomata"],
+          "word_limit": 2,
+          "explanation": "Plants take in carbon dioxide through tiny openings called stomata.",
+          "evidence": { "paragraph": "E", "quote": "through tiny openings called stomata" }
+        },
+        {
+          "prompt": "In what form do cacti store the carbon dioxide they take in at night?",
+          "answer": ["an acid", "acid"],
+          "word_limit": 2,
+          "explanation": "The carbon dioxide is stored in the form of an acid inside the cells.",
+          "evidence": { "paragraph": "F", "quote": "stored in the form of an acid inside the cells" }
+        }
+      ]
+    },
+    {
+      "key": "sentences",
+      "type": "sentence_completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "In a few species, spines may help to collect moisture from mist or ___.",
+          "answer": ["dew"],
+          "word_limit": 2,
+          "explanation": "Spines may help to collect moisture from mist or dew.",
+          "evidence": { "paragraph": "D", "quote": "collect moisture from mist or dew" }
+        },
+        {
+          "prompt": "Because their form of photosynthesis is slow, many cacti grow ___.",
+          "answer": ["very slowly", "slowly"],
+          "word_limit": 2,
+          "explanation": "The two-stage system is slower than ordinary photosynthesis, which is one reason why many cacti grow very slowly.",
+          "evidence": { "paragraph": "F", "quote": "which is one reason why many cacti grow very slowly" }
+        },
+        {
+          "prompt": "Many cacti kept as houseplants die because their ___ rot in soil that stays wet.",
+          "answer": ["roots"],
+          "word_limit": 2,
+          "explanation": "Houseplant cacti often die from too much water, as their roots rot.",
+          "evidence": { "paragraph": "G", "quote": "as their roots rot in soil that never dries out" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "mock1-bicycle",
+  "title": "Two Wheels: A Short History of the Bicycle",
+  "topic": "history",
+  "level": "B1",
+  "minutes": 20,
+  "is_mock": true,
+  "sort_order": 1,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Today the bicycle seems such a simple machine that it is easy to assume it has always existed in its present form. In fact, the bicycle took most of the nineteenth century to develop, and many of the designs that came before the modern version were uncomfortable, impractical or even dangerous. The story of how it reached its familiar shape is also a story about engineering, fashion and social change. Each stage solved one problem but often created another, and progress came from many inventors in several countries rather than from a single moment of genius."
+    },
+    {
+      "label": "B",
+      "text": "The earliest ancestor of the bicycle appeared in Germany in 1817. Known as the running machine, it consisted of two wheels of equal size joined by a wooden frame, with a simple handlebar for steering. It had no pedals: riders sat on the frame and pushed themselves along the ground with their feet, rather like a child on a modern balance bike. For a short time the machine was fashionable among wealthy young men in several European cities, but it was heavy, and on the rough roads of the time it was tiring to ride. Interest soon faded."
+    },
+    {
+      "label": "C",
+      "text": "The next important step came in the 1860s in France, when pedals were attached directly to the front wheel. For the first time, riders could keep their feet off the ground for long periods. These machines were made of wood and iron and had no springs, and on cobbled streets the ride was so uncomfortable that they were nicknamed boneshakers. They also had a basic limitation. Because the pedals turned the front wheel directly, one turn of the pedals moved the machine forward by only the distance around that wheel. The only way to go faster was to pedal faster, or to make the front wheel larger."
+    },
+    {
+      "label": "D",
+      "text": "Manufacturers chose the second solution, and by the 1870s the front wheel of some models had grown enormous, while the rear wheel shrank to a fraction of its size. In Britain these machines were later called penny-farthings, after a large and a small coin of the period. They were faster and, thanks to their large wheel, smoother on rough surfaces, but they were also difficult to mount and alarmingly unstable. The rider sat high above the front wheel, and if the wheel struck a stone or a hole, he could be thrown forward over the handlebars. Riding one was therefore largely limited to athletic young men, and the bicycle remained a sporting machine rather than a means of everyday transport."
+    },
+    {
+      "label": "E",
+      "text": "The breakthrough came in the 1880s with the so-called safety bicycle. Its key feature was a chain that connected the pedals to the rear wheel. Because the chain allowed a small set of pedals to turn the wheel more than once for each turn of the pedals, the front wheel no longer needed to be large, and the two wheels could once again be of similar size. The rider sat lower, between the wheels, and could put a foot on the ground when stopping. Shortly afterwards, the air-filled rubber tyre was introduced, which made the ride far more comfortable than solid tyres had allowed. By the 1890s, the basic shape of the bicycle was almost exactly the one we know today."
+    },
+    {
+      "label": "F",
+      "text": "The result was a bicycle boom. Factories began to produce machines in large numbers, prices gradually fell, and cycling clubs appeared in towns across Europe and North America. The effect on ordinary people was considerable. Workers could live further from factories, and people in villages could reach nearby towns more easily. The bicycle was particularly significant for women, for whom it offered a new degree of independent movement. Because long skirts were impractical on a bicycle, cycling also contributed to changes in women's clothing, as lighter and shorter garments became more acceptable."
+    },
+    {
+      "label": "G",
+      "text": "In the twentieth century, as cars became affordable, the bicycle lost much of its importance in wealthy countries and came to be seen by many as a children's toy or a cheap alternative for those who could not afford a car. In recent decades, however, it has made a comeback. Concerns about traffic, pollution and health have led many cities to build cycle lanes and introduce bicycle-sharing schemes. In some places, the bicycle is once again a common way of getting to work. The machine that took a century to perfect may yet play a larger role in the century to come."
+    }
+  ],
+  "groups": [
+    {
+      "key": "tfng",
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "prompt": "The running machine was steered using a handlebar.",
+          "answer": ["TRUE"],
+          "explanation": "The running machine had a simple handlebar for steering.",
+          "evidence": { "paragraph": "B", "quote": "with a simple handlebar for steering" }
+        },
+        {
+          "prompt": "The running machine remained popular for several decades.",
+          "answer": ["FALSE"],
+          "explanation": "It was fashionable only for a short time, and interest soon faded.",
+          "evidence": { "paragraph": "B", "quote": "Interest soon faded." }
+        },
+        {
+          "prompt": "Boneshakers were made entirely of metal.",
+          "answer": ["FALSE"],
+          "explanation": "Boneshakers were made of wood and iron, not only metal.",
+          "evidence": { "paragraph": "C", "quote": "These machines were made of wood and iron and had no springs" }
+        },
+        {
+          "prompt": "Boneshakers were more expensive than running machines.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage describes the materials and comfort of boneshakers, but never compares their price.",
+          "evidence": { "paragraph": "C", "quote": "on cobbled streets the ride was so uncomfortable that they were nicknamed boneshakers" }
+        },
+        {
+          "prompt": "The name penny-farthing came from two coins.",
+          "answer": ["TRUE"],
+          "explanation": "The machines were named after a large and a small coin of the period.",
+          "evidence": { "paragraph": "D", "quote": "after a large and a small coin of the period" }
+        },
+        {
+          "prompt": "Women were not allowed to join early cycling clubs.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage mentions cycling clubs and the importance of bicycles for women, but not who could join the clubs.",
+          "evidence": { "paragraph": "F", "quote": "cycling clubs appeared in towns across Europe and North America" }
+        }
+      ]
+    },
+    {
+      "key": "summary",
+      "type": "summary_completion",
+      "instructions": "Complete the summary of paragraph E below. Choose ONE WORD ONLY from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "The safety bicycle used a ___ to connect the pedals to the rear wheel.",
+          "answer": ["chain"],
+          "word_limit": 1,
+          "explanation": "The key feature of the safety bicycle was a chain connecting the pedals to the rear wheel.",
+          "evidence": { "paragraph": "E", "quote": "a chain that connected the pedals to the rear wheel" }
+        },
+        {
+          "prompt": "As a result, the front wheel no longer needed to be ___.",
+          "answer": ["large"],
+          "word_limit": 1,
+          "explanation": "Because the chain multiplied each turn of the pedals, a large front wheel was no longer necessary.",
+          "evidence": { "paragraph": "E", "quote": "the front wheel no longer needed to be large" }
+        },
+        {
+          "prompt": "Because the rider sat lower, he or she could put a ___ on the ground when stopping.",
+          "answer": ["foot"],
+          "word_limit": 1,
+          "explanation": "The rider sat between the wheels and could put a foot on the ground.",
+          "evidence": { "paragraph": "E", "quote": "could put a foot on the ground when stopping" }
+        },
+        {
+          "prompt": "Soon after, air-filled rubber ___ made riding far more comfortable.",
+          "answer": ["tyres", "tyre"],
+          "word_limit": 1,
+          "explanation": "The air-filled rubber tyre made the ride far more comfortable than solid tyres.",
+          "evidence": { "paragraph": "E", "quote": "the air-filled rubber tyre was introduced, which made the ride far more comfortable" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-wheel",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "to make the machine easier to get on" },
+        { "key": "B", "text": "to make the machine go faster" },
+        { "key": "C", "text": "to allow riders to carry luggage" },
+        { "key": "D", "text": "to reduce the cost of production" }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did manufacturers make the front wheel much larger in the 1870s?",
+          "answer": ["B"],
+          "explanation": "A larger front wheel was one of the two ways to go faster (paragraph C), and manufacturers chose it. In fact, it made the machine harder to mount.",
+          "evidence": { "paragraph": "D", "quote": "Manufacturers chose the second solution" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-riders",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "women" },
+        { "key": "B", "text": "children" },
+        { "key": "C", "text": "athletic young men" },
+        { "key": "D", "text": "factory workers" }
+      ],
+      "questions": [
+        {
+          "prompt": "According to paragraph D, who mainly rode penny-farthings?",
+          "answer": ["C"],
+          "explanation": "Because they were difficult and dangerous, riding them was largely limited to athletic young men.",
+          "evidence": { "paragraph": "D", "quote": "Riding one was therefore largely limited to athletic young men" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-main-idea",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "Cars are more practical than bicycles." },
+        { "key": "B", "text": "The bicycle has become popular again after a period of decline." },
+        { "key": "C", "text": "Bicycle-sharing schemes have failed in many cities." },
+        { "key": "D", "text": "Children no longer ride bicycles." }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the main idea of paragraph G?",
+          "answer": ["B"],
+          "explanation": "The bicycle lost importance in the twentieth century but has made a comeback in recent decades.",
+          "evidence": { "paragraph": "G", "quote": "In recent decades, however, it has made a comeback." }
+        }
+      ]
+    }
+  ]
+}

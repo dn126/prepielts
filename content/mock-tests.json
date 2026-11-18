@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "id": "mock-reading-1",
+    "title": "Academic Reading Test 1",
+    "passage_ids": ["mock1-bicycle", "mock2-cacti", "mock3-boredom"],
+    "minutes": 60
+  }
+]

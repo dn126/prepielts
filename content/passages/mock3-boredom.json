@@ -1,0 +1,184 @@
+{
+  "id": "mock3-boredom",
+  "title": "In Praise of Boredom",
+  "topic": "psychology",
+  "level": "C1",
+  "minutes": 20,
+  "is_mock": true,
+  "sort_order": 3,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Few experiences are as universally disliked as boredom. We describe it as something to be relieved, killed or escaped, and a whole industry of entertainment exists, in part, to make sure we never have to feel it. For most of history, boredom was simply an occasional discomfort. Today, with a smartphone in almost every pocket, it has become something that many people can avoid almost entirely: any empty moment, whether in a queue, on a bus or during an advertisement break, can instantly be filled. I want to suggest that this is not the unqualified benefit it appears to be, and that boredom, unpleasant as it is, deserves a better reputation."
+    },
+    {
+      "label": "B",
+      "text": "It helps first to be clear about what boredom is. Psychologists generally describe it not as having nothing to do but as a state in which a person wants to be engaged in something satisfying and cannot find a way to do so. Seen in this light, boredom resembles hunger or pain: an uncomfortable signal that something in our situation needs to change. Just as pain warns us to move a hand away from a hot surface, boredom pushes us to abandon an activity that is no longer rewarding and to look for one that is. A person who never felt bored might, in this sense, be as poorly equipped as one who never felt pain."
+    },
+    {
+      "label": "C",
+      "text": "There is also some evidence that boredom can encourage creative thinking. In several small experiments, participants who first completed a deliberately dull task, such as copying numbers from a telephone directory, later produced more varied ideas in a creativity test than participants who had not been bored. One possible explanation is that when the outside world offers little stimulation, the mind turns inward and begins to wander, making unexpected connections between ideas. These studies are limited, and their results should not be exaggerated. Nevertheless, they are consistent with the experience of many writers and scientists who say that their best ideas came to them not at their desks but while walking, showering or staring out of a window."
+    },
+    {
+      "label": "D",
+      "text": "Critics of this view point out that boredom also has a darker side. Chronic boredom has been associated with a range of problems, from overeating to risky behaviour, and people who are frequently bored at work tend to be less satisfied with their jobs. These findings are real, but I believe they describe a different situation. The harm seems to come from boredom that is constant and inescapable, as in a repetitive job with no prospect of change, rather than from the brief, ordinary moments of having nothing to do that are now so rarely experienced. To argue that occasional boredom is valuable is not to argue that people should be trapped in tedious circumstances."
+    },
+    {
+      "label": "E",
+      "text": "What concerns me more is the effect of constantly filling every gap. When a moment of boredom is immediately relieved by checking a phone, the uncomfortable signal never has a chance to do its work. We do not ask ourselves why we are restless or what we would rather be doing; we simply reach for the nearest distraction. Over time, this habit may make it harder to tolerate even short periods without stimulation. Some teachers report that pupils find it increasingly difficult to stay with a problem they cannot solve at once, although it is hard to know how far technology is responsible for this."
+    },
+    {
+      "label": "F",
+      "text": "Children are a particular focus of the debate. Many parents feel under pressure to fill their children's free time with organised activities and screens, partly because a bored child can be demanding company. Yet periods of unstructured time may be precisely when children learn to entertain themselves, invent games and discover what genuinely interests them. A child who is never allowed to be bored may have fewer opportunities to develop these skills. This does not mean that parents should withhold activities, but it may mean resisting the urge to provide a solution the moment a child complains."
+    },
+    {
+      "label": "G",
+      "text": "None of this is an argument against technology, which has enriched our lives in countless ways. It is, rather, an argument for occasionally leaving the phone in a pocket and allowing an empty moment to remain empty. Boredom is uncomfortable, and it is meant to be. But if we listen to it rather than silencing it, it may tell us something useful about what we want, and give our minds the space to find it."
+    }
+  ],
+  "groups": [
+    {
+      "key": "ynng",
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "questions": [
+        {
+          "prompt": "Being able to avoid boredom almost completely is an entirely positive development.",
+          "answer": ["NO"],
+          "explanation": "The writer says this is not the unqualified benefit it appears to be.",
+          "evidence": { "paragraph": "A", "quote": "this is not the unqualified benefit it appears to be" }
+        },
+        {
+          "prompt": "Boredom performs a function similar to that of pain.",
+          "answer": ["YES"],
+          "explanation": "The writer compares boredom to hunger or pain: an uncomfortable signal that something needs to change.",
+          "evidence": { "paragraph": "B", "quote": "boredom resembles hunger or pain: an uncomfortable signal that something in our situation needs to change" }
+        },
+        {
+          "prompt": "The creativity experiments prove that boredom makes people more creative.",
+          "answer": ["NO"],
+          "explanation": "The writer warns that the studies are limited and their results should not be exaggerated.",
+          "evidence": { "paragraph": "C", "quote": "These studies are limited, and their results should not be exaggerated." }
+        },
+        {
+          "prompt": "People in repetitive jobs should receive higher pay than other workers.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The writer mentions repetitive jobs as an example of harmful boredom, but says nothing about pay.",
+          "evidence": { "paragraph": "D", "quote": "as in a repetitive job with no prospect of change" }
+        },
+        {
+          "prompt": "Technology has improved people's lives.",
+          "answer": ["YES"],
+          "explanation": "The writer states that technology has enriched our lives in countless ways.",
+          "evidence": { "paragraph": "G", "quote": "technology, which has enriched our lives in countless ways" }
+        }
+      ]
+    },
+    {
+      "key": "matching-info",
+      "type": "matching",
+      "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" }
+      ],
+      "questions": [
+        {
+          "prompt": "a description of a task that was designed to be uninteresting",
+          "answer": ["C"],
+          "explanation": "Participants first completed a deliberately dull task, such as copying numbers from a telephone directory.",
+          "evidence": { "paragraph": "C", "quote": "participants who first completed a deliberately dull task" }
+        },
+        {
+          "prompt": "a reason why parents may prevent their children from becoming bored",
+          "answer": ["F"],
+          "explanation": "Parents fill children's time partly because a bored child can be demanding company.",
+          "evidence": { "paragraph": "F", "quote": "partly because a bored child can be demanding company" }
+        },
+        {
+          "prompt": "examples of situations in which an empty moment can be filled",
+          "answer": ["A"],
+          "explanation": "Paragraph A lists a queue, a bus and an advertisement break.",
+          "evidence": { "paragraph": "A", "quote": "whether in a queue, on a bus or during an advertisement break" }
+        },
+        {
+          "prompt": "an observation made by people who work in schools",
+          "answer": ["E"],
+          "explanation": "Some teachers report that pupils find it harder to stay with a problem they cannot solve at once.",
+          "evidence": { "paragraph": "E", "quote": "Some teachers report that pupils find it increasingly difficult" }
+        }
+      ]
+    },
+    {
+      "key": "summary",
+      "type": "summary_completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "Psychologists describe boredom as wanting to be ___ in something satisfying but being unable to find a way.",
+          "answer": ["engaged"],
+          "word_limit": 1,
+          "explanation": "Boredom is a state in which a person wants to be engaged in something satisfying and cannot find a way.",
+          "evidence": { "paragraph": "B", "quote": "a person wants to be engaged in something satisfying and cannot find a way to do so" }
+        },
+        {
+          "prompt": "People who are often bored at work tend to be less ___ with their jobs.",
+          "answer": ["satisfied"],
+          "word_limit": 1,
+          "explanation": "People who are frequently bored at work tend to be less satisfied with their jobs.",
+          "evidence": { "paragraph": "D", "quote": "people who are frequently bored at work tend to be less satisfied with their jobs" }
+        },
+        {
+          "prompt": "In the writer's view, harm comes mainly from boredom that is constant and ___.",
+          "answer": ["inescapable"],
+          "word_limit": 1,
+          "explanation": "The harm seems to come from boredom that is constant and inescapable.",
+          "evidence": { "paragraph": "D", "quote": "boredom that is constant and inescapable" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-purpose",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "to show that boredom is always harmful" },
+        { "key": "B", "text": "to deny that boredom has any negative effects" },
+        { "key": "C", "text": "to respond to an objection to the writer's argument" },
+        { "key": "D", "text": "to explain the causes of risky behaviour" }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the writer's main purpose in paragraph D?",
+          "answer": ["C"],
+          "explanation": "The writer presents the critics' view and then answers it. B is wrong: the writer accepts that the findings are real.",
+          "evidence": { "paragraph": "D", "quote": "Critics of this view point out that boredom also has a darker side." }
+        }
+      ]
+    },
+    {
+      "key": "mcq-position",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "Children should not be allowed to use smartphones." },
+        { "key": "B", "text": "Occasional boredom is useful and should not always be avoided." },
+        { "key": "C", "text": "Boredom is the main cause of modern social problems." },
+        { "key": "D", "text": "Creative people are bored more often than other people." }
+      ],
+      "questions": [
+        {
+          "prompt": "Which of the following best summarises the writer's overall position?",
+          "answer": ["B"],
+          "explanation": "The writer argues for occasionally allowing an empty moment to remain empty, not against technology.",
+          "evidence": { "paragraph": "G", "quote": "an argument for occasionally leaving the phone in a pocket and allowing an empty moment to remain empty" }
+        }
+      ]
+    }
+  ]
+}
