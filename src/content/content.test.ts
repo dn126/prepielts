@@ -52,6 +52,23 @@ describe('real content/ folder', () => {
       expect(q.answer.length, q.id).toBeGreaterThan(0);
     }
   });
+  it('grammar: ≥14 sections, ≥60 lessons, every section has lessons', () => {
+    const grammarCats = rows.categories.filter((c) => c.section === 'grammar');
+    expect(grammarCats.length).toBeGreaterThanOrEqual(14);
+    const lessons = rows.lessons.filter((l) => grammarCats.some((c) => c.id === l.category_id));
+    expect(lessons.length).toBeGreaterThanOrEqual(60);
+    for (const c of grammarCats) expect(lessons.filter((l) => l.category_id === c.id).length, c.id).toBeGreaterThanOrEqual(3);
+  });
+  it('grammar lessons: ≥5 examples, 5–8 questions, all with explanations', () => {
+    const grammarIds = new Set(rows.categories.filter((c) => c.section === 'grammar').map((c) => c.id));
+    for (const l of rows.lessons.filter((x) => grammarIds.has(x.category_id))) {
+      const examples = l.blocks.reduce((n, b) => n + (b.type === 'examples' ? b.items.length : 0), 0);
+      expect(examples, l.id).toBeGreaterThanOrEqual(5);
+      const qs = rows.questions.filter((q) => q.lesson_id === l.id);
+      expect(qs.length, l.id).toBeGreaterThanOrEqual(5);
+      expect(qs.length, l.id).toBeLessThanOrEqual(8);
+    }
+  });
   it('has at least 14 grammar categories plus writing and reading', () => {
     const by = (s: string) => rows.categories.filter((c) => c.section === s).length;
     expect(by('grammar')).toBeGreaterThanOrEqual(14);

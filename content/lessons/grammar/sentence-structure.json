@@ -1,0 +1,427 @@
+{
+  "category_id": "sentence-structure",
+  "lessons": [
+    {
+      "id": "simple-compound-complex",
+      "title": "Simple, compound and complex sentences",
+      "level": "B1",
+      "summary_kk": "Жай сөйлемде бір ғана бас сөйлем, салалас құрмалас сөйлемде and, but, so арқылы байланысқан екі бас сөйлем, ал сабақтас құрмалас сөйлемде бас және бағыныңқы сөйлем болады. IELTS-те жоғары балл үшін сөйлем түрлерін алмастырып қолдану қажет.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The Grammatical Range score depends partly on **sentence variety**. A text made only of short simple sentences sounds basic; a text made only of very long sentences is hard to follow. Mix the three types."
+        },
+        {
+          "type": "table",
+          "caption": "Three sentence types",
+          "headers": ["Type", "Structure", "Example"],
+          "rows": [
+            ["simple", "one independent clause", "Car use has increased."],
+            ["compound", "two independent clauses + *and, but, or, so, yet* (with a comma)", "Car use has increased, **but** bus use has fallen."],
+            ["complex", "independent clause + dependent clause (*because, although, when, which, if…*)", "**Although** car use has increased, bus use has fallen."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Independent and dependent clauses",
+          "body": "An **independent** clause can stand alone: *Prices rose.*\n\nA **dependent** clause starts with a subordinator and cannot stand alone: *because demand was high*. It must be attached to an independent clause: *Prices rose because demand was high.*\n\nIf the dependent clause comes first, put a comma after it."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Online shopping is convenient.", "note": "simple" },
+            { "en": "Online shopping is convenient, **but** it has hurt small shops.", "note": "compound" },
+            { "en": "**Because** online shopping is convenient, many small shops have closed.", "note": "complex" },
+            { "en": "Cities **that** invest in parks tend to have healthier residents.", "note": "complex (relative clause)" },
+            { "en": "**If** governments subsidise solar panels, more households will install them, **and** emissions will fall.", "note": "compound-complex" },
+            { "en": "The figure rose until 2010, **when** it reached a peak." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Prices rose. Demand fell. People bought less. Shops closed.", "right": "As prices rose, demand fell, so many shops closed.", "why": "Join related simple sentences to show the relationship." },
+            { "wrong": "Although the city is rich but many people are poor.", "right": "Although the city is rich, many people are poor.", "why": "Use one connector between two clauses, not two." },
+            { "wrong": "Because the price was high many people didn't buy it.", "right": "Because the price was high, many people didn't buy it.", "why": "Comma after a dependent clause that comes first." },
+            { "wrong": "Car use increased but bus use decreased and train use stayed stable and cycling rose.", "right": "Car use increased, while bus use decreased. Meanwhile, train use stayed stable and cycling rose.", "why": "Very long chains of *and* are hard to read; split them." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Aim for a mix in every paragraph: one short simple sentence for a key point, and two or three complex sentences that explain and support it."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is COMPLEX?",
+          "options": [
+            { "key": "A", "text": "The museum is free." },
+            { "key": "B", "text": "The museum is free, so it is popular." },
+            { "key": "C", "text": "Because the museum is free, it is popular." }
+          ],
+          "answer": ["C"],
+          "explanation": "C has a dependent clause starting with *because* → complex."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is COMPOUND?",
+          "options": [
+            { "key": "A", "text": "Rents are high, and salaries are low." },
+            { "key": "B", "text": "Rents are high in the capital." },
+            { "key": "C", "text": "Although rents are high, salaries are low." }
+          ],
+          "answer": ["A"],
+          "explanation": "Two independent clauses joined by *and* → compound."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Although the plan is expensive but it is necessary." },
+            { "key": "B", "text": "Although the plan is expensive, it is necessary." },
+            { "key": "C", "text": "Although the plan is expensive it necessary." }
+          ],
+          "answer": ["B"],
+          "explanation": "One connector (*although*) and a comma after the dependent clause."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one connector (contrast, compound sentence): Trains are fast, ___ they are expensive.",
+          "answer": ["but", "yet"],
+          "word_limit": 1,
+          "explanation": "*But* (or *yet*) joins two contrasting independent clauses."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where should the comma go? *When the factory closed many workers moved away.*",
+          "options": [
+            { "key": "A", "text": "after *closed*" },
+            { "key": "B", "text": "after *workers*" },
+            { "key": "C", "text": "no comma is needed" }
+          ],
+          "answer": ["A"],
+          "explanation": "A dependent clause at the start is followed by a comma: *When the factory closed, …*."
+        }
+      ]
+    },
+    {
+      "id": "run-on-sentences",
+      "title": "Run-on sentences and comma splices",
+      "level": "B1",
+      "summary_kk": "Екі толық сөйлемді үтірмен ғана немесе мүлдем белгісіз біріктіру қате (comma splice, run-on) болып саналады. Оны нүкте, нүктелі үтір, and/but/so немесе бағыныңқы сөйлем арқылы түзетуге болады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A **run-on sentence** joins two independent clauses with no punctuation: *Prices rose people bought less.*\n\nA **comma splice** joins them with only a comma: *Prices rose, people bought less.*\n\nBoth are common errors and lower the Grammatical Accuracy score."
+        },
+        {
+          "type": "table",
+          "caption": "Four ways to fix a comma splice",
+          "headers": ["Method", "Example"],
+          "rows": [
+            ["full stop", "Prices rose. People bought less."],
+            ["semicolon", "Prices rose; people bought less."],
+            ["comma + and / but / so", "Prices rose, so people bought less."],
+            ["subordinator", "Because prices rose, people bought less."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "However is not a conjunction",
+          "body": "Words like *however, therefore, moreover* cannot join two clauses with a comma.\n\n✗ *Trains are fast, however they are expensive.*\n\n✓ *Trains are fast; however, they are expensive.* / *Trains are fast. However, they are expensive.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Car sales fell in 2009. They recovered the following year." },
+            { "en": "Car sales fell in 2009; however, they recovered the following year." },
+            { "en": "Car sales fell in 2009, but they recovered the following year." },
+            { "en": "Although car sales fell in 2009, they recovered the following year." },
+            { "en": "The city is growing quickly; consequently, housing is scarce." },
+            { "en": "Many students work part-time, so they have less time to study." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Technology is useful, it saves time.", "right": "Technology is useful because it saves time.", "why": "A comma alone cannot join two independent clauses." },
+            { "wrong": "The graph shows two trends the first is a rise.", "right": "The graph shows two trends. The first is a rise.", "why": "Run-on: separate the clauses." },
+            { "wrong": "Exports rose, therefore the economy grew.", "right": "Exports rose; therefore, the economy grew.", "why": "*Therefore* needs a semicolon or a full stop before it." },
+            { "wrong": "I agree with this view, there are three reasons.", "right": "I agree with this view for three reasons.", "why": "Comma splice; rewrite as one clause or two sentences." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Check every comma in your essay: if there is a full sentence on **both** sides and no *and / but / so* after it, you have a comma splice."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a comma splice?",
+          "options": [
+            { "key": "A", "text": "Prices rose, so demand fell." },
+            { "key": "B", "text": "Prices rose, demand fell." },
+            { "key": "C", "text": "As prices rose, demand fell." }
+          ],
+          "answer": ["B"],
+          "explanation": "Two independent clauses joined only by a comma = comma splice."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correctly punctuated sentence.",
+          "options": [
+            { "key": "A", "text": "The course is short, however it is intensive." },
+            { "key": "B", "text": "The course is short; however, it is intensive." },
+            { "key": "C", "text": "The course is short however it is intensive." }
+          ],
+          "answer": ["B"],
+          "explanation": "*However* between two clauses needs a semicolon before it and a comma after it."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word to fix the comma splice: The bridge was old, ___ it was replaced.",
+          "answer": ["so"],
+          "word_limit": 1,
+          "explanation": "A coordinating conjunction after the comma (*so*) makes the sentence correct."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is a run-on sentence?",
+          "options": [
+            { "key": "A", "text": "The chart has two parts the first shows income." },
+            { "key": "B", "text": "The chart has two parts. The first shows income." },
+            { "key": "C", "text": "The chart has two parts; the first shows income." }
+          ],
+          "answer": ["A"],
+          "explanation": "A joins two independent clauses with no punctuation at all."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which correction of *Many people drive, it is convenient.* is best?",
+          "options": [
+            { "key": "A", "text": "Many people drive, because it is convenient." },
+            { "key": "B", "text": "Many people drive because it is convenient." },
+            { "key": "C", "text": "Many people drive, it is very convenient." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Because* turns the second clause into a dependent clause; when it comes second, no comma is needed."
+        }
+      ]
+    },
+    {
+      "id": "sentence-fragments",
+      "title": "Sentence fragments",
+      "level": "B1",
+      "summary_kk": "Fragment – бастауышы, баяндауышы жоқ немесе тек бағыныңқы бөліктен тұратын толық емес сөйлем. Мысалы, жеке тұрған Because the price is high тіркесі қате болып саналады.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A **fragment** is a group of words written as a sentence but missing something essential: a **subject**, a **finite verb**, or a **main clause**.\n\nFragments are common when writers start a new sentence with *because, for example, such as* or *which*."
+        },
+        {
+          "type": "table",
+          "caption": "Types of fragments",
+          "headers": ["Fragment", "What is missing", "Fixed"],
+          "rows": [
+            ["Because the price is high.", "main clause", "Few people buy it because the price is high."],
+            ["For example, the UK and France.", "subject + verb", "For example, the UK and France have high taxes."],
+            ["Which is a serious problem.", "main clause", "Traffic is growing, which is a serious problem."],
+            ["The number of tourists in 2010.", "verb", "The number of tourists peaked in 2010."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The sentence test",
+          "body": "A complete sentence needs **a subject + a finite verb** and must make sense **on its own**. If it begins with *because, although, when, which, if*, check that a main clause is attached."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Many students live with their parents **because rents are high**." },
+            { "en": "Some sports are expensive. **For example, skiing requires costly equipment.**" },
+            { "en": "Air quality has improved, **which is good news for residents**." },
+            { "en": "The number of cyclists **doubled** between 2010 and 2020." },
+            { "en": "**Although the plan is popular**, it may be too expensive." },
+            { "en": "There are several reasons for this trend." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Many people prefer cars. Because they are comfortable.", "right": "Many people prefer cars because they are comfortable.", "why": "*Because…* cannot stand alone." },
+            { "wrong": "Such as Japan and Korea.", "right": "Some countries, such as Japan and Korea, have ageing populations.", "why": "*Such as* phrases are not sentences." },
+            { "wrong": "The percentage of women in 2000 twenty per cent.", "right": "The percentage of women in 2000 was twenty per cent.", "why": "The verb is missing." },
+            { "wrong": "Prices rose sharply. Which caused problems.", "right": "Prices rose sharply, which caused problems.", "why": "A *which* clause must be attached to the previous sentence." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "When you proofread, read each sentence alone, from the end of the essay to the start. Fragments are easier to notice out of context."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which is a complete sentence?",
+          "options": [
+            { "key": "A", "text": "Because many people work from home." },
+            { "key": "B", "text": "Traffic has decreased because many people work from home." },
+            { "key": "C", "text": "For example, people who work from home." }
+          ],
+          "answer": ["B"],
+          "explanation": "Only B has a main clause (*Traffic has decreased*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is missing in *The cost of living in big cities.*?",
+          "options": [
+            { "key": "A", "text": "a subject" },
+            { "key": "B", "text": "a verb" },
+            { "key": "C", "text": "nothing" }
+          ],
+          "answer": ["B"],
+          "explanation": "There is a subject (*the cost of living*) but no finite verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one verb to complete the sentence: The population of the town ___ by ten per cent (past).",
+          "answer": ["rose", "grew", "increased", "fell", "decreased", "declined", "dropped"],
+          "word_limit": 1,
+          "explanation": "A sentence needs a finite verb, for example *rose / fell*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How should you fix: *Unemployment fell. Which was a positive sign.*?",
+          "options": [
+            { "key": "A", "text": "Unemployment fell, which was a positive sign." },
+            { "key": "B", "text": "Unemployment fell. Which, was a positive sign." },
+            { "key": "C", "text": "Unemployment fell which. Was a positive sign." }
+          ],
+          "answer": ["A"],
+          "explanation": "Attach the *which* clause to the main clause with a comma."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word group is a fragment?",
+          "options": [
+            { "key": "A", "text": "Such as cycling and swimming." },
+            { "key": "B", "text": "Cycling is popular." },
+            { "key": "C", "text": "Swimming is good exercise." }
+          ],
+          "answer": ["A"],
+          "explanation": "A has no subject or verb; *such as* introduces examples inside a sentence."
+        }
+      ]
+    },
+    {
+      "id": "subject-verb-agreement",
+      "title": "Subject–verb agreement",
+      "level": "B1",
+      "summary_kk": "Етістік бастауыштың жекеше немесе көпше түріне сәйкес келуі керек: the number of – жекеше, a number of – көпше. Everyone, each және саналмайтын зат есімдер жекеше етістікпен қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The verb must agree with its **subject**, not with the noun closest to it. Long subjects in academic writing make this harder: *The number of students in these universities **has** risen.*"
+        },
+        {
+          "type": "table",
+          "caption": "Tricky subjects",
+          "headers": ["Subject", "Verb", "Example"],
+          "rows": [
+            ["the number of + plural", "singular", "The number of cars **is** rising."],
+            ["a number of + plural (= several)", "plural", "A number of problems **remain**."],
+            ["the percentage / proportion of + plural", "singular", "The proportion of women **was** 40%."],
+            ["everyone, each, every + noun", "singular", "Everyone **needs** sleep."],
+            ["uncountable nouns", "singular", "Information **is** available online."],
+            ["there is / there are", "agree with the noun after", "There **are** many reasons."],
+            ["one of the + plural noun", "singular", "One of the main problems **is** cost."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Find the real subject",
+          "body": "Ignore phrases between the subject and the verb: *The quality of the roads in rural areas **is** poor.* (The subject is *quality*.)\n\nTwo subjects joined by *and* take a plural verb: *Cost and time **are** important.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The number of international students **has** grown steadily." },
+            { "en": "A number of experts **disagree** with this view." },
+            { "en": "The proportion of older people **is** expected to rise." },
+            { "en": "Each of the countries **shows** a similar pattern." },
+            { "en": "There **is** little evidence for this claim." },
+            { "en": "Public transport and cycling **are** cheaper than driving." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The number of tourists have increased.", "right": "The number of tourists has increased.", "why": "The subject is *the number* (singular)." },
+            { "wrong": "One of the biggest problem are pollution.", "right": "One of the biggest problems is pollution.", "why": "*One of the* + plural noun + singular verb." },
+            { "wrong": "There is many reasons for this.", "right": "There are many reasons for this.", "why": "*Reasons* is plural." },
+            { "wrong": "The price of houses in big cities are high.", "right": "The price of houses in big cities is high.", "why": "The subject is *the price*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*The number of / the proportion of / the percentage of* appear in almost every Task 1. Always pair them with a **singular** verb."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The percentage of households with internet access ___ to 90%.",
+          "options": [
+            { "key": "A", "text": "were rising" },
+            { "key": "B", "text": "rose" },
+            { "key": "C", "text": "have risen" }
+          ],
+          "answer": ["B"],
+          "explanation": "The subject is *the percentage* (singular). *Rose* is correct; *have risen* and *were* are plural."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A number of residents ___ against the new road.",
+          "options": [
+            { "key": "A", "text": "has protested" },
+            { "key": "B", "text": "have protested" },
+            { "key": "C", "text": "is protesting" }
+          ],
+          "answer": ["B"],
+          "explanation": "*A number of* = several → plural verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *is* or *are*: The quality of schools in rural areas ___ improving.",
+          "answer": ["is"],
+          "word_limit": 1,
+          "explanation": "The subject is *the quality* (singular); *of schools in rural areas* does not change it."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *is* or *are*: There ___ several solutions to this problem.",
+          "answer": ["are"],
+          "word_limit": 1,
+          "explanation": "After *there*, the verb agrees with *several solutions* (plural)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Everyone have the right to education." },
+            { "key": "B", "text": "Everyone has the right to education." },
+            { "key": "C", "text": "Everyone are having the right to education." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Everyone* takes a singular verb."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "category_id": "linking-cohesion",
+  "lessons": [
+    {
+      "id": "linking-addition-contrast",
+      "title": "Addition and contrast: moreover, however, although, despite",
+      "level": "B1",
+      "summary_kk": "Moreover, in addition қосымша ойды, ал however, although, despite қарама-қайшылықты білдіреді. Әр байланыстырғыштан кейін қандай құрылым (сөйлем, зат есім немесе -ing) келетінін білу маңызды.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Linking words show the **relationship** between ideas. The meaning matters, but so does the **grammar**: some linkers join two clauses, some start a new sentence, and some are followed only by a noun."
+        },
+        {
+          "type": "table",
+          "caption": "Grammar of addition and contrast linkers",
+          "headers": ["Linker", "Followed by", "Example"],
+          "rows": [
+            ["Moreover, / Furthermore, / In addition,", "a new sentence (comma after)", "Cars pollute the air. **Moreover**, they cause congestion."],
+            ["However, / Nevertheless, / On the other hand,", "a new sentence (comma after)", "Trains are fast. **However**, tickets are expensive."],
+            ["although / even though / while / whereas", "a clause (subject + verb)", "**Although** trains are fast, tickets are expensive."],
+            ["despite / in spite of", "a noun or -ing", "**Despite** the high price, trains are popular."],
+            ["but / and", "a clause in the same sentence", "Trains are fast, **but** tickets are expensive."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Despite + the fact that",
+          "body": "*Despite* cannot be followed directly by a clause. Use a noun, an *-ing* form, or *despite the fact that* + clause.\n\n*Despite **being** expensive, trains are popular.* / *Despite **the fact that** they are expensive, …*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Online courses are flexible. **In addition**, they are often cheaper." },
+            { "en": "**Although** the population grew, the number of schools fell." },
+            { "en": "**Despite** rising costs, demand for air travel increased." },
+            { "en": "City A has a dry climate, **whereas** city B receives heavy rain." },
+            { "en": "Renewable energy is clean. **However**, it can be unreliable." },
+            { "en": "**In spite of** working long hours, many nurses earn low salaries." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Despite the price is high, people buy it.", "right": "Despite the high price, people buy it. / Although the price is high, …", "why": "*Despite* + noun; *although* + clause." },
+            { "wrong": "Although it is cheap, but it is slow.", "right": "Although it is cheap, it is slow.", "why": "Do not use *although* and *but* together." },
+            { "wrong": "Cars are useful, however they pollute.", "right": "Cars are useful. However, they pollute.", "why": "*However* starts a new sentence (or follows a semicolon) and needs a comma." },
+            { "wrong": "Moreover, it is cheap. Moreover, it is fast. Moreover, it is safe.", "right": "It is cheap and fast. Moreover, it is safe.", "why": "Overusing one linker sounds mechanical." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Examiners reward linkers that are **accurate and varied**, not frequent. Two or three well-chosen linkers per paragraph are enough."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "___ the bad weather, the festival was a success.",
+          "options": [
+            { "key": "A", "text": "Although" },
+            { "key": "B", "text": "Despite" },
+            { "key": "C", "text": "However" }
+          ],
+          "answer": ["B"],
+          "explanation": "*The bad weather* is a noun phrase, so we need *despite*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ the bus is cheaper, most commuters drive.",
+          "options": [
+            { "key": "A", "text": "Despite" },
+            { "key": "B", "text": "In spite of" },
+            { "key": "C", "text": "Although" }
+          ],
+          "answer": ["C"],
+          "explanation": "*The bus is cheaper* is a clause, so we need *although*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Electric cars are quiet. ___, they are still expensive to buy.",
+          "answer": ["however", "nevertheless"],
+          "word_limit": 1,
+          "explanation": "A contrast at the start of a new sentence → *However,* (or *Nevertheless,*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Although it was late, but we continued." },
+            { "key": "B", "text": "Although it was late, we continued." },
+            { "key": "C", "text": "Despite it was late, we continued." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Although* + clause, without *but*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which linker adds a further point in the same direction?",
+          "options": [
+            { "key": "A", "text": "Furthermore" },
+            { "key": "B", "text": "Whereas" },
+            { "key": "C", "text": "Nevertheless" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Furthermore* adds information; the others show contrast."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the missing word: Despite ___ (be) expensive, the course is popular.",
+          "answer": ["being"],
+          "word_limit": 1,
+          "explanation": "*Despite* + *-ing* form."
+        }
+      ]
+    },
+    {
+      "id": "linking-cause-effect",
+      "title": "Cause and effect: because of, due to, therefore",
+      "level": "B1",
+      "summary_kk": "Because және since себепті сөйлеммен, ал because of және due to зат есіммен береді. Therefore, as a result, consequently жаңа сөйлемде нәтижені білдіреді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Task 2 essays are built on **reasons** and **results**. Choosing the right cause–effect linker, with the right grammar after it, makes your argument clear."
+        },
+        {
+          "type": "table",
+          "caption": "Cause and effect linkers",
+          "headers": ["Meaning", "Linker", "Followed by", "Example"],
+          "rows": [
+            ["cause", "because / since / as", "clause", "**Because** fuel is expensive, people drive less."],
+            ["cause", "because of / due to / owing to", "noun", "Flights were cancelled **due to** the storm."],
+            ["result", "Therefore, / As a result, / Consequently,", "new sentence", "Fuel is expensive. **Therefore**, people drive less."],
+            ["result", "so", "clause (same sentence)", "Fuel is expensive, **so** people drive less."],
+            ["result", "lead to / result in / cause", "noun or -ing", "High prices **lead to** lower demand."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Due to the fact that",
+          "body": "*Due to* and *because of* are prepositions: use a noun after them. If you want a full clause, use *because*, or the more formal *due to the fact that*.\n\nIn formal essays, avoid starting a sentence with *So*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**Because of** rising rents, many young people live with their parents." },
+            { "en": "The number of tourists fell, **owing to** the economic crisis." },
+            { "en": "Public transport is unreliable. **As a result**, many people prefer cars." },
+            { "en": "**Since** most jobs require computer skills, schools should teach coding." },
+            { "en": "Poor diet can **lead to** serious health problems." },
+            { "en": "Fewer people smoke today, **largely due to** public health campaigns." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Because of the price is high, sales fell.", "right": "Because the price is high, sales fell. / Because of the high price, …", "why": "*Because* + clause; *because of* + noun." },
+            { "wrong": "Due to people work longer, they are stressed.", "right": "Because people work longer, they are stressed.", "why": "*Due to* is not followed by a clause." },
+            { "wrong": "The weather was bad. Therefore the flight was cancelled.", "right": "The weather was bad. Therefore, the flight was cancelled.", "why": "Put a comma after *Therefore* at the start of a sentence." },
+            { "wrong": "This leads to increase pollution.", "right": "This leads to increased pollution.", "why": "*Lead to* + noun or *-ing*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "A strong body paragraph often follows this chain: idea → *because* (reason) → *as a result* (consequence) → *for example* (support)."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The match was postponed ___ heavy rain.",
+          "options": [
+            { "key": "A", "text": "because" },
+            { "key": "B", "text": "because of" },
+            { "key": "C", "text": "therefore" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Heavy rain* is a noun phrase → *because of*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Housing is very expensive. ___, many families rent.",
+          "options": [
+            { "key": "A", "text": "Because" },
+            { "key": "B", "text": "Due to" },
+            { "key": "C", "text": "As a result" }
+          ],
+          "answer": ["C"],
+          "explanation": "A result at the start of a new sentence → *As a result,*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: ___ most adults own a smartphone, banks offer mobile services (cause + clause).",
+          "answer": ["since", "because", "as"],
+          "word_limit": 1,
+          "explanation": "A reason expressed with a clause → *since / because / as*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Due to the fact that prices rose, sales fell." },
+            { "key": "B", "text": "Due to prices rose, sales fell." },
+            { "key": "C", "text": "Because of prices rose, sales fell." }
+          ],
+          "answer": ["A"],
+          "explanation": "To use a clause after *due to*, add *the fact that*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Lack of sleep can lead ___ poor concentration.",
+          "answer": ["to"],
+          "word_limit": 1,
+          "explanation": "The verb is *lead to* + noun."
+        }
+      ]
+    },
+    {
+      "id": "linking-examples-sequencing",
+      "title": "Examples and sequence: for instance, such as, firstly",
+      "level": "B1",
+      "summary_kk": "For example және for instance жаңа сөйлем немесе сөйлем бөлігін, ал such as тек зат есімді енгізеді. Firstly, secondly, finally және in conclusion ойларды ретімен ұйымдастырады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Examples make an argument convincing, and sequencers help the reader follow it. Each linker has its own grammar and punctuation."
+        },
+        {
+          "type": "table",
+          "caption": "Giving examples",
+          "headers": ["Linker", "Followed by", "Example"],
+          "rows": [
+            ["For example, / For instance,", "a clause (new sentence or after a semicolon)", "Many jobs are changing. **For example**, cashiers are being replaced by machines."],
+            ["such as", "a noun or a list of nouns", "renewable sources **such as** wind and solar"],
+            ["like", "a noun (less formal than *such as*)", "cities **like** Almaty"],
+            ["namely", "the exact items", "two problems, **namely** cost and time"],
+            ["a good example of this is…", "a noun", "**A good example of this is** Singapore."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Sequencers",
+          "body": "Order points with *Firstly, … Secondly, … Finally, …* (or *First, … Second, …*). End an essay with *In conclusion,* or *To sum up,*.\n\nDo not write *Firstly of all* or *At last* (which means *after a long wait*); use *First of all* and *Finally*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Some sports, **such as** swimming and cycling, are suitable for all ages." },
+            { "en": "Technology helps students. **For instance**, online libraries give access to millions of books." },
+            { "en": "**Firstly**, public transport reduces pollution. **Secondly**, it is cheaper for users." },
+            { "en": "The plan has two weaknesses, **namely** its cost and its timing." },
+            { "en": "**A good example of this is** the bicycle-sharing scheme in Paris." },
+            { "en": "**In conclusion**, the benefits of the policy outweigh its drawbacks." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Many countries, such as Japan has a high life expectancy.", "right": "Many countries, such as Japan, have a high life expectancy.", "why": "Close the *such as* phrase with a comma; the subject is *many countries*." },
+            { "wrong": "Some subjects are difficult, such as students find maths hard.", "right": "Some subjects are difficult; for example, many students find maths hard.", "why": "*Such as* + noun; a clause needs *for example*." },
+            { "wrong": "Firstly of all, I will discuss costs.", "right": "First of all, I will discuss costs.", "why": "The phrase is *First of all* (or simply *Firstly*)." },
+            { "wrong": "At last, I believe the benefits are greater.", "right": "In conclusion, I believe the benefits are greater.", "why": "*At last* means *after a long wait*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, one specific example per body paragraph is better than a list of vague ones. Avoid *e.g.* and *etc.* in essays — write *for example* and finish lists properly."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Fruit ___ apples and oranges is rich in vitamins.",
+          "options": [
+            { "key": "A", "text": "for example" },
+            { "key": "B", "text": "such as" },
+            { "key": "C", "text": "namely" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Such as* introduces examples in the form of nouns inside the sentence."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Some apps are useful for learning. ___, language apps help with vocabulary.",
+          "options": [
+            { "key": "A", "text": "Such as" },
+            { "key": "B", "text": "For instance" },
+            { "key": "C", "text": "Like" }
+          ],
+          "answer": ["B"],
+          "explanation": "A full example sentence → *For instance,*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the two-word linker that opens the final paragraph: ___, I believe governments should act now.",
+          "answer": ["in conclusion", "to conclude"],
+          "word_limit": 2,
+          "explanation": "The conclusion starts with *In conclusion,* or *To conclude,*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is correct?",
+          "options": [
+            { "key": "A", "text": "Firstly of all" },
+            { "key": "B", "text": "First of all" },
+            { "key": "C", "text": "At first of all" }
+          ],
+          "answer": ["B"],
+          "explanation": "The fixed phrase is *First of all*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The project failed for two reasons, ___ a lack of money and poor planning.",
+          "options": [
+            { "key": "A", "text": "namely" },
+            { "key": "B", "text": "for example" },
+            { "key": "C", "text": "at last" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Namely* names the exact items just mentioned (the two reasons)."
+        }
+      ]
+    },
+    {
+      "id": "cohesion-substitution",
+      "title": "Cohesion: synonyms, substitution and paragraph flow",
+      "level": "B2",
+      "summary_kk": "Мәтіннің байланыстылығы тек байланыстырғыш сөздерге емес, синонимдерге, есімдіктерге, one/ones және do so сияқты алмастыруларға да байланысты. Байланыстырғыштарды шамадан тыс қолдану бағаны төмендетеді.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Cohesion** means that sentences are clearly connected. Many candidates think cohesion = *Moreover, Furthermore, In addition* in every sentence. In fact, examiners penalise **mechanical** linking.\n\nGood writers connect ideas through **vocabulary** and **reference** as well."
+        },
+        {
+          "type": "table",
+          "caption": "Tools of cohesion",
+          "headers": ["Tool", "Example"],
+          "rows": [
+            ["synonyms and word families", "*cars → vehicles*, *pollute → pollution*"],
+            ["this / these + summary noun", "*This trend… These measures…*"],
+            ["substitution with one / ones", "*Old buses are being replaced by new **ones**.*"],
+            ["substitution with do so", "*Some people recycle, but many fail to **do so**.*"],
+            ["topic sentence", "the first sentence states the main idea of the paragraph"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "One idea per paragraph",
+          "body": "Start each body paragraph with a **topic sentence**, then explain, then support with an example. When every sentence develops the same idea, few linkers are needed.\n\nUse *one / ones* for countable nouns only: *The old system was replaced by a new **one**.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Governments should tax sugary drinks. **This measure** would reduce obesity." },
+            { "en": "Many people want to cycle to work, but few are able to **do so** safely." },
+            { "en": "Traditional classrooms are being replaced by digital **ones**." },
+            { "en": "**Cars** remain popular. However, these **vehicles** produce most urban emissions.", "note": "synonym instead of repeating *cars*" },
+            { "en": "Unemployment rose sharply. **The increase** was largest among young workers." },
+            { "en": "**One major advantage of remote work is flexibility.**", "note": "a clear topic sentence" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Moreover, cars are expensive. Furthermore, they pollute. In addition, they are noisy.", "right": "Cars are expensive and noisy. More importantly, they pollute the air.", "why": "Too many linkers sound mechanical." },
+            { "wrong": "Students like online classes because online classes are flexible and online classes are cheap.", "right": "Students like online classes because they are flexible and cheap.", "why": "Use pronouns to avoid repetition." },
+            { "wrong": "I prefer the new information to the old one.", "right": "I prefer the new information to the old.", "why": "*One / ones* cannot replace uncountable nouns." },
+            { "wrong": "Some people exercise, but others don't do it so.", "right": "Some people exercise, but others do not do so.", "why": "The correct substitute is *do so*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Read your paragraph aloud: if every sentence starts with a linker, delete half of them and connect the ideas with *this + noun* or a synonym instead."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Paper maps are being replaced by digital ___.",
+          "options": [
+            { "key": "A", "text": "one" },
+            { "key": "B", "text": "ones" },
+            { "key": "C", "text": "it" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Maps* is plural, so the substitute is *ones*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Many people intend to save money, but few actually do ___.",
+          "answer": ["so"],
+          "word_limit": 1,
+          "explanation": "*Do so* replaces a verb phrase (*save money*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which paragraph opening is a clear topic sentence?",
+          "options": [
+            { "key": "A", "text": "Moreover, there are many things." },
+            { "key": "B", "text": "The main benefit of school uniforms is that they reduce inequality." },
+            { "key": "C", "text": "For example, my cousin wears a uniform." }
+          ],
+          "answer": ["B"],
+          "explanation": "A topic sentence states the paragraph's main idea clearly."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence avoids repetition best? (Context: *Smartphones are everywhere.*)",
+          "options": [
+            { "key": "A", "text": "Smartphones have changed how smartphones users communicate." },
+            { "key": "B", "text": "These devices have changed how people communicate." },
+            { "key": "C", "text": "Smartphones smartphones have changed communication." }
+          ],
+          "answer": ["B"],
+          "explanation": "*These devices* is a synonym with a reference word, which links the sentences without repetition."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does the examiner think of a linker at the start of every sentence?",
+          "options": [
+            { "key": "A", "text": "It always raises the score." },
+            { "key": "B", "text": "It can sound mechanical and lower the Coherence and Cohesion score." },
+            { "key": "C", "text": "It is required for Band 7." }
+          ],
+          "answer": ["B"],
+          "explanation": "Linkers should be accurate and appropriate; overuse makes writing mechanical."
+        }
+      ]
+    }
+  ]
+}

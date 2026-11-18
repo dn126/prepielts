@@ -1,0 +1,615 @@
+{
+  "category_id": "punctuation",
+  "lessons": [
+    {
+      "id": "commas",
+      "title": "Commas",
+      "level": "B1",
+      "summary_kk": "Үтір кіріспе сөздерден кейін, and/but/so арқылы байланысқан екі бас сөйлемнің арасында, тізімде және қосымша ақпаратты бөлуде қойылады. Бастауыш пен баяндауыштың арасына және that алдына үтір қойылмайды.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Commas make long academic sentences easy to read. Missing commas can confuse the reader; extra commas in the wrong place look careless."
+        },
+        {
+          "type": "table",
+          "caption": "Where to use a comma",
+          "headers": [
+            "Rule",
+            "Example"
+          ],
+          "rows": [
+            [
+              "after an introductory word or phrase",
+              "**Overall,** the figures rose. **In 2010,** sales peaked."
+            ],
+            [
+              "after a dependent clause at the start",
+              "**Although prices fell,** demand stayed low."
+            ],
+            [
+              "before *and / but / so* joining two full clauses",
+              "Prices fell**,** but demand stayed low."
+            ],
+            [
+              "between items in a list",
+              "coal**,** gas**,** oil and nuclear power"
+            ],
+            [
+              "around extra (non-defining) information",
+              "Almaty**,** the largest city**,** is in the south."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Where NOT to use a comma",
+          "body": "**Not between the subject and the verb:** ✗ *The number of tourists in the region, rose.*\n\n**Not before *that*** in reported speech or after verbs like *believe*: ✗ *I believe, that…*\n\n**Not to join two full sentences** on its own (comma splice)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**In contrast,** the figure for Germany remained stable."
+            },
+            {
+              "en": "**When the factory closed,** many families left the town."
+            },
+            {
+              "en": "Rail use increased**,** and bus use fell slightly."
+            },
+            {
+              "en": "The survey covered Kazakhstan**,** Uzbekistan and Kyrgyzstan."
+            },
+            {
+              "en": "Some people believe that exams are unfair.",
+              "note": "no comma before *that*"
+            },
+            {
+              "en": "The new law**,** which came into force in May**,** bans plastic bags."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The percentage of young people who use social media, increased.",
+              "right": "The percentage of young people who use social media increased.",
+              "why": "No comma between the subject and the verb."
+            },
+            {
+              "wrong": "Many people think, that cities are too crowded.",
+              "right": "Many people think that cities are too crowded.",
+              "why": "No comma before *that*."
+            },
+            {
+              "wrong": "However the government disagreed.",
+              "right": "However, the government disagreed.",
+              "why": "Comma after an introductory linker."
+            },
+            {
+              "wrong": "Overall the trend was upward.",
+              "right": "Overall, the trend was upward.",
+              "why": "Comma after *Overall*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Check three places in every paragraph: after the first linker (*However,*), after a starting *if / although / when* clause, and around *which* clauses."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the correctly punctuated sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "In 2015, the figure reached its peak."
+            },
+            {
+              "key": "B",
+              "text": "In 2015 the figure, reached its peak."
+            },
+            {
+              "key": "C",
+              "text": "In, 2015 the figure reached its peak."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A comma follows the introductory phrase *In 2015*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence has an unnecessary comma?",
+          "options": [
+            {
+              "key": "A",
+              "text": "I believe that education should be free."
+            },
+            {
+              "key": "B",
+              "text": "I believe, that education should be free."
+            },
+            {
+              "key": "C",
+              "text": "In my view, education should be free."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Do not put a comma before *that* after verbs like *believe*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The cost of public transport in the capital, has risen."
+            },
+            {
+              "key": "B",
+              "text": "The cost of public transport in the capital has risen."
+            },
+            {
+              "key": "C",
+              "text": "The cost, of public transport in the capital has risen."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "No comma between the subject and the verb, however long the subject is."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where is the comma needed? *Although the city is small it has three universities.*",
+          "options": [
+            {
+              "key": "A",
+              "text": "after *small*"
+            },
+            {
+              "key": "B",
+              "text": "after *city*"
+            },
+            {
+              "key": "C",
+              "text": "after *has*"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A comma follows a dependent clause at the start of a sentence."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Overall the number of visitors rose."
+            },
+            {
+              "key": "B",
+              "text": "Overall, the number of visitors rose."
+            },
+            {
+              "key": "C",
+              "text": "Overall the number, of visitors rose."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Sentence adverbs at the start are followed by a comma."
+        }
+      ]
+    },
+    {
+      "id": "capital-letters",
+      "title": "Capital letters",
+      "level": "A2",
+      "summary_kk": "Бас әріп сөйлемнің басында, I есімдігінде, жалқы есімдерде, елдер, ұлттар, тілдер, апта күндері мен айлардың атауларында жазылады. Жыл мезгілдері мен жалпы зат есімдер кіші әріппен жазылады.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Capital letters are a basic accuracy point that examiners notice immediately. English uses **more** capitals than Kazakh or Russian: nationalities, languages, days and months all start with a capital."
+        },
+        {
+          "type": "table",
+          "caption": "Capital or not?",
+          "headers": [
+            "Capital letter",
+            "Small letter"
+          ],
+          "rows": [
+            [
+              "the start of a sentence; the pronoun *I*",
+              "words after a comma: *However, the…*"
+            ],
+            [
+              "countries, cities: *Kazakhstan, Astana*",
+              "general places: *the capital, the city centre*"
+            ],
+            [
+              "nationalities, languages: *Kazakh, English, Japanese*",
+              "school subjects (except languages): *maths, biology*"
+            ],
+            [
+              "days, months: *Monday, March*",
+              "seasons: *spring, winter*"
+            ],
+            [
+              "names of organisations: *the United Nations*",
+              "general nouns: *the government, the university*"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Titles and headings",
+          "body": "In IELTS essays, do **not** write a title. If you mention a book or report title, capitalise the main words: *Life After School*.\n\nNever write an essay in capitals only: the examiner cannot see whether you know where capitals belong."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**I** think that **English** should be taught from primary school."
+            },
+            {
+              "en": "Tourism in **Spain** and **Italy** grew in the **summer** months.",
+              "note": "*summer* has a small letter"
+            },
+            {
+              "en": "The survey was conducted every **Monday** in **October**."
+            },
+            {
+              "en": "Many **Kazakh** students study in **Europe**."
+            },
+            {
+              "en": "The government has increased funding for maths and science."
+            },
+            {
+              "en": "The **United Nations** published a report on water."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "i believe that english is important.",
+              "right": "I believe that English is important.",
+              "why": "*I* and languages always have capitals."
+            },
+            {
+              "wrong": "Visitors from france increased in Winter.",
+              "right": "Visitors from France increased in winter.",
+              "why": "Countries have capitals; seasons do not."
+            },
+            {
+              "wrong": "The Government should invest in Education.",
+              "right": "The government should invest in education.",
+              "why": "General nouns are not capitalised."
+            },
+            {
+              "wrong": "Sales peaked in september.",
+              "right": "Sales peaked in September.",
+              "why": "Months have capitals."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 1, country names and months appear constantly. One quick capitals check before you finish can remove several small errors."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Most tourists visit in Summer."
+            },
+            {
+              "key": "B",
+              "text": "Most tourists visit in summer."
+            },
+            {
+              "key": "C",
+              "text": "most tourists visit in summer."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Seasons are not capitalised; the first word of a sentence is."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word should have a capital letter?",
+          "options": [
+            {
+              "key": "A",
+              "text": "japanese"
+            },
+            {
+              "key": "B",
+              "text": "biology"
+            },
+            {
+              "key": "C",
+              "text": "government"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Nationalities and languages take capitals: *Japanese*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the month correctly: The data was collected in ___ (august).",
+          "answer": [
+            "August"
+          ],
+          "word_limit": 1,
+          "explanation": "Months always start with a capital letter. (The checker ignores case, but in your essay write *August*.)"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence about university courses.",
+          "options": [
+            {
+              "key": "A",
+              "text": "The University offers courses in Economics."
+            },
+            {
+              "key": "B",
+              "text": "The university offers courses in economics."
+            },
+            {
+              "key": "C",
+              "text": "the university offers courses in economics."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "General nouns and school subjects (except languages) use small letters."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "My friend and i speak Kazakh."
+            },
+            {
+              "key": "B",
+              "text": "My friend and I speak kazakh."
+            },
+            {
+              "key": "C",
+              "text": "My friend and I speak Kazakh."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "*I* and the language *Kazakh* both need capitals."
+        }
+      ]
+    },
+    {
+      "id": "apostrophes-semicolons-colons",
+      "title": "Apostrophes, semicolons and colons",
+      "level": "B2",
+      "summary_kk": "Апостроф тәуелдікті және қысқартуды білдіреді, бірақ көпше түрде қолданылмайды. Нүктелі үтір мағынасы жақын екі толық сөйлемді байланыстырады, ал қос нүкте тізімді немесе түсіндірмені енгізеді.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "These three marks are less common, but used correctly they show a wide range of punctuation. Used incorrectly, they create obvious errors."
+        },
+        {
+          "type": "table",
+          "caption": "Three marks",
+          "headers": [
+            "Mark",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "apostrophe '",
+              "possession; contractions",
+              "the city's parks; it's (= it is)"
+            ],
+            [
+              "semicolon ;",
+              "joins two closely related full sentences",
+              "Coal use fell; gas use rose."
+            ],
+            [
+              "colon :",
+              "introduces a list or explanation after a complete sentence",
+              "The plan has two aims: to cut costs and to save time."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Key rules",
+          "body": "**Apostrophes are never used for plurals**: *the 1990s*, *CDs*, *students* — not *1990's* or *student's* for plural.\n\nAvoid **contractions** in essays: write *do not, it is, cannot*.\n\nThe part **before a colon** must be a complete sentence: ✗ *The reasons are: cost and time* → ✓ *There are two reasons: cost and time.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The **company's** profits doubled in the **1990s**.",
+              "note": "possessive *'s*; plural decade without an apostrophe"
+            },
+            {
+              "en": "Some students prefer online lessons**;** others prefer the classroom."
+            },
+            {
+              "en": "The chart shows three sources of energy**:** coal, gas and wind."
+            },
+            {
+              "en": "The project was expensive**;** however, it was completed on time."
+            },
+            {
+              "en": "It **is** clear that the policy **has not** worked.",
+              "note": "no contractions in formal writing"
+            },
+            {
+              "en": "One factor stands out**:** the cost of housing."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "In the 1980's, computers were rare.",
+              "right": "In the 1980s, computers were rare.",
+              "why": "No apostrophe for plurals."
+            },
+            {
+              "wrong": "It's clear that we can't ignore this.",
+              "right": "It is clear that we cannot ignore this.",
+              "why": "Avoid contractions in IELTS essays."
+            },
+            {
+              "wrong": "The main problems are: noise and traffic.",
+              "right": "The main problems are noise and traffic. / There are two main problems: noise and traffic.",
+              "why": "A colon must follow a complete sentence."
+            },
+            {
+              "wrong": "Although it rained; we went out.",
+              "right": "Although it rained, we went out.",
+              "why": "A semicolon joins two full sentences, not a dependent clause and a sentence."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "One correct semicolon (*…; however, …*) and one correct colon before a list in an essay show a strong command of punctuation. Do not use them in every paragraph."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct form.",
+          "options": [
+            {
+              "key": "A",
+              "text": "the 2000's"
+            },
+            {
+              "key": "B",
+              "text": "the 2000s"
+            },
+            {
+              "key": "C",
+              "text": "the 2000s'"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Decades are plurals, and plurals do not take an apostrophe."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence uses a colon correctly?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The survey asked about: diet, sleep and exercise."
+            },
+            {
+              "key": "B",
+              "text": "The survey asked about three habits: diet, sleep and exercise."
+            },
+            {
+              "key": "C",
+              "text": "The survey: asked about diet, sleep and exercise."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The part before the colon must be a complete sentence."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence uses a semicolon correctly?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prices rose sharply; demand fell."
+            },
+            {
+              "key": "B",
+              "text": "Because prices rose; demand fell."
+            },
+            {
+              "key": "C",
+              "text": "Prices; rose sharply."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A semicolon joins two complete, closely related sentences."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the full form (no contraction) for an essay: It ___ (doesn't) matter.",
+          "answer": [
+            "does not"
+          ],
+          "word_limit": 2,
+          "explanation": "Contractions are informal; write *does not* in essays."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "The country's exports grew."
+            },
+            {
+              "key": "B",
+              "text": "The countrys' exports grew."
+            },
+            {
+              "key": "C",
+              "text": "The countrie's exports grew."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Singular noun + *'s* for possession: *the country's*."
+        }
+      ]
+    }
+  ]
+}
