@@ -1,6 +1,23 @@
-import { BookOpen, Check, Lightbulb, Quote, X } from 'lucide-react';
+import {
+  BookOpen,
+  Check,
+  ClipboardCheck,
+  FileText,
+  Info,
+  LayoutList,
+  Lightbulb,
+  ListOrdered,
+  MessageSquareQuote,
+  Quote,
+  Square,
+  X,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { Block, BlockOf } from '@/content/blocks';
+import { useWritingTask } from '@/data/hooks';
+import { countWords } from '@/lib/text';
+import { Badge, Skeleton } from '@/components/ui/Display';
+import { TaskChart } from '@/components/charts/TaskChart';
 import { InlineMd, Paragraphs } from './InlineMd';
 
 /** Renders lesson content. English content is marked lang="en" for screen readers / TTS. */
@@ -32,10 +49,150 @@ export function LessonBlock({ block }: { block: Block }) {
       return <MistakesBlock block={block} />;
     case 'tip':
       return <TipBlock block={block} />;
-    default:
-      // guide blocks (steps, structure, phrases, sample, checklist, chart) are rendered from stage 4
-      return null;
+    case 'steps':
+      return <StepsBlock block={block} />;
+    case 'structure':
+      return <StructureBlock block={block} />;
+    case 'phrases':
+      return <PhrasesBlock block={block} />;
+    case 'sample':
+      return <SampleBlock block={block} />;
+    case 'checklist':
+      return <ChecklistBlock block={block} />;
+    case 'chart':
+      return <ChartBlock taskId={block.task_id} />;
   }
+}
+
+export function StepsBlock({ block }: { block: BlockOf<'steps'> }) {
+  const { t } = useTranslation();
+  return (
+    <section className="card p-4">
+      <h3 className="mb-3 flex items-center gap-2 font-extrabold">
+        <ListOrdered aria-hidden className="size-5 text-link" />
+        {block.title ? <span lang="en">{block.title}</span> : t('lesson.steps')}
+      </h3>
+      <ol lang="en" className="flex flex-col gap-2">
+        {block.items.map((s, i) => (
+          <li key={i} className="flex items-start gap-3">
+            <span aria-hidden className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-soft text-sm font-bold text-link">
+              {i + 1}
+            </span>
+            <span className="pt-0.5">
+              <InlineMd text={s} />
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+export function StructureBlock({ block }: { block: BlockOf<'structure'> }) {
+  const { t } = useTranslation();
+  return (
+    <section className="card p-4">
+      <h3 className="mb-3 flex items-center gap-2 font-extrabold">
+        <LayoutList aria-hidden className="size-5 text-link" />
+        {block.title ? <span lang="en">{block.title}</span> : t('lesson.structure')}
+      </h3>
+      <ol lang="en" className="flex flex-col gap-2">
+        {block.items.map((s, i) => (
+          <li key={i} className="rounded-xl border-l-4 border-primary bg-surface-2 px-3 py-2">
+            <p className="font-bold">
+              <InlineMd text={s.label} />
+            </p>
+            <p className="text-text-2">
+              <InlineMd text={s.text} />
+            </p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+export function PhrasesBlock({ block }: { block: BlockOf<'phrases'> }) {
+  return (
+    <section className="card p-4">
+      <h3 lang="en" className="mb-3 flex items-center gap-2 font-extrabold">
+        <MessageSquareQuote aria-hidden className="size-5 text-accent-text" />
+        {block.title}
+      </h3>
+      <ul lang="en" className="flex flex-wrap gap-2">
+        {block.items.map((p, i) => (
+          <li key={i} className="rounded-xl border border-border-strong px-3 py-1.5 font-semibold">
+            <InlineMd text={p} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+export function SampleBlock({ block }: { block: BlockOf<'sample'> }) {
+  const { t } = useTranslation();
+  const task = useWritingTask(block.task_id);
+  return (
+    <section className="card flex flex-col gap-3 p-4">
+      <h3 className="flex flex-wrap items-center gap-2 font-extrabold">
+        <FileText aria-hidden className="size-5 text-link" />
+        {block.title ? <span lang="en">{block.title}</span> : t('lesson.sample')}
+        <Badge tone="neutral" className="ml-auto">
+          {t('form.words', { count: countWords(block.body) })}
+        </Badge>
+      </h3>
+      {task.data && (
+        <div className="rounded-xl bg-surface-2 p-3">
+          <p className="mb-1 text-sm font-bold text-text-2">{t('lesson.task')}</p>
+          <div lang="en" className="flex flex-col gap-2 italic">
+            <Paragraphs text={task.data.prompt} />
+          </div>
+        </div>
+      )}
+      <div lang="en" className="reading-text flex flex-col gap-3">
+        <Paragraphs text={block.body} />
+      </div>
+      {block.note && (
+        <p className="flex items-start gap-2 rounded-xl bg-primary-soft p-3 text-sm">
+          <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-link" />
+          <span lang="en">
+            <InlineMd text={block.note} />
+          </span>
+        </p>
+      )}
+    </section>
+  );
+}
+
+export function ChecklistBlock({ block }: { block: BlockOf<'checklist'> }) {
+  const { t } = useTranslation();
+  return (
+    <section className="card p-4">
+      <h3 className="mb-3 flex items-center gap-2 font-extrabold">
+        <ClipboardCheck aria-hidden className="size-5 text-success" />
+        {block.title ? <span lang="en">{block.title}</span> : t('lesson.checklist')}
+      </h3>
+      <ul lang="en" className="flex flex-col gap-2">
+        {block.items.map((s, i) => (
+          <li key={i} className="flex items-start gap-2">
+            <Square aria-hidden className="mt-1 size-4 shrink-0 text-text-2" />
+            <span>
+              <InlineMd text={s} />
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** Chart of a writing task, loaded by id. */
+export function ChartBlock({ taskId }: { taskId: string }) {
+  const task = useWritingTask(taskId);
+  if (task.isPending) return <Skeleton lines={6} />;
+  if (!task.data?.chart_data) return null;
+  return <TaskChart data={task.data.chart_data} />;
 }
 
 export function RuleBlock({ block }: { block: BlockOf<'rule'> }) {

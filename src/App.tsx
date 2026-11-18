@@ -8,6 +8,13 @@ import { Skeleton } from '@/components/ui/Display';
 import { ErrorPage, NotFoundPage, Placeholder } from '@/pages/StatusPages';
 
 const UiKitPage = lazy(() => import('@/pages/UiKitPage'));
+const HomePage = lazy(() => import('@/pages/HomePage'));
+const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
+const CategoryPage = lazy(() => import('@/pages/CategoryPage'));
+const LessonPage = lazy(() => import('@/pages/LessonPage'));
+const WritingPage = lazy(() => import('@/pages/WritingPage'));
+const WritingTaskPage = lazy(() => import('@/pages/WritingTaskPage'));
+const ReadingPage = lazy(() => import('@/pages/ReadingPage'));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -23,12 +30,20 @@ export const routes: RouteObject[] = [
     element: <AppShell />,
     errorElement: <ErrorPage />,
     children: [
-      { index: true, element: <Placeholder titleKey="placeholder.home" /> },
+      { index: true, element: lazyEl(<HomePage />) },
       { path: 'search', element: <Placeholder titleKey="placeholder.search" back /> },
       { path: 'favorites', element: <Placeholder titleKey="placeholder.favorites" back /> },
-      { path: 'reading/*', element: <Placeholder titleKey="placeholder.reading" /> },
-      { path: 'writing/*', element: <Placeholder titleKey="placeholder.writing" /> },
-      { path: 'grammar/*', element: <Placeholder titleKey="placeholder.grammar" /> },
+      { path: 'reading', element: lazyEl(<ReadingPage />) },
+      { path: 'reading/guides/:lessonSlug', element: lazyEl(<LessonPage section="reading" />) },
+      { path: 'reading/passages/:slug', element: <Placeholder titleKey="placeholder.passage" back /> },
+      { path: 'reading/mock', element: <Placeholder titleKey="placeholder.mock" back /> },
+      { path: 'writing', element: lazyEl(<WritingPage />) },
+      { path: 'writing/guides/:lessonSlug', element: lazyEl(<LessonPage section="writing" />) },
+      { path: 'writing/tasks/:taskId', element: lazyEl(<WritingTaskPage />) },
+      { path: 'writing/tasks/:taskId/write', element: <Placeholder titleKey="task.write" back /> },
+      { path: 'grammar', element: lazyEl(<GrammarPage />) },
+      { path: 'grammar/:categorySlug', element: lazyEl(<CategoryPage />) },
+      { path: 'grammar/:categorySlug/:lessonSlug', element: lazyEl(<LessonPage section="grammar" />) },
       { path: 'profile/*', element: <Placeholder titleKey="placeholder.profile" /> },
       { path: 'ui-kit', element: lazyEl(<UiKitPage />) },
       { path: '*', element: <NotFoundPage /> },

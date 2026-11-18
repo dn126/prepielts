@@ -57,6 +57,10 @@ const UI_PAIRS: [string, string][] = [
   ['focus', 'bg'],
   ['focus', 'surface'],
   ['primary', 'surface'],
+  ...[1, 2, 3, 4, 5, 6].flatMap((n): [string, string][] => [
+    [`chart-${n}`, 'surface'],
+    [`chart-${n}`, 'bg'],
+  ]),
 ];
 
 describe.each(Object.entries(themes))('theme %s', (_name, t) => {

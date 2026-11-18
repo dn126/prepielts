@@ -29,6 +29,13 @@
   --focus: #1d4ed8;
   --overlay: rgb(15 23 42 / 0.55);
   --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 1px 3px rgb(15 23 42 / 0.08);
+  /* Chart series: each ≥3:1 against surface (WCAG 1.4.11); series also differ by dash pattern / legend text */
+  --chart-1: #1d4ed8;
+  --chart-2: #b45309;
+  --chart-3: #15803d;
+  --chart-4: #7c3aed;
+  --chart-5: #be185d;
+  --chart-6: #0e7490;
 
   --font-scale: 1;
   --leading: 1.55;
@@ -64,6 +71,12 @@
   --focus: #8eb0ff;
   --overlay: rgb(0 0 0 / 0.7);
   --shadow: none;
+  --chart-1: #8eb0ff;
+  --chart-2: #fbbf24;
+  --chart-3: #4ade80;
+  --chart-4: #c4b5fd;
+  --chart-5: #f9a8d4;
+  --chart-6: #67e8f9;
 }
 
 :root[data-contrast='high'] {
@@ -88,6 +101,12 @@
   --focus: #000000;
   --focus-width: 4px;
   --shadow: none;
+  --chart-1: #1e3a8a;
+  --chart-2: #7c2d12;
+  --chart-3: #14532d;
+  --chart-4: #4c1d95;
+  --chart-5: #831843;
+  --chart-6: #164e63;
 }
 
 :root[data-theme='dark'][data-contrast='high'] {
@@ -110,6 +129,12 @@
   --warning: #fde68a;
   --warning-soft: #1c1405;
   --focus: #fde047;
+  --chart-1: #bfd3ff;
+  --chart-2: #fde68a;
+  --chart-3: #86efac;
+  --chart-4: #ddd6fe;
+  --chart-5: #fbcfe8;
+  --chart-6: #a5f3fc;
 }
 
 :root[data-font='atkinson'] {
