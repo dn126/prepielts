@@ -1,0 +1,540 @@
+{
+  "category_id": "writing-basics",
+  "lessons": [
+    {
+      "id": "writing-test-overview",
+      "title": "The IELTS Writing test: tasks, timing and marking",
+      "level": "B1",
+      "summary_kk": "IELTS Academic Writing бөлімі 60 минутқа созылады және екі тапсырмадан тұрады. Task 2 жалпы баллға Task 1-ден екі есе көп әсер етеді, сондықтан оған көбірек уақыт бөлген жөн.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The Academic Writing test lasts **60 minutes** and has **two tasks**. You manage the time yourself: nobody tells you when to stop Task 1 and start Task 2, and you may do the tasks in either order."
+        },
+        {
+          "type": "table",
+          "caption": "Task 1 and Task 2 at a glance",
+          "headers": ["Feature", "Task 1", "Task 2"],
+          "rows": [
+            ["What you write", "A report describing a graph, chart, table, process or map", "An essay responding to a point of view, an argument or a problem"],
+            ["Minimum length", "150 words", "250 words"],
+            ["Suggested time", "20 minutes", "40 minutes"],
+            ["Share of the Writing score", "About one third", "About two thirds"],
+            ["Your opinion", "Not included: report only what the visual shows", "Expected whenever the question asks for it"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Four marking criteria",
+          "body": "Each task is marked on **four criteria of equal weight**. The first criterion has a different name in each task, but the idea is the same: did you do what the task asked?"
+        },
+        {
+          "type": "table",
+          "caption": "What the examiner looks at",
+          "headers": ["Criterion", "In simple words"],
+          "rows": [
+            ["Task Achievement (Task 1) / Task Response (Task 2)", "Did you answer every part of the question, with a clear overview or position and enough relevant detail?"],
+            ["Coherence and Cohesion", "Is the answer logically organised into paragraphs, with ideas connected clearly?"],
+            ["Lexical Resource", "Do you use a range of vocabulary accurately and in a suitable style?"],
+            ["Grammatical Range and Accuracy", "Do you use a variety of sentence structures with few errors?"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "A 60-minute plan",
+          "items": [
+            "Task 1 (about 20 minutes): 3 minutes to study the visual and plan, 15 minutes to write, 2 minutes to check.",
+            "Task 2 (about 40 minutes): 5 minutes to analyse the question and plan, 30 minutes to write, 5 minutes to check.",
+            "Check the length: the computer-delivered test shows a word count; on paper, count the words in a typical line and multiply by the number of lines."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Writing 130 words for Task 1 to save time for Task 2.",
+              "right": "Write at least 150 words for Task 1.",
+              "why": "An answer below the minimum length loses marks for Task Achievement."
+            },
+            {
+              "wrong": "Using bullet points or notes in Task 2.",
+              "right": "Write full sentences organised into paragraphs.",
+              "why": "Note form is penalised in both tasks."
+            },
+            {
+              "wrong": "Copying whole sentences from the question.",
+              "right": "Paraphrase the question in your own words.",
+              "why": "Copied words do not show your own language ability."
+            },
+            {
+              "wrong": "Writing 450 words in Task 2 to impress the examiner.",
+              "right": "Aim for roughly 260–300 words and use the spare time to check.",
+              "why": "There is no extra credit for length, and longer answers usually contain more mistakes."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 2 is worth **twice as much** as Task 1. Many candidates therefore start with Task 2, so that it never gets rushed. Try both orders in practice and keep the one that works for you."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "What is the minimum length for Task 2?",
+          "options": [
+            { "key": "A", "text": "150 words" },
+            { "key": "B", "text": "200 words" },
+            { "key": "C", "text": "250 words" }
+          ],
+          "answer": ["C"],
+          "explanation": "Task 1 needs at least 150 words and Task 2 needs at least 250 words."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which task has a greater effect on your Writing score?",
+          "options": [
+            { "key": "A", "text": "Task 1" },
+            { "key": "B", "text": "Task 2" },
+            { "key": "C", "text": "Both tasks count equally" }
+          ],
+          "answer": ["B"],
+          "explanation": "Task 2 is worth about twice as much as Task 1, so it deserves about 40 of the 60 minutes."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which of these is NOT one of the four marking criteria?",
+          "options": [
+            { "key": "A", "text": "Lexical Resource" },
+            { "key": "B", "text": "Neatness of handwriting" },
+            { "key": "C", "text": "Coherence and Cohesion" }
+          ],
+          "answer": ["B"],
+          "explanation": "The criteria are Task Achievement/Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Handwriting is not marked, although it must be readable."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you do with your personal opinion in Task 1?",
+          "options": [
+            { "key": "A", "text": "Give it in the conclusion" },
+            { "key": "B", "text": "Give it in the introduction" },
+            { "key": "C", "text": "Leave it out completely" }
+          ],
+          "answer": ["C"],
+          "explanation": "Task 1 is an objective report: describe and compare what the visual shows, without giving your opinion."
+        },
+        {
+          "type": "gap",
+          "prompt": "The whole Academic Writing test lasts ___ minutes.",
+          "answer": ["60", "sixty"],
+          "word_limit": 1,
+          "explanation": "You have 60 minutes for both tasks together: about 20 for Task 1 and 40 for Task 2."
+        }
+      ]
+    },
+    {
+      "id": "academic-style",
+      "title": "Academic style: formal and objective",
+      "level": "B1",
+      "summary_kk": "Академиялық стиль ресми және объективті болады: қысқартулар, ауызекі сөздер мен you есімдігі қолданылмайды. Ойды сақтықпен білдіру үшін may, tend to, it is likely that сияқты тіркестер пайдаланылады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "IELTS reports and essays are **formal academic texts**. Formal does not mean complicated: it means clear, precise and objective. The examiner checks whether your vocabulary suits this style as part of Lexical Resource."
+        },
+        {
+          "type": "rule",
+          "title": "Five habits of academic style",
+          "body": "**1. No contractions:** *do not*, *it is*, *cannot* instead of *don't*, *it's*, *can't*.\n\n**2. No conversational words:** *kids*, *stuff*, *really*, *pretty good* → *children*, *things* or *items*, *very* or *considerably*, *fairly good*.\n\n**3. Do not address the reader:** replace *you* with *people*, *individuals* or a passive structure.\n\n**4. Hedge your claims:** *may*, *tend to*, *it is likely that*. Absolute claims with *always* or *everyone* are easy to disprove.\n\n**5. No exclamation marks, rhetorical questions or slang.**"
+        },
+        {
+          "type": "table",
+          "caption": "Informal → academic",
+          "headers": ["Informal", "Academic"],
+          "rows": [
+            ["a lot of people", "many people / a large number of people"],
+            ["kids", "children"],
+            ["get better", "improve"],
+            ["get worse", "deteriorate / decline"],
+            ["go up / go down", "rise / fall, increase / decrease"],
+            ["find out", "discover / establish"],
+            ["think about", "consider"],
+            ["big", "large / considerable / significant"],
+            ["like (for example)", "such as"]
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Hedging in action",
+          "items": [
+            { "en": "Social media **may** contribute to feelings of loneliness among teenagers." },
+            { "en": "Older people **tend to** read printed newspapers more than younger people." },
+            { "en": "**It is likely that** remote work will remain popular." },
+            { "en": "Longer school days **could** reduce the time children spend on sport." },
+            { "en": "**In many cases**, public transport is cheaper than driving." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "You can't learn a language without practice.",
+              "right": "It is difficult to learn a language without regular practice.",
+              "why": "Avoid *you* and contractions, and soften the claim."
+            },
+            {
+              "wrong": "Everyone knows that fast food is bad.",
+              "right": "Fast food is widely considered to be unhealthy.",
+              "why": "*Everyone knows* is an overgeneralisation, and *bad* is vague."
+            },
+            {
+              "wrong": "Prices went up a lot.",
+              "right": "Prices rose considerably.",
+              "why": "Phrasal verbs such as *go up* and the phrase *a lot* are conversational."
+            },
+            {
+              "wrong": "Why do people still drive to work? Because buses are slow!",
+              "right": "Many people still drive to work, possibly because buses are slow.",
+              "why": "Rhetorical questions and exclamation marks are informal."
+            }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Objective ways to present an idea",
+          "items": [
+            "It can be argued that …",
+            "There is a strong case for …",
+            "It is widely believed that …",
+            "This may be because …",
+            "This essay will argue that …"
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*I believe* and *In my view* are acceptable in Task 2 when you state your position, but do not repeat them in every paragraph, and never use them in Task 1."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is most appropriate for an academic essay?",
+          "options": [
+            { "key": "A", "text": "Kids today don't read enough books." },
+            { "key": "B", "text": "Kids today read way fewer books!" },
+            { "key": "C", "text": "Children today tend to read fewer books than in the past." }
+          ],
+          "answer": ["C"],
+          "explanation": "Option C uses a neutral word (*children*), no contraction, no exclamation mark and a hedge (*tend to*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Air quality in the city has ___ over the last decade.",
+          "options": [
+            { "key": "A", "text": "deteriorated" },
+            { "key": "B", "text": "got worse" },
+            { "key": "C", "text": "gone down the drain" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Deteriorate* is the formal equivalent of *get worse*; *go down the drain* is an informal idiom."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the full form of the contraction: *It's important to recycle.* → ___ important to recycle.",
+          "answer": ["It is"],
+          "word_limit": 2,
+          "explanation": "Academic writing avoids contractions, so *it's* becomes *it is*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Online learning ___ suit students who work full-time.",
+          "options": [
+            { "key": "A", "text": "will definitely" },
+            { "key": "B", "text": "may" },
+            { "key": "C", "text": "must" }
+          ],
+          "answer": ["B"],
+          "explanation": "*May* hedges the claim: it is true for many students, but not certainly for all of them."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the best academic version of: *If you exercise, you sleep better.*",
+          "options": [
+            { "key": "A", "text": "If you exercise, you'll sleep better, you know." },
+            { "key": "B", "text": "People who exercise regularly tend to sleep better." },
+            { "key": "C", "text": "Exercise and you sleep better!" }
+          ],
+          "answer": ["B"],
+          "explanation": "Option B replaces *you* with *people*, has no contraction or exclamation mark, and hedges with *tend to*."
+        }
+      ]
+    },
+    {
+      "id": "paraphrasing-the-task",
+      "title": "Paraphrasing the question",
+      "level": "B2",
+      "summary_kk": "Тапсырма сұрағын өз сөзіңізбен қайта жазу үшін синонимдер, сөз түрін өзгерту және сөйлем құрылымын өзгерту тәсілдері қолданылады. Мағынаны сақтау және тым күрделі сөздерден аулақ болу маңызды.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Your introduction should restate the question **in your own words**. A good paraphrase shows the examiner your range of vocabulary and grammar, and proves that you have understood the task. Copying the question shows neither."
+        },
+        {
+          "type": "rule",
+          "title": "Three techniques",
+          "body": "**1. Synonyms:** change key words: *important* → *significant*, *people* → *individuals*.\n\n**2. Word form:** change the part of speech: *the population grew* → *there was growth in the population*.\n\n**3. Structure:** change the word order or the voice: *Governments should fund museums* → *Museums should be funded by governments*.\n\nThe best paraphrases combine two or three techniques."
+        },
+        {
+          "type": "examples",
+          "title": "Question → paraphrase",
+          "items": [
+            {
+              "en": "Many people believe that **university education should be free**. → It is often argued that **students should not have to pay tuition fees**.",
+              "note": "synonyms + new structure"
+            },
+            {
+              "en": "The number of cars **has increased**. → There has been **an increase** in the number of cars.",
+              "note": "word form: verb → noun"
+            },
+            {
+              "en": "**Children** spend **too much time online**. → **Young people** spend **excessive amounts of time on the internet**.",
+              "note": "synonyms"
+            },
+            {
+              "en": "Some people think **technology isolates people**. → It is sometimes claimed that **modern devices make people more isolated**.",
+              "note": "synonyms + structure"
+            },
+            {
+              "en": "Cities **should invest** in public transport. → **Investment** in public transport **should be a priority** for cities.",
+              "note": "word form: verb → noun"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Choosing safe synonyms",
+          "headers": ["Original", "Good paraphrase", "Risky paraphrase"],
+          "rows": [
+            ["important", "significant / essential", "momentous (too strong)"],
+            ["children", "young people / the young", "kids (informal)"],
+            ["problem", "issue / challenge", "dilemma (different meaning)"],
+            ["increase", "rise / growth", "augmentation (unnatural)"],
+            ["public transport", "public transport (keep it)", "communal vehicles (unnatural)"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Paraphrase in four steps",
+          "items": [
+            "Underline the key words in the question.",
+            "Find a natural synonym or a new word form for two or three of them.",
+            "Change the structure of the sentence, for example active → passive or verb → noun.",
+            "Re-read your sentence: does it still mean exactly the same as the question?"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Some people think zoos should be closed. → Some individuals reckon zoos should be closed.",
+              "right": "It is sometimes argued that zoos no longer serve a useful purpose and should be shut down.",
+              "why": "Changing one or two words is not enough, and *reckon* is informal."
+            },
+            {
+              "wrong": "Governments should ban junk food adverts. → Governments should allow junk food adverts.",
+              "right": "Advertising for unhealthy food should be prohibited by the authorities.",
+              "why": "A paraphrase must keep the original meaning."
+            },
+            {
+              "wrong": "old people → aged persons of senior years",
+              "right": "older people / the elderly",
+              "why": "Over-complicated synonyms sound unnatural."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "You do not need to change **every** word. Topic words such as *public transport* or *the environment* can stay; change the words around them."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the best paraphrase of *Many young people cannot afford to buy a house*?",
+          "options": [
+            { "key": "A", "text": "Home ownership is beyond the financial reach of a large number of young adults." },
+            { "key": "B", "text": "Many young people cannot buy a house because they cannot afford it." },
+            { "key": "C", "text": "Many old people can afford to buy a house." }
+          ],
+          "answer": ["A"],
+          "explanation": "Option A changes the vocabulary and the structure but keeps the meaning. B repeats the original, and C changes the meaning."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*The government should spend more on healthcare.* Which paraphrase changes the meaning?",
+          "options": [
+            { "key": "A", "text": "Healthcare should receive greater public funding." },
+            { "key": "B", "text": "The state ought to increase its spending on medical services." },
+            { "key": "C", "text": "The government should reduce healthcare costs for patients." }
+          ],
+          "answer": ["C"],
+          "explanation": "Reducing costs for patients is a different idea from spending more public money on healthcare."
+        },
+        {
+          "type": "gap",
+          "prompt": "Change the verb into a noun: *Crime has fallen.* → There has been a ___ in crime.",
+          "answer": ["fall", "decline", "decrease", "drop", "reduction"],
+          "word_limit": 1,
+          "explanation": "The verb *fall* becomes a noun (*a fall*, *a decline*, *a drop*) after *there has been a …*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word is the most natural synonym for *problem* in an essay?",
+          "options": [
+            { "key": "A", "text": "dilemma" },
+            { "key": "B", "text": "issue" },
+            { "key": "C", "text": "trouble" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Issue* is neutral and academic. A *dilemma* is a difficult choice, and *trouble* is less formal and usually uncountable."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which technique is used? *Cities should invest in cycling.* → *Investment in cycling should be a priority for cities.*",
+          "options": [
+            { "key": "A", "text": "Changing a verb into a noun" },
+            { "key": "B", "text": "Using an antonym" },
+            { "key": "C", "text": "Adding an example" }
+          ],
+          "answer": ["A"],
+          "explanation": "The verb *invest* becomes the noun *investment*, which also changes the structure of the sentence."
+        }
+      ]
+    },
+    {
+      "id": "planning-paragraphs",
+      "title": "Planning and building paragraphs",
+      "level": "B1",
+      "summary_kk": "Жақсы абзац бір негізгі ойға арналады: ол тақырыптық сөйлемнен басталып, түсіндірме мен мысал арқылы дамиды. Жазуды бастамас бұрын 5 минут жоспар құру уақытты үнемдейді.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Examiners reward answers that are **logically organised**. The simplest way to achieve this is to develop **one main idea per paragraph** and to introduce it with a clear topic sentence."
+        },
+        {
+          "type": "structure",
+          "title": "The PEEL paragraph",
+          "items": [
+            { "label": "Point", "text": "A topic sentence that states the main idea of the paragraph." },
+            { "label": "Explain", "text": "One or two sentences that explain why or how the point is true." },
+            { "label": "Example", "text": "A specific example: a typical situation, a group of people or a likely consequence. Do not invent statistics." },
+            { "label": "Link", "text": "A final sentence that connects the idea back to the question or to your position." }
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "A PEEL body paragraph",
+          "body": "**One major advantage of studying online is flexibility.** Learners can watch lectures and complete tasks at any time of day, so they can combine their studies with a job or family responsibilities. For example, a parent working full-time could study in the evening once the children are asleep, which would be impossible with a fixed timetable. Therefore, online courses open higher education to people who would otherwise be excluded.",
+          "note": "Point (in bold) → Explain → Example → Link."
+        },
+        {
+          "type": "rule",
+          "title": "Topic sentences",
+          "body": "A topic sentence is **general enough** to cover the whole paragraph but **specific enough** to show one clear idea.\n\n*Too general:* Technology is important.\n\n*Too specific:* My phone has a large screen.\n\n*Good:* Smartphones have changed the way students access information."
+        },
+        {
+          "type": "steps",
+          "title": "A 5-minute plan for Task 2",
+          "items": [
+            "Identify the question type and underline every part you must answer.",
+            "Decide your position, if the question asks for one.",
+            "Note two main ideas, one for each body paragraph.",
+            "Add one explanation and one example to each idea.",
+            "Write a one-line thesis for the introduction."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "One paragraph containing three unrelated ideas.",
+              "right": "Separate paragraphs, each with one main idea.",
+              "why": "Mixed ideas weaken coherence."
+            },
+            {
+              "wrong": "A single sentence used as a body paragraph.",
+              "right": "A paragraph of four to six sentences that develops the idea.",
+              "why": "Ideas must be explained and supported, not just stated."
+            },
+            {
+              "wrong": "Research shows that 87% of students prefer online classes.",
+              "right": "Many students appear to prefer the flexibility of online classes.",
+              "why": "Invented statistics are not convincing; realistic, general examples are better."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Leave a blank line between paragraphs. The examiner must be able to **see** your paragraphs at a glance."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the best topic sentence for a paragraph about the health benefits of cycling to work?",
+          "options": [
+            { "key": "A", "text": "Cycling is a popular hobby." },
+            { "key": "B", "text": "Cycling to work can significantly improve physical fitness." },
+            { "key": "C", "text": "My bicycle was quite expensive." }
+          ],
+          "answer": ["B"],
+          "explanation": "Option B states one clear idea that the paragraph can develop. A is too general, and C is personal and off-topic."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In a PEEL paragraph, what does the final L stand for?",
+          "options": [
+            { "key": "A", "text": "Link" },
+            { "key": "B", "text": "List" },
+            { "key": "C", "text": "Language" }
+          ],
+          "answer": ["A"],
+          "explanation": "PEEL = Point, Explain, Example, Link. The link connects the paragraph back to the question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which example is most suitable for an IELTS essay?",
+          "options": [
+            { "key": "A", "text": "A recent study proved that 92.4% of teenagers are addicted to games." },
+            { "key": "B", "text": "A student who spends hours gaming every evening may have little time left for homework." },
+            { "key": "C", "text": "Everybody knows that games are bad." }
+          ],
+          "answer": ["B"],
+          "explanation": "Option B is a realistic, specific situation. A invents a precise statistic, and C is an overgeneralisation."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How many main ideas should a body paragraph usually develop?",
+          "options": [
+            { "key": "A", "text": "Three or more" },
+            { "key": "B", "text": "As many as possible" },
+            { "key": "C", "text": "One" }
+          ],
+          "answer": ["C"],
+          "explanation": "One main idea per paragraph keeps the essay coherent and gives you space to explain it fully."
+        },
+        {
+          "type": "gap",
+          "prompt": "The first sentence of a paragraph, which states its main idea, is called the ___ sentence.",
+          "answer": ["topic"],
+          "word_limit": 1,
+          "explanation": "The topic sentence introduces the main idea; the other sentences explain and support it."
+        }
+      ]
+    }
+  ]
+}

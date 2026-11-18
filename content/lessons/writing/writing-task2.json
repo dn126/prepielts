@@ -1,0 +1,808 @@
+{
+  "category_id": "writing-task2",
+  "lessons": [
+    {
+      "id": "task2-overview",
+      "title": "Task 2: question types and essay structure",
+      "level": "B1",
+      "summary_kk": "Task 2 сұрақтарының бес негізгі түрі бар: пікір, талқылау, артықшылық пен кемшілік, мәселе мен шешім және екі сұрақты эссе. Сұрақ түрін дұрыс анықтау эссе құрылымын таңдауға көмектеседі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In Task 2 you write an essay of **at least 250 words** in about **40 minutes**. The question has two parts: a statement about an issue and an **instruction** that tells you what to do. The instruction decides the structure of your essay."
+        },
+        {
+          "type": "table",
+          "caption": "The five Task 2 question types",
+          "headers": ["Type", "Typical instruction", "What you must do"],
+          "rows": [
+            ["Opinion", "To what extent do you agree or disagree?", "Give a clear position and support it throughout."],
+            ["Discussion", "Discuss both views and give your own opinion.", "Explain both views fairly, then say which you support."],
+            ["Advantages and disadvantages", "Do the advantages outweigh the disadvantages?", "Weigh both sides and say which is stronger."],
+            ["Problem and solution", "What are the causes (or problems)? What can be done?", "Explain causes or problems, then matching solutions."],
+            ["Two-part question", "Why is this happening? Is it a positive or negative development?", "Answer both questions directly, one per paragraph."]
+          ]
+        },
+        {
+          "type": "structure",
+          "title": "A four-paragraph essay",
+          "items": [
+            { "label": "Introduction (40–50 words)", "text": "Paraphrase the topic and give your thesis: your answer to the question." },
+            { "label": "Body paragraph 1 (90–100 words)", "text": "The first main idea, explained and supported with an example." },
+            { "label": "Body paragraph 2 (90–100 words)", "text": "The second main idea, or the other side of the argument." },
+            { "label": "Conclusion (30–40 words)", "text": "Summarise the main ideas and restate your position. No new ideas." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Using your 40 minutes",
+          "items": [
+            "5 minutes: analyse the question and plan.",
+            "30 minutes: write the four paragraphs.",
+            "5 minutes: check grammar and spelling, and make sure every part of the question is answered."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Writing about the general topic (for example, *technology*) instead of the specific question.",
+              "right": "Answer the exact question, for example whether smartphones harm students' concentration.",
+              "why": "Answers that drift from the question score low for Task Response."
+            },
+            {
+              "wrong": "Answering only one part of a two-part question.",
+              "right": "Give each question its own body paragraph.",
+              "why": "Every part of the task must be addressed."
+            },
+            {
+              "wrong": "Changing your position in the conclusion.",
+              "right": "Keep the same position from the introduction to the conclusion.",
+              "why": "An inconsistent position confuses the reader."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Read the instruction twice. A question with **and** or with **two question marks** usually contains two tasks: underline both before you plan."
+        },
+        {
+          "type": "checklist",
+          "title": "Before you finish",
+          "items": [
+            "Every part of the question is answered.",
+            "My position is clear in the introduction and in the conclusion.",
+            "Each body paragraph has one main idea.",
+            "I have written at least 250 words.",
+            "There are no bullet points or headings."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*Some people say that museums should be free. To what extent do you agree or disagree?* What type of question is this?",
+          "options": [
+            { "key": "A", "text": "Discussion" },
+            { "key": "B", "text": "Opinion" },
+            { "key": "C", "text": "Problem and solution" }
+          ],
+          "answer": ["B"],
+          "explanation": "*To what extent do you agree or disagree?* asks for your own position, so it is an opinion question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Discuss both these views and give your own opinion.* What must your essay include?",
+          "options": [
+            { "key": "A", "text": "Both views, but no opinion" },
+            { "key": "B", "text": "Only the view you agree with" },
+            { "key": "C", "text": "Both views and your own opinion" }
+          ],
+          "answer": ["C"],
+          "explanation": "The instruction has two parts: discuss both views, and give your opinion. Missing either part lowers Task Response."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Why do many people move to big cities? Is this a positive or negative development?* How many questions must you answer?",
+          "options": [
+            { "key": "A", "text": "Two" },
+            { "key": "B", "text": "One" },
+            { "key": "C", "text": "Three" }
+          ],
+          "answer": ["A"],
+          "explanation": "There are two question marks: one asks for reasons, the other for your evaluation."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should a Task 2 conclusion contain?",
+          "options": [
+            { "key": "A", "text": "A new argument" },
+            { "key": "B", "text": "A summary of the main ideas and your restated position" },
+            { "key": "C", "text": "A list of extra examples" }
+          ],
+          "answer": ["B"],
+          "explanation": "A conclusion only summarises and restates; new arguments and examples belong in the body paragraphs."
+        },
+        {
+          "type": "gap",
+          "prompt": "The sentence in the introduction that gives your answer to the question is called the ___ statement.",
+          "answer": ["thesis"],
+          "word_limit": 1,
+          "explanation": "The thesis statement tells the examiner your position or what the essay will do."
+        }
+      ]
+    },
+    {
+      "id": "task2-opinion",
+      "title": "Opinion essays: agree or disagree",
+      "level": "B2",
+      "summary_kk": "Пікір эссесінде өз позицияңызды кіріспеде анық айтып, оны бүкіл эсседе дәлелдейсіз. Толық келісу, толық келіспеу немесе ішінара келісу позициясының бәрі дұрыс, бастысы ол дәйекті болсын.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "An opinion essay asks **how far you agree** with a statement. There is no correct answer: the examiner marks how clearly you present and support your position, not which side you choose."
+        },
+        {
+          "type": "table",
+          "caption": "Choosing your position",
+          "headers": ["Position", "Thesis example", "Body paragraphs"],
+          "rows": [
+            ["Completely agree", "I strongly believe that university education should be free for all.", "Two reasons why you agree."],
+            ["Completely disagree", "In my view, students should contribute to the cost of their degree.", "Two reasons why you disagree."],
+            ["Partly agree", "Although free tuition has clear benefits, I believe it should be limited to students from low-income families.", "Paragraph 1: the benefits you accept. Paragraph 2: your reservation."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Keep one position",
+          "body": "State your position in the **introduction**, support it in **both body paragraphs** and repeat it in the **conclusion**. A *partly agree* answer is perfectly acceptable, but it must still say clearly where you stand."
+        },
+        {
+          "type": "phrases",
+          "title": "Giving your opinion",
+          "items": [
+            "I strongly agree / disagree that …",
+            "In my view, …",
+            "I am convinced that …",
+            "While I accept that …, I believe …",
+            "It seems to me that …",
+            "For these reasons, I believe that …"
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "Sample answer (partly agree)",
+          "task_id": "t2-free-university",
+          "body": "In many countries, students have to pay considerable fees to attend university, and some people argue that the state should cover these costs for everyone. While I agree that higher education should be accessible to all, I believe that free tuition should be offered mainly to students who cannot afford to pay.\n\nOn the one hand, there are strong reasons for removing fees. Talented young people from poorer families are often discouraged by the prospect of large debts, so they may decide not to apply at all. This is unfair to the individuals concerned, and it is also a loss for society, which needs well-trained doctors, engineers and teachers. In addition, graduates without debt are free to choose careers based on interest rather than salary. Free tuition would help to ensure that ability, rather than wealth, decides who studies at university.\n\nOn the other hand, making university free for every student would place a heavy burden on public budgets. The money would have to come from taxes, including taxes paid by people who never attended university and who often earn less than graduates. Moreover, wealthy families who could easily pay would receive the same support as those in genuine need. A system of means-tested grants, in which help depends on family income, would direct public money where it is most useful and leave more funding for schools and hospitals.\n\nIn conclusion, although free higher education for all may appear fair, I believe it would be an inefficient use of public money. Governments should instead guarantee free tuition for students from low-income households, so that no capable young person is prevented from studying by financial difficulties.",
+          "note": "The thesis (end of paragraph 1) and the conclusion express the same partly-agree position."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Some people agree and some people disagree. There are many opinions on this topic.",
+              "right": "I partly agree: free tuition is fair, but it should depend on family income.",
+              "why": "A thesis must give **your** position, not describe other people's."
+            },
+            {
+              "wrong": "Writing *I agree* in the introduction and *I disagree* in the conclusion.",
+              "right": "Keep the same position throughout the essay.",
+              "why": "An inconsistent position lowers your Task Response score."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Choose the position you can **support most easily in English**, not necessarily the one you hold most strongly in real life."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a clear thesis for an opinion essay?",
+          "options": [
+            { "key": "A", "text": "This essay will talk about university fees." },
+            { "key": "B", "text": "There are advantages and disadvantages to free education." },
+            { "key": "C", "text": "I believe that university education should be free only for students from low-income families." }
+          ],
+          "answer": ["C"],
+          "explanation": "Only option C states the writer's own position. A and B announce the topic without answering the question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Is a *partly agree* position acceptable in an opinion essay?",
+          "options": [
+            { "key": "A", "text": "Yes, if it is stated clearly and supported" },
+            { "key": "B", "text": "No, you must completely agree or disagree" },
+            { "key": "C", "text": "Only if you mention it in the conclusion" }
+          ],
+          "answer": ["A"],
+          "explanation": "Any position is acceptable as long as it is clear, consistent and supported throughout the essay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where should your opinion first appear?",
+          "options": [
+            { "key": "A", "text": "Only in the conclusion" },
+            { "key": "B", "text": "In the introduction" },
+            { "key": "C", "text": "In the second body paragraph" }
+          ],
+          "answer": ["B"],
+          "explanation": "The thesis in the introduction tells the examiner your position from the start; the conclusion repeats it."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase introduces a concession before your opinion?",
+          "options": [
+            { "key": "A", "text": "For example, …" },
+            { "key": "B", "text": "In conclusion, …" },
+            { "key": "C", "text": "While I accept that …" }
+          ],
+          "answer": ["C"],
+          "explanation": "*While I accept that …* admits a point from the other side before you give your own view."
+        }
+      ]
+    },
+    {
+      "id": "task2-discussion",
+      "title": "Discussion essays: both views and your opinion",
+      "level": "B2",
+      "summary_kk": "Талқылау эссесінде екі көзқарасты да әділ түсіндіріп, өз пікіріңізді айтасыз. Әр көзқарасқа жеке абзац бөлінеді, ал өз пікіріңіз кіріспеде және қорытындыда көрсетіледі.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A discussion question presents **two opposing views**. You must explain **both** of them and then give **your own opinion**. Forgetting the opinion is one of the most common reasons for a low Task Response score."
+        },
+        {
+          "type": "structure",
+          "title": "Discussion essay plan",
+          "items": [
+            { "label": "Introduction", "text": "Paraphrase both views and state which one you support." },
+            { "label": "Body 1", "text": "The view you do not support: explain it fairly, with reasons." },
+            { "label": "Body 2", "text": "The view you support: explain it and show why it is stronger." },
+            { "label": "Conclusion", "text": "Summarise both views and restate your opinion." }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Report other views, then evaluate",
+          "body": "When you explain a view you do not hold, **report** it: *Supporters of office work argue that …*, *Those in favour of … claim that …*\n\nWhen you give your own view, use **first-person or evaluative** language: *I believe …*, *The stronger argument, in my view, is …*"
+        },
+        {
+          "type": "phrases",
+          "title": "Presenting other people's views",
+          "items": [
+            "Some people argue that …",
+            "Those in favour of … point out that …",
+            "Supporters of this view claim that …",
+            "Opponents, however, maintain that …",
+            "There is some truth in this argument, but …"
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "Sample answer",
+          "task_id": "t2-remote-work",
+          "body": "Since the spread of high-speed internet, many employers have allowed staff to work from home. Some people believe this improves productivity, whereas others argue that employees achieve more in an office. In my view, most people work more effectively from home, provided that they still meet their colleagues regularly.\n\nSupporters of office work point out that a shared workplace makes cooperation easier. When colleagues sit near each other, they can solve problems quickly through short conversations instead of long chains of emails. Offices also separate work from private life, which helps many people concentrate. A young employee sharing a small flat, for instance, may find it difficult to focus at a kitchen table surrounded by family members. In addition, new employees often learn their jobs faster by watching experienced colleagues at work.\n\nOn the other hand, those in favour of remote work argue that it removes many daily distractions and wasted hours. Employees who do not commute save time and energy, which they can spend on their tasks or on rest. In addition, people working from home are often free to organise their day around the periods when they concentrate best. For tasks that require long periods of quiet, such as writing reports or analysing data, a home office can be far more productive than a noisy open-plan room. Avoiding crowded trains and traffic jams may also leave employees less tired at the end of the day.\n\nIn conclusion, offices support teamwork and a clear routine, but home working offers fewer interruptions and greater flexibility. I therefore believe that most employees are more productive at home, as long as they spend some time with their colleagues in person.",
+          "note": "Body 1 reports the view the writer does not support; Body 2 explains the stronger view, which leads into the conclusion."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Describing both views and ending with *Both views have merit.*",
+              "right": "Both views have merit, but I believe that …",
+              "why": "The instruction asks for **your own** opinion."
+            },
+            {
+              "wrong": "Mixing both views in every paragraph.",
+              "right": "Give each view its own body paragraph.",
+              "why": "Clear paragraphing makes the discussion easy to follow."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Put the view you **disagree with first**. Your essay then moves naturally towards your own opinion, and the conclusion follows directly from the second body paragraph."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "What is missing from this introduction? *Some people prefer working at home, while others prefer the office. This essay will look at both sides.*",
+          "options": [
+            { "key": "A", "text": "A paraphrase of the two views" },
+            { "key": "B", "text": "The writer's own opinion" },
+            { "key": "C", "text": "A topic sentence" }
+          ],
+          "answer": ["B"],
+          "explanation": "The instruction asks for your own opinion, so the introduction should already say which view you support."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase reports a view without agreeing with it?",
+          "options": [
+            { "key": "A", "text": "Supporters of this idea claim that …" },
+            { "key": "B", "text": "I am convinced that …" },
+            { "key": "C", "text": "In my opinion, …" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Supporters … claim* reports what other people think; B and C express the writer's own view."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why do many writers put the view they disagree with first?",
+          "options": [
+            { "key": "A", "text": "It leads naturally to their own opinion in the conclusion." },
+            { "key": "B", "text": "Examiners require this order." },
+            { "key": "C", "text": "It makes the essay longer." }
+          ],
+          "answer": ["A"],
+          "explanation": "No order is compulsory, but ending the body with your own view makes the argument flow into the conclusion."
+        },
+        {
+          "type": "gap",
+          "prompt": "There is some ___ in this argument, but I believe the opposite view is stronger.",
+          "answer": ["truth", "merit"],
+          "word_limit": 1,
+          "explanation": "*There is some truth / merit in this argument* accepts part of a view before you reject it."
+        }
+      ]
+    },
+    {
+      "id": "task2-advantages-disadvantages",
+      "title": "Advantages and disadvantages essays",
+      "level": "B2",
+      "summary_kk": "Бұл эсседе артықшылықтар мен кемшіліктерді салыстырып, қайсысы басым екенін нақты айту керек. Outweigh сұрағына жауап кіріспеде де, қорытындыда да көрінуі тиіс.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Questions about advantages and disadvantages come in two forms. *Discuss the advantages and disadvantages* asks you to describe both sides. *Do the advantages outweigh the disadvantages?* also asks you to **judge which side is stronger**, and that judgement is your opinion."
+        },
+        {
+          "type": "table",
+          "caption": "Two versions of the question",
+          "headers": ["Instruction", "What to do"],
+          "rows": [
+            ["Discuss the advantages and disadvantages.", "Describe both sides in a balanced way; an opinion is not required."],
+            ["Do the advantages outweigh the disadvantages?", "Describe both sides and state clearly which is greater."]
+          ]
+        },
+        {
+          "type": "structure",
+          "title": "Outweigh essay plan",
+          "items": [
+            { "label": "Introduction", "text": "Paraphrase the situation and give your judgement, e.g. the benefits are greater." },
+            { "label": "Body 1", "text": "The weaker side: explain it fairly." },
+            { "label": "Body 2", "text": "The stronger side: explain why it matters more." },
+            { "label": "Conclusion", "text": "Summarise both sides and restate your judgement." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Weighing up",
+          "items": [
+            "The main benefit of … is that …",
+            "A further advantage is …",
+            "The most serious drawback is …",
+            "Admittedly, …",
+            "These drawbacks are minor compared with …",
+            "On balance, the advantages outweigh the disadvantages."
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "Sample answer",
+          "task_id": "t2-car-free-centres",
+          "body": "In recent years, several cities have banned private cars from their central districts. Although this policy causes some inconvenience, I believe that its benefits for public health and city life are far greater.\n\nAdmittedly, closing city centres to cars creates difficulties for certain groups. Elderly and disabled residents may find it harder to reach shops or medical appointments if they cannot drive to the door. Small businesses may also worry that customers who live in the suburbs will choose out-of-town shopping centres with large car parks instead. These concerns are real, and a city that introduces a ban without improving the alternatives could see some shops lose trade. Delivery companies and tradespeople, who need vehicles to carry goods and tools, may also face higher costs.\n\nHowever, the advantages of car-free centres are considerably more significant. The most obvious benefit is cleaner air, since traffic is a major source of pollution in crowded streets. Less pollution and noise, as well as fewer road accidents, are likely to improve residents' health and make the centre a more pleasant place to live. Furthermore, space previously used for roads and parking can be turned into pedestrian zones, cycle lanes and green areas. Such spaces often attract more visitors on foot, which may actually help local cafés and shops. Most of the drawbacks mentioned above can also be reduced, for example by providing frequent buses and special access permits for disabled drivers.\n\nIn conclusion, while banning cars from city centres may be inconvenient for some people, these problems can largely be solved. On balance, the improvements in air quality, safety and public space clearly outweigh the disadvantages.",
+          "note": "The weaker side comes first and is answered in the second body paragraph, which leads to the judgement in the conclusion."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Listing five advantages and five disadvantages in short sentences.",
+              "right": "Develop two or three points on each side with explanations.",
+              "why": "Depth is rewarded more than a long list."
+            },
+            {
+              "wrong": "There are both advantages and disadvantages. (no judgement)",
+              "right": "On balance, I believe the advantages outweigh the disadvantages.",
+              "why": "An *outweigh* question requires a clear judgement."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Use *outweigh* correctly: **the advantages outweigh the disadvantages**. It is a transitive verb, so no preposition or *than* follows it."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*Do the advantages outweigh the disadvantages?* What must your essay include?",
+          "options": [
+            { "key": "A", "text": "A clear judgement about which side is stronger" },
+            { "key": "B", "text": "Only the advantages" },
+            { "key": "C", "text": "A list of solutions" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Outweigh* asks you to compare the two sides and decide which is greater."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The benefits outweigh than the drawbacks." },
+            { "key": "B", "text": "The benefits are outweigh the drawbacks." },
+            { "key": "C", "text": "The benefits outweigh the drawbacks." }
+          ],
+          "answer": ["C"],
+          "explanation": "*Outweigh* is a transitive verb: subject + outweigh + object, with no *than* and no *be*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In an outweigh essay that favours the advantages, which body paragraph usually comes second?",
+          "options": [
+            { "key": "A", "text": "The disadvantages" },
+            { "key": "B", "text": "The advantages" },
+            { "key": "C", "text": "A summary of both sides" }
+          ],
+          "answer": ["B"],
+          "explanation": "The stronger side usually comes second, so that the essay builds towards your judgement."
+        },
+        {
+          "type": "gap",
+          "prompt": "On ___, the advantages of the policy are greater than its disadvantages.",
+          "answer": ["balance"],
+          "word_limit": 1,
+          "explanation": "*On balance* means *after considering both sides* and introduces your final judgement."
+        }
+      ]
+    },
+    {
+      "id": "task2-problem-solution",
+      "title": "Problem and solution essays",
+      "level": "B2",
+      "summary_kk": "Мәселе мен шешім эссесінде алдымен себептерді немесе мәселелерді түсіндіріп, содан кейін оларға сәйкес нақты шешімдер ұсынасыз. Әр шешім жоғарыда аталған себеппен байланысты болуы керек.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "These questions ask you to explain **causes** or **problems** and then suggest **solutions**. Read the instruction carefully: *causes and solutions* is not the same task as *problems and solutions*."
+        },
+        {
+          "type": "structure",
+          "title": "Problem and solution plan",
+          "items": [
+            { "label": "Introduction", "text": "Paraphrase the issue and outline what the essay will do." },
+            { "label": "Body 1", "text": "Two causes (or problems), each explained." },
+            { "label": "Body 2", "text": "A solution for each cause, saying who should act and how." },
+            { "label": "Conclusion", "text": "Summarise the causes and the most important solutions." }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Match solutions to causes",
+          "body": "The strongest essays link each solution to a cause from the first body paragraph. If cause 1 is *supermarket promotions*, solution 1 should deal with supermarkets, not with something new.\n\nMake solutions **specific**: say **who** should act and **how**. *The government should do something* is too vague."
+        },
+        {
+          "type": "phrases",
+          "title": "Causes and solutions",
+          "items": [
+            "One of the main causes of … is …",
+            "This problem stems from …",
+            "This is largely due to …",
+            "One effective solution would be to …",
+            "Local authorities could … by …",
+            "This measure would …, which would in turn …"
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "Sample answer",
+          "task_id": "t2-food-waste",
+          "body": "In many parts of the world, households and businesses throw away large quantities of edible food. This essay will examine the main reasons for this problem and suggest some practical ways to tackle it.\n\nThere are two main causes of food waste. The first is the way people shop. Supermarkets often encourage customers to buy more than they need through offers such as *buy one, get one free*, and much of this extra food goes off before it can be eaten. Busy households also tend to shop once a week and overestimate how much they will cook. The second cause is confusion about date labels. Many consumers do not understand the difference between a *best before* date, which relates to quality, and a *use by* date, which relates to safety. As a result, they throw away food that is still perfectly safe to eat.\n\nFortunately, both causes can be addressed. Firstly, governments could discourage multi-buy promotions on fresh products and require large supermarkets to donate unsold food to charities instead of throwing it away. This would reduce waste in shops and help people in need at the same time. Secondly, clearer labelling, supported by public information campaigns, would help consumers decide when food is genuinely unsafe. Schools could also teach children basic skills such as meal planning and using leftovers, so that the next generation wastes less.\n\nIn conclusion, food waste is largely caused by shopping habits that encourage over-buying and by misunderstanding of date labels. Limiting certain promotions, redistributing surplus food and educating the public would significantly reduce the amount of food that ends up in the bin.",
+          "note": "Each solution in paragraph 3 answers one cause from paragraph 2: promotions → limits and donations; labels → clearer labelling and education."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The government should solve this problem.",
+              "right": "Local councils could collect food waste separately and turn it into compost.",
+              "why": "Say who should act and how."
+            },
+            {
+              "wrong": "Explaining the effects of food waste when the question asks for its causes.",
+              "right": "Explain why food is wasted, for example shopping habits or confusing date labels.",
+              "why": "Answer the question that is asked."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Two well-developed causes and two matching solutions are better than five of each listed briefly."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The question asks for causes and solutions. Which body paragraph topic is off-task?",
+          "options": [
+            { "key": "A", "text": "Why people buy more food than they need" },
+            { "key": "B", "text": "How food waste harms the environment" },
+            { "key": "C", "text": "How education campaigns could help" }
+          ],
+          "answer": ["B"],
+          "explanation": "Harm to the environment is an effect, not a cause or a solution, so it does not answer this question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which solution is the most specific?",
+          "options": [
+            { "key": "A", "text": "Something must be done about waste." },
+            { "key": "B", "text": "People should change." },
+            { "key": "C", "text": "Supermarkets could be required to donate unsold food to charities." }
+          ],
+          "answer": ["C"],
+          "explanation": "Option C says who should act (supermarkets) and how (donating unsold food)."
+        },
+        {
+          "type": "gap",
+          "prompt": "This problem largely stems ___ poor planning.",
+          "answer": ["from"],
+          "word_limit": 1,
+          "explanation": "The verb *stem* takes the preposition *from*: a problem *stems from* its cause."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why should each solution match a cause?",
+          "options": [
+            { "key": "A", "text": "It makes the essay coherent and fully relevant." },
+            { "key": "B", "text": "It is needed to reach 250 words." },
+            { "key": "C", "text": "Examiners read only the conclusion." }
+          ],
+          "answer": ["A"],
+          "explanation": "Linking solutions to causes shows a logical argument and keeps every paragraph relevant to the question."
+        }
+      ]
+    },
+    {
+      "id": "task2-two-part",
+      "title": "Two-part questions",
+      "level": "B2",
+      "summary_kk": "Екі сұрақты эссе екі түрлі сұраққа жауап беруді талап етеді, сондықтан әр сұраққа жеке абзац арнаған дұрыс. Кіріспеде екі сұраққа да қысқа жауап беріледі.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A two-part question ends with **two separate questions**. They are often quite different: one may ask for reasons, the other for your evaluation. Both must be answered fully."
+        },
+        {
+          "type": "structure",
+          "title": "Two-part essay plan",
+          "items": [
+            { "label": "Introduction", "text": "Paraphrase the situation and give a short answer to both questions." },
+            { "label": "Body 1", "text": "A full answer to the first question." },
+            { "label": "Body 2", "text": "A full answer to the second question." },
+            { "label": "Conclusion", "text": "Summarise both answers." }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Common question pairs",
+          "items": [
+            { "en": "Why is this happening? Is it a positive or negative development?" },
+            { "en": "What are the reasons for this trend? What effects does it have on society?" },
+            { "en": "Why do people choose to do this? How can others be encouraged to do the same?" },
+            { "en": "What problems does this cause? How can they be solved?", "note": "close to a problem and solution question" }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Answer each question directly",
+          "body": "Start each body paragraph with a topic sentence that **echoes the question**: *There are several reasons why people spend so long on their phones.* / *In my view, this development is largely negative.* The examiner should be able to find each answer in seconds."
+        },
+        {
+          "type": "sample",
+          "title": "Sample answer",
+          "task_id": "t2-smartphones",
+          "body": "Nowadays, it is common to see people looking at their phones on buses, in cafés and even while walking. This essay will explain why smartphone use has become so widespread and argue that, despite some benefits, the trend is largely negative.\n\nThere are several reasons why people spend so many hours on their phones. Firstly, smartphones combine many devices in one: they serve as a map, a camera, a bank and a source of news, so people pick them up for practical reasons many times a day. Secondly, many apps are deliberately designed to hold attention. Endless feeds and constant notifications encourage users to keep scrolling long after they intended to stop. Finally, for many people the phone has become the main way of keeping in touch with friends, which makes it difficult to put down.\n\nIn my view, this development is mainly negative. It is true that smartphones make daily tasks more convenient and allow people to stay connected with distant relatives. However, heavy use often replaces activities that are important for well-being, such as sleep, exercise and face-to-face conversation. Students who check their phones constantly may also find it harder to concentrate on reading or homework for long periods. In addition, people who are always online can feel pressure to respond immediately, which may increase stress.\n\nIn conclusion, people spend long hours on their smartphones because the devices are extremely useful and because many apps are designed to be hard to leave. Although this brings some convenience, I believe that its effects on health, concentration and relationships make it a largely negative development.",
+          "note": "Each body paragraph opens with a topic sentence that answers one of the two questions."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Two paragraphs about reasons and one sentence about whether the trend is positive or negative.",
+              "right": "Give each question a full body paragraph.",
+              "why": "Both parts of the task are equally important."
+            },
+            {
+              "wrong": "*Is this positive or negative?* → It has positive and negative sides.",
+              "right": "Although it has some benefits, I believe this trend is mainly negative.",
+              "why": "Give a clear answer; a balanced view is fine if you say which side is stronger."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Copy the two question words (*Why …? Is this …?*) into your plan and tick them off when you have answered each one."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*Why do many young people study abroad? What are the benefits for their home country?* How should you organise the body?",
+          "options": [
+            { "key": "A", "text": "One paragraph for the reasons and one for the benefits" },
+            { "key": "B", "text": "Two paragraphs about the reasons" },
+            { "key": "C", "text": "One long paragraph that mixes both answers" }
+          ],
+          "answer": ["A"],
+          "explanation": "Each question gets its own body paragraph, so both answers are complete and easy to find."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which topic sentence best answers *Is this a positive or negative development?*",
+          "options": [
+            { "key": "A", "text": "Smartphones were invented many years ago." },
+            { "key": "B", "text": "On balance, I believe this development is largely negative." },
+            { "key": "C", "text": "There are many reasons why this happens." }
+          ],
+          "answer": ["B"],
+          "explanation": "Option B gives a direct evaluation. C answers a *why* question, and A is background information."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should the introduction of a two-part essay do?",
+          "options": [
+            { "key": "A", "text": "Answer only the first question" },
+            { "key": "B", "text": "List all the examples you will use" },
+            { "key": "C", "text": "Give a brief answer to both questions" }
+          ],
+          "answer": ["C"],
+          "explanation": "A short answer to both questions in the introduction works as your thesis; the body paragraphs develop them."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*What are the reasons for this trend? What effects does it have on society?* What does the second question ask about?",
+          "options": [
+            { "key": "A", "text": "Causes" },
+            { "key": "B", "text": "Consequences" },
+            { "key": "C", "text": "Solutions" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Effects* are consequences: what happens as a result of the trend. Causes are asked for in the first question."
+        }
+      ]
+    },
+    {
+      "id": "task2-introductions-conclusions",
+      "title": "Introductions and conclusions",
+      "level": "B1",
+      "summary_kk": "Кіріспе екі сөйлемнен тұрады: тақырыпты өз сөзіңізбен қайта жазу және өз жауабыңызды білдіретін тезис. Қорытындыда негізгі ойлар қысқаша қайталанады, жаңа идея қосылмайды.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Introductions and conclusions are short but important: they are the first and the last things the examiner reads. Keep both **simple and direct**."
+        },
+        {
+          "type": "structure",
+          "title": "Introduction formula",
+          "items": [
+            { "label": "Sentence 1: background", "text": "Paraphrase the topic of the question." },
+            { "label": "Sentence 2: thesis", "text": "Answer the question: give your position or say what the essay will do." }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Introductions for each question type",
+          "items": [
+            {
+              "en": "It is often argued that museums should not charge entry fees. I completely agree with this view, as free entry benefits both visitors and society.",
+              "note": "opinion"
+            },
+            {
+              "en": "Opinions differ on whether children should learn a foreign language at primary school or wait until secondary school. While both views have merit, I believe an early start is more effective.",
+              "note": "discussion"
+            },
+            {
+              "en": "More people are choosing to work for themselves rather than for a company. In my view, the benefits of this trend outweigh the drawbacks.",
+              "note": "advantages and disadvantages"
+            },
+            {
+              "en": "Traffic congestion has become a serious issue in many large cities. This essay will discuss its main causes and propose some practical solutions.",
+              "note": "problem and solution"
+            },
+            {
+              "en": "Many young adults now live with their parents for longer than in the past. This essay will explain why this is happening and argue that it is largely a positive trend.",
+              "note": "two-part question"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "title": "Conclusion formula",
+          "items": [
+            { "label": "Signal", "text": "*In conclusion,* / *To conclude,*" },
+            { "label": "Summary", "text": "Restate the main ideas of the body paragraphs in one sentence." },
+            { "label": "Final position", "text": "Restate your opinion or answer, using different words from the introduction." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Nowadays, technology is everywhere and it is a hot topic in modern society.",
+              "right": "Start with a paraphrase of the specific question.",
+              "why": "General, memorised openings say nothing about the task and do not show your language ability."
+            },
+            {
+              "wrong": "Adding a new argument in the conclusion.",
+              "right": "Only summarise ideas you have already discussed.",
+              "why": "New ideas belong in the body paragraphs."
+            },
+            {
+              "wrong": "An introduction of 100 words full of background history.",
+              "right": "Two sentences of about 40–50 words in total.",
+              "why": "Save words and time for the body paragraphs."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Write the introduction **after** you have finished your plan. You can only state a clear thesis once you know what your body paragraphs will say."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a thesis statement?",
+          "options": [
+            { "key": "A", "text": "Public transport is used in many cities." },
+            { "key": "B", "text": "In my view, public transport should be free for students and pensioners." },
+            { "key": "C", "text": "There are many types of public transport." }
+          ],
+          "answer": ["B"],
+          "explanation": "A thesis gives the writer's position. A and C are facts that do not answer any question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should a conclusion NOT contain?",
+          "options": [
+            { "key": "A", "text": "A summary of the main ideas" },
+            { "key": "B", "text": "A restated opinion" },
+            { "key": "C", "text": "A new argument" }
+          ],
+          "answer": ["C"],
+          "explanation": "A conclusion summarises and restates; new arguments belong in the body paragraphs."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is *Nowadays, this is a hot topic in modern society* a weak opening?",
+          "options": [
+            { "key": "A", "text": "It is general and does not paraphrase the actual question." },
+            { "key": "B", "text": "It is too formal." },
+            { "key": "C", "text": "It is too short to count." }
+          ],
+          "answer": ["A"],
+          "explanation": "The opening sentence should paraphrase the specific question; a general, memorised phrase could start any essay."
+        },
+        {
+          "type": "gap",
+          "prompt": "In ___, the advantages of car-free city centres outweigh the disadvantages.",
+          "answer": ["conclusion", "summary"],
+          "word_limit": 1,
+          "explanation": "*In conclusion* and *In summary* signal the final paragraph of an essay."
+        }
+      ]
+    }
+  ]
+}

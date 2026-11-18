@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "id": "t2-free-university",
+    "task": "task2",
+    "type": "opinion",
+    "topic": "education",
+    "prompt": "Some people believe that university education should be free for every student, with the cost paid by the government.\n\nTo what extent do you agree or disagree?",
+    "guide_lesson_id": "task2-opinion",
+    "sort_order": 1
+  },
+  {
+    "id": "t2-sugar-tax",
+    "task": "task2",
+    "type": "opinion",
+    "topic": "health",
+    "prompt": "Some people believe that governments should introduce a special tax on sugary drinks in order to improve public health.\n\nTo what extent do you agree or disagree?",
+    "guide_lesson_id": "task2-opinion",
+    "sort_order": 2
+  },
+  {
+    "id": "t2-remote-work",
+    "task": "task2",
+    "type": "discussion",
+    "topic": "work",
+    "prompt": "Some people think that employees work more effectively from home, while others believe that working in an office is more productive.\n\nDiscuss both these views and give your own opinion.",
+    "guide_lesson_id": "task2-discussion",
+    "sort_order": 3
+  },
+  {
+    "id": "t2-early-languages",
+    "task": "task2",
+    "type": "discussion",
+    "topic": "education",
+    "prompt": "Some people believe that children should start learning a foreign language at primary school, while others think it is better to begin at secondary school.\n\nDiscuss both these views and give your own opinion.",
+    "guide_lesson_id": "task2-discussion",
+    "sort_order": 4
+  },
+  {
+    "id": "t2-car-free-centres",
+    "task": "task2",
+    "type": "adv_disadv",
+    "topic": "cities",
+    "prompt": "In a number of cities, private cars are no longer allowed in the city centre.\n\nDo the advantages of this policy outweigh the disadvantages?",
+    "guide_lesson_id": "task2-advantages-disadvantages",
+    "sort_order": 5
+  },
+  {
+    "id": "t2-self-employment",
+    "task": "task2",
+    "type": "adv_disadv",
+    "topic": "work",
+    "prompt": "More and more people are choosing to work for themselves rather than for an employer.\n\nDo the advantages of this trend outweigh the disadvantages?",
+    "guide_lesson_id": "task2-advantages-disadvantages",
+    "sort_order": 6
+  },
+  {
+    "id": "t2-food-waste",
+    "task": "task2",
+    "type": "problem_solution",
+    "topic": "environment",
+    "prompt": "In many countries, a large amount of food is thrown away every day.\n\nWhat are the causes of this problem, and what measures could be taken to reduce it?",
+    "guide_lesson_id": "task2-problem-solution",
+    "sort_order": 7
+  },
+  {
+    "id": "t2-inactive-lifestyles",
+    "task": "task2",
+    "type": "problem_solution",
+    "topic": "health",
+    "prompt": "In many countries, people are becoming less physically active than they were in the past.\n\nWhat problems does this cause, and what can be done to solve them?",
+    "guide_lesson_id": "task2-problem-solution",
+    "sort_order": 8
+  },
+  {
+    "id": "t2-smartphones",
+    "task": "task2",
+    "type": "two_part",
+    "topic": "technology",
+    "prompt": "Many people now spend several hours a day using their smartphones.\n\nWhy is this the case? Is this a positive or negative development?",
+    "guide_lesson_id": "task2-two-part",
+    "sort_order": 9
+  },
+  {
+    "id": "t2-living-with-parents",
+    "task": "task2",
+    "type": "two_part",
+    "topic": "society",
+    "prompt": "In many countries, young adults are living with their parents for longer than in the past.\n\nWhy is this happening? Is this a positive or negative development?",
+    "guide_lesson_id": "task2-two-part",
+    "sort_order": 10
+  }
+]
