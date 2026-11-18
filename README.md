@@ -199,6 +199,14 @@ erDiagram
   }
 ```
 
+## Design & UX (Lab 10–12)
+
+| Document | What it contains |
+| --- | --- |
+| [docs/figma.md](docs/figma.md) | Figma file link, design-system contents, how Lab 10 requirements are met, prototype links to add |
+| [docs/ux-flow.md](docs/ux-flow.md) | Screen map and the four main user scenarios (Mermaid) |
+| [docs/ux-testing.md](docs/ux-testing.md) | Lab 11 test plan: tasks, observation table, severity scale, Before → After |
+
 ## Structure
 
 ```
