@@ -1,0 +1,970 @@
+{
+  "category_id": "writing-task1",
+  "lessons": [
+    {
+      "id": "task1-overview",
+      "title": "Task 1: report structure and the overview",
+      "level": "B1",
+      "summary_kk": "Task 1 есебі төрт бөліктен тұрады: кіріспе, жалпы шолу және деректерді сипаттайтын екі абзац. Жалпы шолу ең маңызды бөлік, онда негізгі үрдістер нақты сандарсыз көрсетіледі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In Academic Task 1 you describe a visual (a graph, chart, table, process or map) in **at least 150 words** in about **20 minutes**. You are writing a short **report**: describe and compare, but do not explain causes or give your opinion."
+        },
+        {
+          "type": "structure",
+          "title": "A four-paragraph report",
+          "items": [
+            { "label": "Introduction", "text": "One sentence paraphrasing what the visual shows: what, where and when." },
+            { "label": "Overview", "text": "Two sentences on the main features: the general trends, the highest and lowest values, the biggest change. Usually no numbers." },
+            { "label": "Details 1", "text": "Key figures for one group of data, with comparisons." },
+            { "label": "Details 2", "text": "Key figures for the other group of data, with comparisons." }
+          ]
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-line-transport"
+        },
+        {
+          "type": "rule",
+          "title": "What makes a good overview",
+          "body": "An overview answers the question: *What would someone remember after looking at the chart for ten seconds?*\n\nLook for the **overall trend** (up, down or stable), the **largest or smallest** category, any **change in ranking** and the **most dramatic change**.\n\nStart it with **Overall,** so that the examiner can find it immediately."
+        },
+        {
+          "type": "examples",
+          "title": "Overview sentences for the transport graph above",
+          "items": [
+            { "en": "**Overall**, the car remained the most common way to travel throughout the period, although its use fell after 2010." },
+            { "en": "Cycling showed **the most dramatic growth**, rising to seven times its original level." },
+            { "en": "**It is clear that** bus use dipped in the middle of the period before recovering." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Paraphrasing the Task 1 question",
+          "items": [
+            "*The graph below shows* → *The line graph illustrates* / *compares*",
+            "*the number of journeys* → *how many trips were made*",
+            "*between 2000 and 2020* → *over a 20-year period from 2000*"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Cycling increased because people began to care about the environment.",
+              "right": "Cycling increased from about 10,000 to 70,000 daily journeys.",
+              "why": "Describe the data; do not explain causes that the chart does not show."
+            },
+            {
+              "wrong": "No overview, only a list of every number.",
+              "right": "An *Overall, …* paragraph that summarises the main trends, followed by selected figures.",
+              "why": "Without a clear overview, your Task Achievement score is seriously limited, however accurate the numbers are."
+            },
+            {
+              "wrong": "In conclusion, I think cycling is the best way to travel.",
+              "right": "Leave out personal opinions and recommendations.",
+              "why": "Task 1 is an objective report."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "You do not need to mention **every** number. Select the most important figures, such as starting points, end points, peaks and lows, and group similar data together."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which paragraph of a Task 1 report usually starts with *Overall*?",
+          "options": [
+            { "key": "A", "text": "The overview" },
+            { "key": "B", "text": "The introduction" },
+            { "key": "C", "text": "The last details paragraph" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Overall* signals the overview, which summarises the main features before the detailed figures."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is the best overview of the transport graph?",
+          "options": [
+            { "key": "A", "text": "In 2000, there were 120,000 car journeys a day." },
+            { "key": "B", "text": "Overall, cars were used most, while cycling grew the fastest." },
+            { "key": "C", "text": "Cycling is healthier than driving." }
+          ],
+          "answer": ["B"],
+          "explanation": "Option B summarises the two main features. A is a single detail, and C is an opinion that the graph does not show."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you NOT include in a Task 1 report?",
+          "options": [
+            { "key": "A", "text": "Comparisons between categories" },
+            { "key": "B", "text": "Key figures from the visual" },
+            { "key": "C", "text": "Reasons for the changes that the visual does not show" }
+          ],
+          "answer": ["C"],
+          "explanation": "Task 1 reports what the data shows. Guessing at causes adds information that is not in the visual."
+        },
+        {
+          "type": "gap",
+          "prompt": "A Task 1 report must contain at least ___ words.",
+          "answer": ["150", "one hundred and fifty", "one hundred fifty"],
+          "word_limit": 4,
+          "explanation": "The minimum is 150 words for Task 1 (and 250 for Task 2)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "According to the graph, in which year did car journeys reach their highest point?",
+          "options": [
+            { "key": "A", "text": "2005" },
+            { "key": "B", "text": "2010" },
+            { "key": "C", "text": "2020" }
+          ],
+          "answer": ["B"],
+          "explanation": "Car journeys rose from 120,000 to a peak of 140,000 in 2010 and then fell."
+        }
+      ]
+    },
+    {
+      "id": "task1-line-graph",
+      "title": "Line graphs: describing trends",
+      "level": "B1",
+      "summary_kk": "Сызықтық графикте уақыт бойынша өзгерістер сипатталады: өсу, төмендеу, тұрақтылық және ең жоғары нүкте. Өзгерістің көлемі мен жылдамдығын dramatic, steady, slight сияқты сөздермен және to, by, from предлогтарымен дәл беру керек.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Line graphs show **change over time**. Your job is to describe the direction, size and speed of each change, and to compare the lines with each other."
+        },
+        {
+          "type": "table",
+          "caption": "Three ways to describe a trend",
+          "headers": ["Pattern", "Example"],
+          "rows": [
+            ["verb + adverb", "Cycling **rose sharply** between 2010 and 2015."],
+            ["*there was a* + adjective + noun", "There was **a sharp rise** in cycling between 2010 and 2015."],
+            ["time period + *saw* + noun", "The period after 2010 **saw a steady fall** in car use."]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Size and speed of change",
+          "headers": ["Adjective", "Adverb", "Meaning"],
+          "rows": [
+            ["dramatic", "dramatically", "very large"],
+            ["sharp", "sharply", "large and fast"],
+            ["significant", "significantly", "large"],
+            ["steady", "steadily", "regular, at a similar rate"],
+            ["gradual", "gradually", "slow, over a long time"],
+            ["slight", "slightly", "very small"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Prepositions with numbers",
+          "body": "**rise to** = the final level: *Bus journeys rose **to** 95,000.*\n\n**rise by** = the size of the change: *Bus journeys rose **by** 25,000.*\n\n**from … to …**: *Car journeys fell **from** 140,000 **to** 105,000.*\n\n**at** = a level: *Car use peaked **at** 140,000.*\n\n**of** after a noun: *a rise **of** 25,000*"
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-line-transport"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-line-transport",
+          "body": "The line graph compares the average number of daily journeys made by car, bus and bicycle in a European city over a 20-year period from 2000.\n\nOverall, the car remained the most popular form of transport throughout the period, although its use declined after 2010. Cycling, by contrast, grew dramatically, while bus use dipped before recovering.\n\nIn 2000, approximately 120,000 car journeys were made each day. This figure rose to a peak of 140,000 in 2010, but then fell steadily to 105,000 by 2020. Bus journeys followed the opposite pattern: they decreased gradually from 80,000 to 70,000 in the first decade, before climbing to 95,000 by the end of the period.\n\nThe most striking change was in cycling. At the start of the period, only around 10,000 journeys a day were made by bicycle, by far the lowest figure for the three modes. However, this number increased every five years, reaching 45,000 in 2015 and 70,000 in 2020, seven times its original level. As a result, the gap between cycling and the other two forms of transport narrowed considerably.",
+          "note": "Introduction → overview → car and bus (opposite patterns) → cycling (the biggest change)."
+        },
+        {
+          "type": "phrases",
+          "title": "Highest and lowest points",
+          "items": [
+            "reached a peak of … in …",
+            "peaked at …",
+            "hit a low of …",
+            "remained stable at around …",
+            "levelled off at …",
+            "overtook …"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Bus journeys increased to 25,000 between 2010 and 2020.",
+              "right": "Bus journeys increased by 25,000 between 2010 and 2020.",
+              "why": "*To* gives the final level; *by* gives the size of the change."
+            },
+            {
+              "wrong": "There was a sharply rise.",
+              "right": "There was a sharp rise. / The number rose sharply.",
+              "why": "Use an adjective before a noun and an adverb after a verb."
+            },
+            {
+              "wrong": "Bus journeys were decreased.",
+              "right": "Bus journeys decreased.",
+              "why": "*Increase* and *decrease* describing a trend are intransitive, so there is no passive."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Use the **past simple** for past dates and future forms (*is expected to*, *is projected to*) for predictions. If the graph has no dates, use the present simple."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Car journeys rose ___ 120,000 ___ 140,000 between 2000 and 2010.",
+          "options": [
+            { "key": "A", "text": "from / to" },
+            { "key": "B", "text": "by / to" },
+            { "key": "C", "text": "at / by" }
+          ],
+          "answer": ["A"],
+          "explanation": "*From* gives the starting level and *to* gives the final level."
+        },
+        {
+          "type": "gap",
+          "prompt": "Bus journeys rose ___ 25,000 between 2010 and 2020.",
+          "answer": ["by"],
+          "word_limit": 1,
+          "explanation": "The number went from 70,000 to 95,000, so 25,000 is the size of the change: *rose by*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "There was a gradually increase in cycling." },
+            { "key": "B", "text": "Cycling increased gradually." },
+            { "key": "C", "text": "Cycling was increased gradually." }
+          ],
+          "answer": ["B"],
+          "explanation": "An adverb (*gradually*) follows the verb. A needs the adjective *gradual*, and C wrongly uses the passive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word best describes the change in cycling between 2015 and 2020 (45,000 → 70,000)?",
+          "options": [
+            { "key": "A", "text": "slight" },
+            { "key": "B", "text": "marginal" },
+            { "key": "C", "text": "sharp" }
+          ],
+          "answer": ["C"],
+          "explanation": "An increase of more than half in five years is large and fast, so *sharp* fits; *slight* and *marginal* mean very small."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is accurate according to the graph?",
+          "options": [
+            { "key": "A", "text": "Bus use peaked in 2010." },
+            { "key": "B", "text": "Car use peaked in 2010." },
+            { "key": "C", "text": "Cycling fell after 2015." }
+          ],
+          "answer": ["B"],
+          "explanation": "Car journeys were highest in 2010 (140,000). Bus use was at its lowest in 2010, and cycling kept rising."
+        }
+      ]
+    },
+    {
+      "id": "task1-bar-chart",
+      "title": "Bar charts: making comparisons",
+      "level": "B2",
+      "summary_kk": "Бағаналы диаграмма көбінесе санаттарды салыстырады, сондықтан салыстыру құрылымдары мен twice as likely сияқты тіркестер қажет. Деректерді бағана бойынша емес, логикалық топтарға бөліп сипаттаңыз.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Bar charts often compare **categories** rather than show change over time. Focus on the **highest and lowest values**, the **biggest differences** and any **surprising pattern**."
+        },
+        {
+          "type": "rule",
+          "title": "Comparison structures",
+          "body": "**Comparatives:** *Younger adults were **more likely to** use social media **than** older people.*\n\n**Superlatives:** *The **highest** figure was for social media among 16–24-year-olds.*\n\n**as … as:** *Online shopping was **almost as popular as** online banking among 45–64-year-olds.*\n\n**Multiples:** *16–24-year-olds were **three times as likely** to use social media **as** people aged 65 and over.*\n\n**Contrast:** *…, **whereas** / **while** …*"
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-bar-internet"
+        },
+        {
+          "type": "table",
+          "caption": "Percentages in words",
+          "headers": ["Figure", "In words"],
+          "rows": [
+            ["92%", "the vast majority / over nine in ten"],
+            ["70%", "just over two-thirds"],
+            ["48%", "just under half"],
+            ["45%", "less than half"],
+            ["30%", "just under a third"]
+          ]
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-bar-internet",
+          "body": "The bar chart compares the proportion of people in four age groups who used the internet for social media, online shopping and online banking in one country in 2022.\n\nOverall, younger adults were the most likely to use social media, while online shopping and banking were most common among people aged 25 to 44. People aged 65 and over were the least likely to use social media or to shop online.\n\nSocial media showed the clearest difference between the age groups. It was used by 92% of 16–24-year-olds, but the figure declined in each older group, to 78%, 55% and only 30% among those aged 65 and over. In other words, the youngest group was three times as likely to use social media as the oldest group.\n\nThe pattern for shopping and banking was different. Both activities peaked in the 25–44 group, at 85% and 80% respectively, and remained fairly high among 45–64-year-olds, at 68% and 72%. Interestingly, while 70% of 16–24-year-olds shopped online, only 45% of them used online banking, a slightly lower proportion than among people aged 65 and over (48%).",
+          "note": "The details are grouped by activity, not described bar by bar."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The percentage of people using social media was higher than online shopping.",
+              "right": "The percentage of people using social media was higher than the figure for online shopping.",
+              "why": "Compare like with like: a percentage with a percentage."
+            },
+            {
+              "wrong": "65+ was 30%.",
+              "right": "Among people aged 65 and over, the figure was 30%.",
+              "why": "Write about people, not about the label on the chart."
+            },
+            {
+              "wrong": "Young people were three times more likely as older people.",
+              "right": "Young people were three times as likely as older people.",
+              "why": "Multiples follow the pattern *three times as … as*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Before you write, decide how to **group** the data: by activity or by age group. Never describe the bars one by one from left to right."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "According to the chart, which age group was most likely to use online banking?",
+          "options": [
+            { "key": "A", "text": "16–24" },
+            { "key": "B", "text": "25–44" },
+            { "key": "C", "text": "65 and over" }
+          ],
+          "answer": ["B"],
+          "explanation": "Online banking peaked at 80% in the 25–44 group."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Among 45–64-year-olds (shopping 68%, banking 72%), online shopping was ___ online banking.",
+          "options": [
+            { "key": "A", "text": "almost as popular as" },
+            { "key": "B", "text": "twice as popular as" },
+            { "key": "C", "text": "much more popular than" }
+          ],
+          "answer": ["A"],
+          "explanation": "68% is only slightly lower than 72%, so *almost as popular as* is accurate."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is grammatically correct?",
+          "options": [
+            { "key": "A", "text": "Young people were twice as more likely to shop online." },
+            { "key": "B", "text": "Young people were twice as likely to shop online." },
+            { "key": "C", "text": "Young people were twice likely as to shop online." }
+          ],
+          "answer": ["B"],
+          "explanation": "The pattern is multiple + *as* + adjective: *twice as likely*."
+        },
+        {
+          "type": "gap",
+          "prompt": "A figure of 48% can be described as just ___ half.",
+          "answer": ["under", "below"],
+          "word_limit": 1,
+          "explanation": "48% is a little less than 50%, so it is *just under* (or *just below*) half."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the best way to organise a bar chart report?",
+          "options": [
+            { "key": "A", "text": "Describe every bar from left to right" },
+            { "key": "B", "text": "Describe only the highest bar" },
+            { "key": "C", "text": "Group the data by activity or by age group" }
+          ],
+          "answer": ["C"],
+          "explanation": "Grouping the data shows the main patterns and allows clear comparisons; a bar-by-bar list does not."
+        }
+      ]
+    },
+    {
+      "id": "task1-pie-chart",
+      "title": "Pie charts: describing proportions",
+      "level": "B2",
+      "summary_kk": "Дөңгелек диаграмма бүтіннің үлестерін көрсетеді, сондықтан accounted for, made up және a third, a quarter сияқты тіркестер қолданылады. Екі диаграмманы салыстырғанда үлестердің қалай өзгергенін сипаттау маңызды.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Pie charts show **proportions of a whole**. When there are two or more pies, the main story is usually how the proportions **changed** or **differ**."
+        },
+        {
+          "type": "table",
+          "caption": "Fractions and percentages",
+          "headers": ["Percentage", "Expression"],
+          "rows": [
+            ["50%", "half"],
+            ["25%", "a quarter"],
+            ["about 33%", "a third"],
+            ["about 67%", "two-thirds"],
+            ["75%", "three-quarters"],
+            ["10%", "one in ten"],
+            ["over 50%", "the majority"],
+            ["under 50%", "a minority"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Describing shares",
+          "body": "*Coal **accounted for** 45% of electricity generation.*\n\n*Gas **made up** / **represented** 30%.*\n\n*The **proportion** (or **share**) of wind and solar power **rose from** 3% **to** 30%.*\n\nThe difference between two percentages is measured in **percentage points**: a change from 15% to 13% is a fall of two percentage points."
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-pie-energy"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-pie-energy",
+          "body": "The pie charts compare the proportions of electricity generated from five different sources in one country in 2000 and 2020.\n\nOverall, the country's electricity mix changed considerably over the period. The share produced from coal fell dramatically, while wind and solar power grew from a very small proportion to almost a third of the total.\n\nIn 2000, coal was the main source of electricity, accounting for 45% of the total. Gas was the second most important source, at 30%, followed by nuclear power (15%) and hydroelectric power (7%). Wind and solar power made up just 3%.\n\nBy 2020, the picture was very different. The proportion of electricity from coal had fallen to only 15%, a third of its earlier level, whereas the share of wind and solar power had risen tenfold to 30%. Gas had become the largest single source, with a share of 35%, slightly higher than in 2000. Meanwhile, the figure for nuclear power declined slightly to 13%, and hydroelectric power remained unchanged at 7%.",
+          "note": "Paragraph 3 describes the first chart; paragraph 4 describes the changes shown by the second."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Coal was 45%.",
+              "right": "Coal accounted for 45% of electricity generation.",
+              "why": "Say what the percentage is a share of."
+            },
+            {
+              "wrong": "The share of nuclear power decreased by 2%.",
+              "right": "The share of nuclear power fell slightly, from 15% to 13%.",
+              "why": "The difference between two percentages is two percentage points; giving both values is clearer."
+            },
+            {
+              "wrong": "The amount of coal used fell.",
+              "right": "The proportion of electricity generated from coal fell.",
+              "why": "A pie chart shows shares, not amounts: total production may have changed."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Small slices that do not change can be covered in one short phrase, such as *hydroelectric power remained at 7%*. Spend your words on the big changes."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which source produced the largest share of electricity in 2020?",
+          "options": [
+            { "key": "A", "text": "Coal" },
+            { "key": "B", "text": "Gas" },
+            { "key": "C", "text": "Wind and solar" }
+          ],
+          "answer": ["B"],
+          "explanation": "In 2020 gas accounted for 35%, ahead of wind and solar (30%) and coal (15%)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The share of nuclear power fell from 15% to 13%. This is a fall of two ___.",
+          "options": [
+            { "key": "A", "text": "percentage points" },
+            { "key": "B", "text": "percents" },
+            { "key": "C", "text": "points of percent" }
+          ],
+          "answer": ["A"],
+          "explanation": "The difference between two percentages is expressed in percentage points."
+        },
+        {
+          "type": "gap",
+          "prompt": "In 2000, coal accounted ___ 45% of electricity generation.",
+          "answer": ["for"],
+          "word_limit": 1,
+          "explanation": "The verb is *account for*: *Coal accounted for 45%.*"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is *The amount of coal used fell* inaccurate for these pie charts?",
+          "options": [
+            { "key": "A", "text": "Coal use actually increased." },
+            { "key": "B", "text": "The sentence is too informal." },
+            { "key": "C", "text": "Pie charts show shares of a total, not amounts." }
+          ],
+          "answer": ["C"],
+          "explanation": "We only know that coal's share fell. If total generation grew, the amount of coal could even be similar."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How can you describe 30% in words?",
+          "options": [
+            { "key": "A", "text": "almost a third" },
+            { "key": "B", "text": "about half" },
+            { "key": "C", "text": "exactly a quarter" }
+          ],
+          "answer": ["A"],
+          "explanation": "A third is about 33%, so 30% is *almost a third*."
+        }
+      ]
+    },
+    {
+      "id": "task1-table",
+      "title": "Tables: selecting key data",
+      "level": "B2",
+      "summary_kk": "Кестеде сандар көп болғандықтан, ең маңызды деректерді іріктеп алу басты дағды болып табылады. Алдымен жалпы үрдістер мен рет өзгерістерін тауып, содан кейін оларды дәлелдейтін сандарды таңдаңыз.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Tables contain many numbers, and you cannot mention them all in 150–200 words. The key skill is **selection**: find the patterns first, then choose the numbers that prove them."
+        },
+        {
+          "type": "steps",
+          "title": "Reading a table in three minutes",
+          "items": [
+            "Compare the first and last columns: what went up and what went down?",
+            "Find the highest and lowest values in the whole table.",
+            "Look for changes in ranking: did one item overtake another?",
+            "Group items with similar trends into one paragraph."
+          ]
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-table-museums"
+        },
+        {
+          "type": "rule",
+          "title": "Useful structures for tables",
+          "body": "**Ranking:** *In 2005, art museums were the most visited, **followed by** history museums.*\n\n**Overtaking:** *Science museums **overtook** art museums **to become** the most popular type.*\n\n**Respectively:** *Science and natural history museums attracted 260,000 and 160,000 visitors **respectively**.*"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-table-museums",
+          "body": "The table shows how many people visited four types of museum in one city in 2005, 2015 and 2025.\n\nOverall, science and natural history museums became much more popular over the 20-year period, whereas visitor numbers at history museums fell steadily. By 2025, science museums had overtaken art museums to become the most visited type.\n\nIn 2005, art museums were the most popular, with 200,000 visitors, followed by history museums with 150,000. Science and natural history museums attracted fewer people, at 120,000 and 90,000 respectively. Over the next two decades, however, both of these types grew significantly. The number of visitors to science museums more than doubled to 260,000, while natural history museums saw an increase to 160,000.\n\nThe other two types followed different patterns. Visitor numbers at art museums remained fairly stable, rising slightly to 210,000 in 2015 before falling back to 190,000 in 2025. History museums, on the other hand, lost visitors throughout the period, dropping from 150,000 to 110,000.",
+          "note": "Museums with rising numbers are grouped in paragraph 3; stable and falling ones in paragraph 4."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Describing the table row by row, with every number.",
+              "right": "Group the rows by trend (rising or falling) and select key figures.",
+              "why": "Listing all the data without selection does not show the main features."
+            },
+            {
+              "wrong": "Science museums had 260.",
+              "right": "Science museums attracted 260,000 visitors.",
+              "why": "Always include the unit: check the table title and headings."
+            },
+            {
+              "wrong": "History museums decreased.",
+              "right": "Visitor numbers at history museums decreased.",
+              "why": "The museums did not decrease; the number of visitors did."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Read the units in the title and headings carefully. *Thousands*, *millions* and *percentages* are easy to confuse under time pressure."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which museum type was the most visited in 2025?",
+          "options": [
+            { "key": "A", "text": "Art" },
+            { "key": "B", "text": "Science" },
+            { "key": "C", "text": "Natural history" }
+          ],
+          "answer": ["B"],
+          "explanation": "Science museums had 260,000 visitors in 2025, more than any other type."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which museum type lost visitors throughout the period?",
+          "options": [
+            { "key": "A", "text": "History" },
+            { "key": "B", "text": "Art" },
+            { "key": "C", "text": "Natural history" }
+          ],
+          "answer": ["A"],
+          "explanation": "History museums fell from 150,000 to 130,000 and then to 110,000. Art museums rose before falling."
+        },
+        {
+          "type": "gap",
+          "prompt": "By 2025, science museums ___ art museums to become the most visited type.",
+          "answer": ["had overtaken", "overtook"],
+          "word_limit": 2,
+          "explanation": "*Overtake* means to go past something; *had overtaken* stresses that it happened before 2025."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Science and natural history museums attracted 260,000 and 160,000 visitors ___.",
+          "options": [
+            { "key": "A", "text": "respectfully" },
+            { "key": "B", "text": "relatively" },
+            { "key": "C", "text": "respectively" }
+          ],
+          "answer": ["C"],
+          "explanation": "*Respectively* matches the numbers to the items in the same order. *Respectfully* means politely."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you do first when you read a table?",
+          "options": [
+            { "key": "A", "text": "Copy all the numbers into your plan" },
+            { "key": "B", "text": "Compare the first and last columns to see what went up or down" },
+            { "key": "C", "text": "Choose the row you find most interesting" }
+          ],
+          "answer": ["B"],
+          "explanation": "Comparing the start and end shows the main trends, which you need for the overview."
+        }
+      ]
+    },
+    {
+      "id": "task1-process",
+      "title": "Process diagrams: sequence and the passive",
+      "level": "B2",
+      "summary_kk": "Процесс диаграммасында сандар болмайды, сондықтан кезеңдердің ретін білдіретін сөздер мен осы шақтағы ырықсыз етіс маңызды. Жалпы шолуда кезеңдер саны, процестің басы мен соңы аталады.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A process diagram shows **how something is made or how something works**, step by step. There are no numbers to compare, so the examiner looks closely at your **sequencing language** and **accurate grammar**, especially the passive."
+        },
+        {
+          "type": "rule",
+          "title": "Present simple passive",
+          "formula": "is / are + past participle",
+          "body": "Most process reports use the **present simple passive**, because the action matters more than who does it: *The glass **is sorted** by colour.* / *The bottles **are filled** and **sent** to shops.*\n\nUse the active voice for natural processes: *The water **evaporates**.*"
+        },
+        {
+          "type": "table",
+          "caption": "Sequencing language",
+          "headers": ["Position", "Words"],
+          "rows": [
+            ["Start", "First, / To begin with, / The process begins when …"],
+            ["Middle", "Next, / Then, / After that, / Following this, / Once …, …"],
+            ["At the same time", "Meanwhile, / At the same time,"],
+            ["End", "Finally, / In the final stage, / The process ends when …"]
+          ]
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-process-glass"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-process-glass",
+          "body": "The diagram illustrates the stages in the recycling of glass bottles.\n\nOverall, the process consists of eight stages, from the collection of used bottles to the delivery of new ones to shops. It is a cycle, because the new bottles can be collected and recycled again once they have been used.\n\nFirst, used bottles are collected from households and bottle banks, and they are then taken by lorry to a recycling plant. At the plant, the glass is sorted according to its colour, after which labels, lids and any other materials are removed. Next, the clean glass is crushed into small pieces, which are known as cullet.\n\nIn the following stage, the cullet is mixed with sand and other raw materials and melted in a furnace. The molten glass is then shaped into new bottles. Finally, these bottles are filled and delivered to shops, where they are bought by consumers, and the cycle begins again.",
+          "note": "Almost every verb is in the present simple passive, and each stage is introduced by a sequencing word."
+        },
+        {
+          "type": "tip",
+          "body": "The overview of a process states **how many stages** there are, **where the process starts and ends**, and whether it is a **cycle**."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The glass sorted by colour.",
+              "right": "The glass is sorted by colour.",
+              "why": "The present simple passive needs *is / are* + past participle."
+            },
+            {
+              "wrong": "Firstly, … Secondly, … Thirdly, … Fourthly, … Fifthly, …",
+              "right": "First, … Next, … After that, … Once …, … Finally, …",
+              "why": "Repeating one pattern sounds mechanical; vary the sequencing language."
+            },
+            {
+              "wrong": "Collection. Transport. Sorting.",
+              "right": "Used bottles are collected and then transported to a plant, where they are sorted.",
+              "why": "Turn the labels into full sentences; a list of labels is note form."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The glass ___ into small pieces.",
+          "options": [
+            { "key": "A", "text": "crushed" },
+            { "key": "B", "text": "is crush" },
+            { "key": "C", "text": "is crushed" }
+          ],
+          "answer": ["C"],
+          "explanation": "Present simple passive: *is* + past participle (*crushed*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "According to the diagram, which stage comes immediately after sorting?",
+          "options": [
+            { "key": "A", "text": "Crushing" },
+            { "key": "B", "text": "Cleaning" },
+            { "key": "C", "text": "Melting" }
+          ],
+          "answer": ["B"],
+          "explanation": "After the glass is sorted by colour, labels and lids are removed in the cleaning stage; crushing comes next."
+        },
+        {
+          "type": "gap",
+          "prompt": "Once the glass ___ been cleaned, it is crushed.",
+          "answer": ["has"],
+          "word_limit": 1,
+          "explanation": "*Once* + present perfect passive (*has been cleaned*) shows that one stage is complete before the next begins."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should the overview of a process include?",
+          "options": [
+            { "key": "A", "text": "The number of stages and where the process starts and ends" },
+            { "key": "B", "text": "The exact temperature of the furnace" },
+            { "key": "C", "text": "Your opinion about recycling" }
+          ],
+          "answer": ["A"],
+          "explanation": "The overview summarises the whole process; details belong in the body, and opinions do not belong in Task 1."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which tense is most common in process descriptions?",
+          "options": [
+            { "key": "A", "text": "Past continuous" },
+            { "key": "B", "text": "Present simple passive" },
+            { "key": "C", "text": "Future perfect" }
+          ],
+          "answer": ["B"],
+          "explanation": "Processes happen regularly (present simple), and the action matters more than the doer (passive)."
+        }
+      ]
+    },
+    {
+      "id": "task1-map",
+      "title": "Maps: describing changes",
+      "level": "B2",
+      "summary_kk": "Карта тапсырмасында бір жердің екі уақыттағы көрінісі салыстырылады: не салынды, не жойылды, не өзгерді. Ол үшін ырықсыз етістегі етістіктер мен орынды білдіретін тіркестер қолданылады.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Map tasks show **one place at two times**, or a plan for the future. You describe what has been **built**, **removed**, **replaced** or **extended**, what has **stayed the same**, and **where** each change happened."
+        },
+        {
+          "type": "table",
+          "caption": "Verbs for changes on maps",
+          "headers": ["Change", "Verb (passive)", "Example"],
+          "rows": [
+            ["something new", "was built / was constructed", "A sports centre was built in the south."],
+            ["something gone", "was demolished / was cleared", "The fields were cleared to make way for a sports centre."],
+            ["something different", "was replaced by / was converted into", "The village shop was converted into a café."],
+            ["something bigger", "was extended / was enlarged", "The primary school was extended."],
+            ["something smaller", "was reduced in size", "The forest was reduced in size."],
+            ["no change", "remained / was unchanged", "The main road remained unchanged."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Location language",
+          "body": "**in the north / in the south-east of** the village (inside the area)\n\n**to the north of** the school (outside it)\n\n**next to / opposite / alongside** the main road\n\n**across** the river\n\nUse the **past simple** when both maps show past dates. Use the **present perfect** when the second map shows the present: *A car park **has been built**.*"
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-map-village"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-map-village",
+          "body": "The two maps show how the village of Elmford changed between 2000 and 2025.\n\nOverall, Elmford developed from a small rural settlement into a larger residential area with more modern facilities. Much of the farmland and the fields disappeared, although the forest, the river and the main road remained.\n\nIn the north of the village, the farmland was replaced by a new housing estate, and the forest in the north-east was reduced in size. To the west, a supermarket with a car park was built alongside the main road, which itself remained unchanged. In the centre, the original houses were kept, but the village shop was converted into a café.\n\nFurther south, the primary school in the south-west was extended, and the fields in the south were cleared to make way for a sports centre. Finally, a footbridge was constructed across the river on the eastern side of the village. As a result, by 2025 the village offered its residents considerably more housing, shopping and leisure facilities than it had in 2000.",
+          "note": "The changes are described area by area (north → west → centre → south → east), comparing the two maps in each area."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "They built a supermarket.",
+              "right": "A supermarket was built.",
+              "why": "The builders are unknown and unimportant, so use the passive."
+            },
+            {
+              "wrong": "The forest was smaller.",
+              "right": "The forest was reduced in size.",
+              "why": "Describe the change, not only the result."
+            },
+            {
+              "wrong": "Describing every feature of the first map, then every feature of the second.",
+              "right": "Organise the report by area and compare each area at both times.",
+              "why": "Comparison is the main purpose of the task."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "A good map overview names the **general direction of change**, for example: *The village became more residential and gained modern facilities, while much of its farmland disappeared.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "According to the maps, what happened to the village shop?",
+          "options": [
+            { "key": "A", "text": "It was demolished." },
+            { "key": "B", "text": "It was converted into a café." },
+            { "key": "C", "text": "It was extended." }
+          ],
+          "answer": ["B"],
+          "explanation": "The 2025 map shows a café in the centre where the village shop used to be."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What replaced the fields in the south?",
+          "options": [
+            { "key": "A", "text": "A housing estate" },
+            { "key": "B", "text": "A supermarket" },
+            { "key": "C", "text": "A sports centre" }
+          ],
+          "answer": ["C"],
+          "explanation": "The fields in the south were cleared for a sports centre; the housing estate is in the north."
+        },
+        {
+          "type": "gap",
+          "prompt": "*The school was made bigger.* → The school was ___.",
+          "answer": ["extended", "enlarged", "expanded"],
+          "word_limit": 1,
+          "explanation": "*Extended*, *enlarged* and *expanded* all describe a building that became bigger."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which feature did NOT change between 2000 and 2025?",
+          "options": [
+            { "key": "A", "text": "The main road" },
+            { "key": "B", "text": "The forest" },
+            { "key": "C", "text": "The farmland" }
+          ],
+          "answer": ["A"],
+          "explanation": "The main road stayed the same; the forest became smaller and the farmland was replaced by housing."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "A footbridge constructed across the river." },
+            { "key": "B", "text": "A footbridge was constructed across the river." },
+            { "key": "C", "text": "They were constructed a footbridge across the river." }
+          ],
+          "answer": ["B"],
+          "explanation": "Past simple passive: *was* + past participle (*constructed*)."
+        }
+      ]
+    },
+    {
+      "id": "task1-mixed",
+      "title": "Two charts in one task",
+      "level": "B2",
+      "summary_kk": "Екі түрлі диаграмма берілгенде, есепте екеуі де толық сипатталуы керек. Жалпы шолуда әр диаграмманың ең басты ерекшелігі аталады.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Some tasks combine two different visuals, for example a line graph and a pie chart. They usually show **different aspects** of the same topic. Your report must cover **both**, and the overview should mention the main feature of **each**."
+        },
+        {
+          "type": "structure",
+          "title": "Report plan for two charts",
+          "items": [
+            { "label": "Introduction", "text": "Paraphrase what each chart shows, in one or two sentences." },
+            { "label": "Overview", "text": "One main feature from each chart." },
+            { "label": "Details 1", "text": "Key data from the first chart." },
+            { "label": "Details 2", "text": "Key data from the second chart." }
+          ]
+        },
+        {
+          "type": "chart",
+          "task_id": "t1-mixed-water"
+        },
+        {
+          "type": "sample",
+          "title": "Sample report",
+          "task_id": "t1-mixed-water",
+          "body": "The line graph shows the average amount of water used per person each day in a city between 2000 and 2020, while the pie chart illustrates how household water was used in 2020.\n\nOverall, daily water use per person declined steadily over the 20-year period. In 2020, showers and baths accounted for the largest share of household water, whereas gardens and other uses accounted for the smallest.\n\nAccording to the line graph, each resident used approximately 165 litres of water a day in 2000. This figure fell slightly to 160 litres in 2005 and then decreased by 10 litres every five years, reaching 130 litres by 2020. In total, consumption per person dropped by 35 litres, or around a fifth.\n\nTurning to the pie chart, showers and baths made up 35% of household water use in 2020, and toilet flushing represented a further quarter. Washing machines and kitchen use, including drinking, each accounted for 15%. The remaining 10% was used in gardens and for other purposes.",
+          "note": "One details paragraph per chart; the overview gives one key feature of each."
+        },
+        {
+          "type": "phrases",
+          "title": "Linking two charts",
+          "items": [
+            "The line graph shows …, while the pie chart illustrates …",
+            "According to the line graph, …",
+            "Turning to the pie chart, …",
+            "As for …, …"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Writing 150 words about the line graph and one sentence about the pie chart.",
+              "right": "Give each chart roughly equal attention.",
+              "why": "Both visuals are part of the task."
+            },
+            {
+              "wrong": "Water use fell because people took shorter showers.",
+              "right": "Water use per person fell steadily, from 165 to 130 litres a day.",
+              "why": "The charts do not show causes, so do not invent links between them."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "With two charts there is more to cover, so aim for about 180 words. The minimum is still 150."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "By how much did daily water use per person fall between 2000 and 2020?",
+          "options": [
+            { "key": "A", "text": "10 litres" },
+            { "key": "B", "text": "130 litres" },
+            { "key": "C", "text": "35 litres" }
+          ],
+          "answer": ["C"],
+          "explanation": "It fell from 165 to 130 litres, a drop of 35 litres. 130 is the final level, not the change."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which use accounted for a quarter of household water in 2020?",
+          "options": [
+            { "key": "A", "text": "Showers and baths" },
+            { "key": "B", "text": "Toilet flushing" },
+            { "key": "C", "text": "Washing machines" }
+          ],
+          "answer": ["B"],
+          "explanation": "Toilet flushing made up 25%, which is a quarter."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should the overview of a two-chart task include?",
+          "options": [
+            { "key": "A", "text": "The main feature of each chart" },
+            { "key": "B", "text": "Only the main feature of the first chart" },
+            { "key": "C", "text": "Your opinion about the data" }
+          ],
+          "answer": ["A"],
+          "explanation": "Both charts are part of the task, so the overview should summarise each of them."
+        },
+        {
+          "type": "gap",
+          "prompt": "Washing machines and kitchen use ___ accounted for 15%.",
+          "answer": ["each"],
+          "word_limit": 1,
+          "explanation": "*Each* shows that every category had 15% separately. *Both* could suggest 15% together."
+        }
+      ]
+    }
+  ]
+}

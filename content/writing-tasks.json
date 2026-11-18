@@ -1,5 +1,341 @@
 [
   {
+    "id": "t1-line-transport",
+    "task": "task1",
+    "type": "line",
+    "topic": "cities",
+    "prompt": "The graph below shows the average number of daily journeys made by car, bus and bicycle in a European city between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "line",
+      "hypothetical": true,
+      "title": "Average daily journeys by mode of transport, 2000–2020",
+      "unit": "journeys per day (thousands)",
+      "categories": ["2000", "2005", "2010", "2015", "2020"],
+      "series": [
+        { "name": "Car", "values": [120, 135, 140, 125, 105] },
+        { "name": "Bus", "values": [80, 75, 70, 85, 95] },
+        { "name": "Bicycle", "values": [10, 15, 25, 45, 70] }
+      ]
+    },
+    "guide_lesson_id": "task1-line-graph",
+    "sort_order": 1
+  },
+  {
+    "id": "t1-bar-internet",
+    "task": "task1",
+    "type": "bar",
+    "topic": "technology",
+    "prompt": "The chart below shows the percentage of people in four age groups who used the internet for social media, online shopping and online banking in one country in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "bar",
+      "hypothetical": true,
+      "title": "Internet activities by age group, 2022",
+      "unit": "% of age group",
+      "categories": ["16–24", "25–44", "45–64", "65+"],
+      "series": [
+        { "name": "Social media", "values": [92, 78, 55, 30] },
+        { "name": "Online shopping", "values": [70, 85, 68, 40] },
+        { "name": "Online banking", "values": [45, 80, 72, 48] }
+      ]
+    },
+    "guide_lesson_id": "task1-bar-chart",
+    "sort_order": 2
+  },
+  {
+    "id": "t1-pie-energy",
+    "task": "task1",
+    "type": "pie",
+    "topic": "environment",
+    "prompt": "The pie charts below show the sources of electricity in one country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "pie",
+      "hypothetical": true,
+      "title": "Electricity generation by source",
+      "unit": "%",
+      "charts": [
+        {
+          "label": "2000",
+          "slices": [
+            { "name": "Coal", "value": 45 },
+            { "name": "Gas", "value": 30 },
+            { "name": "Nuclear", "value": 15 },
+            { "name": "Hydroelectric", "value": 7 },
+            { "name": "Wind and solar", "value": 3 }
+          ]
+        },
+        {
+          "label": "2020",
+          "slices": [
+            { "name": "Coal", "value": 15 },
+            { "name": "Gas", "value": 35 },
+            { "name": "Nuclear", "value": 13 },
+            { "name": "Hydroelectric", "value": 7 },
+            { "name": "Wind and solar", "value": 30 }
+          ]
+        }
+      ]
+    },
+    "guide_lesson_id": "task1-pie-chart",
+    "sort_order": 3
+  },
+  {
+    "id": "t1-table-museums",
+    "task": "task1",
+    "type": "table",
+    "topic": "society",
+    "prompt": "The table below shows the number of visitors to four types of museum in one city in 2005, 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "table",
+      "hypothetical": true,
+      "title": "Museum visitors per year",
+      "unit": "thousands of visitors",
+      "columns": ["Museum type", "2005", "2015", "2025"],
+      "rows": [
+        ["Science", 120, 180, 260],
+        ["Art", 200, 210, 190],
+        ["History", 150, 130, 110],
+        ["Natural history", 90, 140, 160]
+      ]
+    },
+    "guide_lesson_id": "task1-table",
+    "sort_order": 4
+  },
+  {
+    "id": "t1-process-glass",
+    "task": "task1",
+    "type": "process",
+    "topic": "environment",
+    "prompt": "The diagram below shows how glass bottles are recycled.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "process",
+      "hypothetical": true,
+      "title": "Recycling glass bottles",
+      "cyclic": true,
+      "steps": [
+        { "label": "Collection", "detail": "Used bottles are collected from homes and bottle banks." },
+        { "label": "Transport", "detail": "Lorries take the glass to a recycling plant." },
+        { "label": "Sorting", "detail": "The glass is sorted by colour." },
+        { "label": "Cleaning", "detail": "Labels, lids and other materials are removed." },
+        { "label": "Crushing", "detail": "The glass is crushed into small pieces (cullet)." },
+        { "label": "Melting", "detail": "Cullet is mixed with sand and other raw materials and melted in a furnace." },
+        { "label": "Moulding", "detail": "The molten glass is shaped into new bottles." },
+        { "label": "Filling and delivery", "detail": "New bottles are filled and sent to shops." }
+      ]
+    },
+    "guide_lesson_id": "task1-process",
+    "sort_order": 5
+  },
+  {
+    "id": "t1-map-village",
+    "task": "task1",
+    "type": "map",
+    "topic": "cities",
+    "prompt": "The maps below show the village of Elmford in 2000 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "map",
+      "hypothetical": true,
+      "title": "Elmford village",
+      "maps": [
+        {
+          "label": "2000",
+          "features": [
+            { "name": "Farmland", "zone": "north" },
+            { "name": "Forest", "zone": "north-east" },
+            { "name": "Main road", "zone": "west" },
+            { "name": "Houses", "zone": "centre" },
+            { "name": "Village shop", "zone": "centre" },
+            { "name": "River", "zone": "east" },
+            { "name": "Primary school", "zone": "south-west" },
+            { "name": "Fields", "zone": "south" }
+          ]
+        },
+        {
+          "label": "2025",
+          "features": [
+            { "name": "Housing estate", "zone": "north" },
+            { "name": "Forest (smaller)", "zone": "north-east" },
+            { "name": "Main road", "zone": "west" },
+            { "name": "Supermarket and car park", "zone": "west" },
+            { "name": "Houses", "zone": "centre" },
+            { "name": "Café (former village shop)", "zone": "centre" },
+            { "name": "River and footbridge", "zone": "east" },
+            { "name": "Primary school (extended)", "zone": "south-west" },
+            { "name": "Sports centre", "zone": "south" }
+          ]
+        }
+      ]
+    },
+    "guide_lesson_id": "task1-map",
+    "sort_order": 6
+  },
+  {
+    "id": "t1-mixed-water",
+    "task": "task1",
+    "type": "mixed",
+    "topic": "environment",
+    "prompt": "The line graph below shows average daily water use per person in a city between 2000 and 2020. The pie chart shows how household water was used in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "mixed",
+      "hypothetical": true,
+      "title": "Household water use",
+      "parts": [
+        {
+          "kind": "line",
+          "title": "Average daily water use per person, 2000–2020",
+          "unit": "litres",
+          "categories": ["2000", "2005", "2010", "2015", "2020"],
+          "series": [{ "name": "Water use per person", "values": [165, 160, 150, 140, 130] }]
+        },
+        {
+          "kind": "pie",
+          "title": "How household water was used, 2020",
+          "unit": "%",
+          "charts": [
+            {
+              "label": "2020",
+              "slices": [
+                { "name": "Showers and baths", "value": 35 },
+                { "name": "Toilet flushing", "value": 25 },
+                { "name": "Washing machines", "value": 15 },
+                { "name": "Kitchen and drinking", "value": 15 },
+                { "name": "Garden and other", "value": 10 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "guide_lesson_id": "task1-mixed",
+    "sort_order": 7
+  },
+  {
+    "id": "t1-line-households",
+    "task": "task1",
+    "type": "line",
+    "topic": "technology",
+    "prompt": "The graph below shows the percentage of households in one country with a landline telephone, a mobile phone and a broadband internet connection between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "line",
+      "hypothetical": true,
+      "title": "Household access to communication technology, 2000–2020",
+      "unit": "% of households",
+      "categories": ["2000", "2005", "2010", "2015", "2020"],
+      "series": [
+        { "name": "Landline", "values": [92, 88, 78, 60, 45] },
+        { "name": "Mobile phone", "values": [45, 70, 88, 95, 98] },
+        { "name": "Broadband", "values": [5, 30, 62, 80, 90] }
+      ]
+    },
+    "guide_lesson_id": "task1-line-graph",
+    "sort_order": 8
+  },
+  {
+    "id": "t1-bar-student-time",
+    "task": "task1",
+    "type": "bar",
+    "topic": "education",
+    "prompt": "The chart below shows the average number of hours per week that secondary school students in three year groups spent on homework, sport and screen time.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "bar",
+      "hypothetical": true,
+      "title": "Students' weekly activities by year group",
+      "unit": "hours per week",
+      "categories": ["Year 7", "Year 9", "Year 11"],
+      "series": [
+        { "name": "Homework", "values": [5, 8, 12] },
+        { "name": "Sport", "values": [6, 5, 3] },
+        { "name": "Screen time", "values": [14, 18, 16] }
+      ]
+    },
+    "guide_lesson_id": "task1-bar-chart",
+    "sort_order": 9
+  },
+  {
+    "id": "t1-pie-household-spending",
+    "task": "task1",
+    "type": "pie",
+    "topic": "society",
+    "prompt": "The pie charts below show how the average household in one country spent its income in 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "pie",
+      "hypothetical": true,
+      "title": "Household spending by category",
+      "unit": "%",
+      "charts": [
+        {
+          "label": "1990",
+          "slices": [
+            { "name": "Food", "value": 35 },
+            { "name": "Housing", "value": 25 },
+            { "name": "Transport", "value": 12 },
+            { "name": "Clothing", "value": 10 },
+            { "name": "Leisure", "value": 8 },
+            { "name": "Other", "value": 10 }
+          ]
+        },
+        {
+          "label": "2020",
+          "slices": [
+            { "name": "Food", "value": 20 },
+            { "name": "Housing", "value": 32 },
+            { "name": "Transport", "value": 15 },
+            { "name": "Clothing", "value": 5 },
+            { "name": "Leisure", "value": 13 },
+            { "name": "Other", "value": 15 }
+          ]
+        }
+      ]
+    },
+    "guide_lesson_id": "task1-pie-chart",
+    "sort_order": 10
+  },
+  {
+    "id": "t1-table-commuting",
+    "task": "task1",
+    "type": "table",
+    "topic": "cities",
+    "prompt": "The table below shows the average commuting time and the ways people travel to work in four cities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "table",
+      "hypothetical": true,
+      "title": "Commuting in four cities",
+      "columns": ["City", "Average commute (minutes)", "Public transport (%)", "Cycling or walking (%)", "Car (%)"],
+      "rows": [
+        ["City A", 42, 55, 12, 33],
+        ["City B", 35, 30, 20, 50],
+        ["City C", 28, 40, 35, 25],
+        ["City D", 50, 65, 8, 27]
+      ]
+    },
+    "guide_lesson_id": "task1-table",
+    "sort_order": 11
+  },
+  {
+    "id": "t1-process-bread",
+    "task": "task1",
+    "type": "process",
+    "topic": "work",
+    "prompt": "The diagram below shows how bread is produced in a commercial bakery.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart_data": {
+      "kind": "process",
+      "hypothetical": true,
+      "title": "Commercial bread production",
+      "cyclic": false,
+      "steps": [
+        { "label": "Mixing", "detail": "Flour, water, yeast and salt are mixed into dough." },
+        { "label": "Kneading", "detail": "The dough is kneaded by machine." },
+        { "label": "First rise", "detail": "The dough is left in a warm room to rise." },
+        { "label": "Shaping", "detail": "The dough is divided and shaped into loaves." },
+        { "label": "Second rise", "detail": "The loaves rise again in tins." },
+        { "label": "Baking", "detail": "The loaves are baked in a large oven." },
+        { "label": "Cooling", "detail": "The bread is cooled on racks." },
+        { "label": "Slicing and packaging", "detail": "The bread is sliced, wrapped and delivered to shops." }
+      ]
+    },
+    "guide_lesson_id": "task1-process",
+    "sort_order": 12
+  },
+  {
     "id": "t2-free-university",
     "task": "task2",
     "type": "opinion",

@@ -1,1 +1,85 @@
-[]
+[
+  {
+    "id": "linking-words",
+    "kind": "linking",
+    "data": [
+      { "function": "addition", "label_kk": "Қосымша ой", "label_ru": "Добавление", "words": ["moreover", "furthermore", "in addition", "also", "what is more"] },
+      { "function": "contrast", "label_kk": "Қарама-қайшылық", "label_ru": "Противопоставление", "words": ["however", "nevertheless", "on the other hand", "whereas", "although", "despite"] },
+      { "function": "concession", "label_kk": "Ішінара келісу", "label_ru": "Уступка", "words": ["admittedly", "it is true that", "while", "even though"] },
+      { "function": "cause", "label_kk": "Себеп", "label_ru": "Причина", "words": ["because", "because of", "due to", "owing to", "since", "as"] },
+      { "function": "result", "label_kk": "Нәтиже", "label_ru": "Следствие", "words": ["therefore", "as a result", "consequently", "thus", "for this reason"] },
+      { "function": "example", "label_kk": "Мысал келтіру", "label_ru": "Пример", "words": ["for example", "for instance", "such as", "in particular", "a good example is"] },
+      { "function": "sequence", "label_kk": "Реттілік", "label_ru": "Последовательность", "words": ["first", "next", "then", "after that", "following this", "finally"] },
+      { "function": "comparison", "label_kk": "Салыстыру", "label_ru": "Сравнение", "words": ["similarly", "likewise", "in the same way", "compared with", "in comparison"] },
+      { "function": "opinion", "label_kk": "Пікір білдіру", "label_ru": "Выражение мнения", "words": ["in my view", "I believe that", "it seems to me that", "I am convinced that"] },
+      { "function": "conclusion", "label_kk": "Қорытынды", "label_ru": "Заключение", "words": ["in conclusion", "to conclude", "to sum up", "on balance", "overall"] }
+    ]
+  },
+  {
+    "id": "trend-language",
+    "kind": "trend",
+    "data": [
+      { "group": "rise", "label_kk": "Өсу", "label_ru": "Рост", "items": ["rise", "increase", "grow", "climb", "surge (rise suddenly)"] },
+      { "group": "fall", "label_kk": "Төмендеу", "label_ru": "Снижение", "items": ["fall", "decrease", "decline", "drop", "plunge (fall suddenly)"] },
+      { "group": "stable", "label_kk": "Тұрақтылық", "label_ru": "Стабильность", "items": ["remain stable", "stay constant", "remain unchanged", "level off", "plateau"] },
+      { "group": "fluctuate", "label_kk": "Ауытқу", "label_ru": "Колебания", "items": ["fluctuate", "vary", "rise and fall"] },
+      { "group": "peak-low", "label_kk": "Ең жоғары және ең төменгі нүкте", "label_ru": "Пик и минимум", "items": ["peak at", "reach a peak of", "hit a low of", "bottom out at"] },
+      { "group": "degree", "label_kk": "Өзгеріс көлемі", "label_ru": "Степень изменения", "items": ["dramatically", "significantly", "considerably", "moderately", "slightly", "marginally"] },
+      { "group": "speed", "label_kk": "Өзгеріс жылдамдығы", "label_ru": "Скорость изменения", "items": ["rapidly", "sharply", "steadily", "gradually", "slowly"] },
+      { "group": "approximation", "label_kk": "Шамамен айту", "label_ru": "Приблизительность", "items": ["approximately", "roughly", "around", "just over", "just under", "nearly"] },
+      { "group": "proportion", "label_kk": "Үлестер", "label_ru": "Доли", "items": ["a quarter", "a third", "half", "two-thirds", "the majority", "a minority"] }
+    ]
+  },
+  {
+    "id": "informal-formal",
+    "kind": "informal",
+    "data": [
+      { "informal": "kids", "formal": "children" },
+      { "informal": "a lot of", "formal": "a large number of / a great deal of" },
+      { "informal": "get", "formal": "obtain / receive" },
+      { "informal": "buy", "formal": "purchase" },
+      { "informal": "show", "formal": "demonstrate / illustrate" },
+      { "informal": "need", "formal": "require" },
+      { "informal": "help", "formal": "assist" },
+      { "informal": "enough", "formal": "sufficient" },
+      { "informal": "get rid of", "formal": "eliminate" },
+      { "informal": "look into", "formal": "investigate" },
+      { "informal": "go up", "formal": "increase / rise" },
+      { "informal": "go down", "formal": "decrease / fall" },
+      { "informal": "cut down on", "formal": "reduce" },
+      { "informal": "put off", "formal": "postpone" },
+      { "informal": "set up", "formal": "establish" },
+      { "informal": "deal with", "formal": "address / tackle" },
+      { "informal": "think about", "formal": "consider" },
+      { "informal": "find out", "formal": "discover / establish" },
+      { "informal": "big", "formal": "large / substantial" },
+      { "informal": "really", "formal": "extremely / highly" },
+      { "informal": "a bit", "formal": "slightly" },
+      { "informal": "maybe", "formal": "perhaps / possibly" }
+    ]
+  },
+  {
+    "id": "academic-synonyms",
+    "kind": "synonyms",
+    "data": [
+      { "word": "important", "synonyms": ["significant", "crucial", "essential"] },
+      { "word": "problem", "synonyms": ["issue", "challenge"] },
+      { "word": "increase", "synonyms": ["rise", "growth"] },
+      { "word": "show", "synonyms": ["illustrate", "indicate", "demonstrate"] },
+      { "word": "people", "synonyms": ["individuals", "citizens", "the public"] },
+      { "word": "children", "synonyms": ["young people", "the young"] },
+      { "word": "old people", "synonyms": ["older people", "the elderly"] },
+      { "word": "job", "synonyms": ["employment", "occupation", "profession"] },
+      { "word": "advantage", "synonyms": ["benefit", "merit"] },
+      { "word": "disadvantage", "synonyms": ["drawback", "downside"] },
+      { "word": "change", "synonyms": ["shift", "transformation"] },
+      { "word": "government", "synonyms": ["the state", "the authorities"] },
+      { "word": "money", "synonyms": ["funding", "finance", "resources"] },
+      { "word": "reason", "synonyms": ["cause", "factor"] },
+      { "word": "result", "synonyms": ["consequence", "outcome"] },
+      { "word": "improve", "synonyms": ["enhance", "raise the quality of"] },
+      { "word": "reduce", "synonyms": ["cut", "lower"] },
+      { "word": "many", "synonyms": ["numerous", "a large number of"] }
+    ]
+  }
+]
