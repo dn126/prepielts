@@ -38,6 +38,8 @@ describe('LocalContentRepo (demo mode)', () => {
     expect((await repo.search('present perfect'))[0]?.href).toBe('/grammar/perfect-tenses/present-perfect');
     expect((await repo.search('PERFECT')).map((h) => h.id)).toContain('present-perfect');
     expect((await repo.search('трендтерді')).some((h) => h.id === 'present-perfect')).toBe(true);
+    // a title that starts with the query ranks above one that only contains it
+    expect((await repo.search('passive'))[0]?.title).toMatch(/^Passive/);
     expect(await repo.search('zzzz-nothing')).toEqual([]);
     expect(await repo.search('   ')).toEqual([]);
   });
@@ -99,10 +101,21 @@ describe('DemoAuth', () => {
     await auth.signIn({ email: ' ARU@mail.kz ', password: 'secret123' });
     expect(events).toEqual(['aru@mail.kz', null, 'aru@mail.kz']);
   });
-  it('never stores the password in plain text', async () => {
+  it('never stores the password in plain text; updatePassword replaces it', async () => {
     const auth = new DemoAuth();
     await auth.signUp({ email: 'b@mail.kz', password: 'PlainSecret99' });
+    await auth.updatePassword('NewSecret123');
+    await auth.signOut();
+    await expect(auth.signIn({ email: 'b@mail.kz', password: 'PlainSecret99' })).rejects.toMatchObject({ code: 'invalid_credentials' });
+    await auth.signIn({ email: 'b@mail.kz', password: 'NewSecret123' });
+    await expect(auth.updatePassword('short')).rejects.toMatchObject({ code: 'weak_password' });
     expect(localStorage.getItem('rw.demo.accounts')).not.toContain('PlainSecret99');
+  });
+  it('new account profile keeps the sign-up language and name', async () => {
+    const auth = new DemoAuth();
+    const { user } = await auth.signUp({ email: 'ru@mail.kz', password: 'secret123', displayName: 'Аружан', uiLang: 'ru' });
+    const p = await new LocalUserRepo(user!.id).getProfile();
+    expect(p).toMatchObject({ ui_lang: 'ru', display_name: 'Аружан' });
   });
   it('rejects weak passwords and invalid emails', async () => {
     const auth = new DemoAuth();

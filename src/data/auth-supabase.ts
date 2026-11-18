@@ -69,6 +69,11 @@ export class SupabaseAuth implements AuthService {
     if (error) throw mapAuthError(error);
   }
 
+  async updatePassword(password: string) {
+    const { error } = await this.db.auth.updateUser({ password });
+    if (error) throw mapAuthError(error);
+  }
+
   async deleteAccount() {
     const { error } = await this.db.rpc('delete_my_account');
     if (error) throw new AuthError('unknown', error.message);

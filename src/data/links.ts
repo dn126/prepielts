@@ -9,3 +9,8 @@ export const links = {
   writingTask: (id: string) => `/writing/tasks/${id}`,
   essay: (id: string) => `/writing/essays/${id}`,
 };
+
+/** Only same-site paths are allowed as ?next= after sign-in (no open redirects, no loops back to /auth). */
+export function safeNext(next: string | null): string {
+  return next && next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/\\') && !next.startsWith('/auth/') ? next : '/profile';
+}

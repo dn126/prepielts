@@ -42,6 +42,8 @@ account after sign-up/sign-in (`src/data/migrate.ts`, idempotent).
 3. Copy `.env.example` to `.env.local` and fill in `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` and
    `SUPABASE_SERVICE_ROLE_KEY`.
 4. `npm run seed` — validates all content with Zod and upserts it (rows removed from `content/` are deleted).
+5. *Authentication → URL Configuration*: set the Site URL to the app origin and add
+   `<origin>/auth/update-password` to the redirect URLs (target of the password-reset e-mail).
 
 `SUPABASE_SERVICE_ROLE_KEY` is read only by the Node seed script. The Vite config refuses to build if it is
 exposed through a `VITE_` variable.
@@ -206,12 +208,16 @@ supabase/migrations/                  schema, RLS, triggers, functions
 scripts/seed.ts, sql.ts, db.test.ts   seed / SQL generation / database tests
 src/content/                          content schemas, bundle validation, sources → rows
 src/data/                             repositories (demo + Supabase), auth, guest migration, search
+src/data/hooks.ts                     TanStack Query hooks used by the screens (content, favourites, profile, search)
 src/styles/tokens.css                 colour tokens: light, dark, high-contrast (+dark), Atkinson font
 src/i18n/{kk,ru}.json                 all UI strings (Kazakh default, Russian)
 src/lib/a11y.ts, A11yProvider.tsx     accessibility settings
 src/components/ui/*                   UI Kit components
-src/components/lesson/*               lesson blocks
-src/components/layout/*               app shell, tab bar, skip link, offline banner, page header
+src/components/lesson/*               lesson blocks, lesson list, text-to-speech button
+src/components/charts/TaskChart.tsx   Task 1 visuals (line, bar, pie, table, process, map, mixed) with text alternatives
+src/components/settings/*             language, theme and accessibility settings (profile)
+src/components/layout/*               app shell, tab bar, skip link, offline banner, page header,
+                                      profile sync (language + a11y saved in the account), migration notice
 src/pages/                            screens (/ui-kit lists every component)
 e2e/                                  Playwright + axe
 ```

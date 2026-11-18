@@ -18,6 +18,8 @@ export interface SearchHit {
   subtitle: string;
   href: string;
   score: number;
+  /** lessons: their category, so the UI can show its title in the current language */
+  categoryId?: string;
 }
 
 /** Read-only learning content. Same interface for Supabase and demo (bundled JSON). */
@@ -95,6 +97,8 @@ export interface AuthService {
   signIn(input: { email: string; password: string }): Promise<AuthUser>;
   signOut(): Promise<void>;
   resetPassword(email: string): Promise<void>;
+  /** Sets a new password for the signed-in user (also after following a reset link). */
+  updatePassword(password: string): Promise<void>;
   deleteAccount(): Promise<void>;
 }
 

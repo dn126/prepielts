@@ -1,5 +1,5 @@
 import { emailSchema, passwordSchema } from './validation';
-import { storageKey, uuid } from './user-local';
+import { LocalUserRepo, storageKey, uuid } from './user-local';
 import { AuthError, type AuthService, type AuthUser, type SignUpInput } from './types';
 
 /*
@@ -76,7 +76,7 @@ export class DemoAuth implements AuthService {
     };
   }
 
-  async signUp({ email, password, displayName }: SignUpInput) {
+  async signUp({ email, password, displayName, uiLang }: SignUpInput) {
     const e = emailSchema.safeParse(email);
     if (!e.success) throw new AuthError('invalid_email');
     if (!passwordSchema.safeParse(password).success) throw new AuthError('weak_password');
@@ -93,6 +93,8 @@ export class DemoAuth implements AuthService {
       created_at: new Date().toISOString(),
     };
     this.saveAccounts([...accounts, acc]);
+    // like the Supabase trigger: the profile starts with the language chosen at sign-up
+    await new LocalUserRepo(acc.id).updateProfile({ display_name: acc.display_name, ui_lang: uiLang ?? 'kk' });
     localStorage.setItem(SESSION, acc.id);
     const user = this.toUser(acc);
     this.emit(user);
@@ -118,6 +120,15 @@ export class DemoAuth implements AuthService {
   async resetPassword(email: string) {
     if (!emailSchema.safeParse(email).success) throw new AuthError('invalid_email');
     // Demo mode cannot send e-mail; the UI explains this. Always resolves (no account enumeration).
+  }
+
+  async updatePassword(password: string) {
+    if (!passwordSchema.safeParse(password).success) throw new AuthError('weak_password');
+    const user = await this.getUser();
+    if (!user) throw new AuthError('invalid_credentials');
+    const salt = toHex(crypto.getRandomValues(new Uint8Array(16)));
+    const hash = await hashPassword(password, salt);
+    this.saveAccounts(this.accounts().map((a) => (a.id === user.id ? { ...a, salt, hash } : a)));
   }
 
   async deleteAccount() {

@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import type { CategoryRow, Section } from '../content/schema';
 import { useData } from './DataProvider';
+import type { ProfilePatch } from './schema';
 
 /*
  * TanStack Query hooks over useData(). Content keys start with 'content' (cached for the
@@ -110,4 +111,26 @@ export function useToggleFavorite() {
 export function useCategoryTitle() {
   const { i18n } = useTranslation();
   return (c: Pick<CategoryRow, 'title_kk' | 'title_ru'>) => (i18n.language === 'ru' ? c.title_ru : c.title_kk);
+}
+
+export function useProfile() {
+  const { repo } = useData();
+  const key = useUserKey();
+  return useQuery({ queryKey: ['user', key, 'profile'], queryFn: () => repo.getProfile() });
+}
+
+export function useUpdateProfile() {
+  const { repo } = useData();
+  const key = useUserKey();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (patch: ProfilePatch) => repo.updateProfile(patch),
+    onSuccess: (p) => qc.setQueryData(['user', key, 'profile'], p),
+  });
+}
+
+export function useSearch(query: string) {
+  const { content } = useData();
+  const q = query.trim();
+  return useQuery({ queryKey: ['content', 'search', q], queryFn: () => content.search(q), enabled: q.length >= 2 });
 }

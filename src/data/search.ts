@@ -33,7 +33,7 @@ export function search(index: SearchIndexInput, query: string, limit = 30): Sear
     const r = normalizeSearch(rest);
     let s = 0;
     for (const w of words) {
-      if (t.includes(w)) s += t.startsWith(w) || t.includes(` ${w}`) ? 4 : 3;
+      if (t.includes(w)) s += t.startsWith(w) ? 5 : t.includes(` ${w}`) ? 4 : 3;
       else if (r.includes(w)) s += 1;
       else return 0;
     }
@@ -45,7 +45,7 @@ export function search(index: SearchIndexInput, query: string, limit = 30): Sear
     const c = cats.get(l.category_id);
     if (!c) continue;
     const s = score(l.title, `${c.title} ${c.title_kk} ${l.summary_kk} ${l.level}`);
-    if (s) hits.push({ kind: 'lesson', section: c.section, id: l.id, title: l.title, subtitle: c.title_kk, href: links.lesson(l, c), score: s });
+    if (s) hits.push({ kind: 'lesson', section: c.section, id: l.id, title: l.title, subtitle: c.title_kk, href: links.lesson(l, c), score: s, categoryId: c.id });
   }
   for (const p of index.passages) {
     if (p.is_mock) continue;

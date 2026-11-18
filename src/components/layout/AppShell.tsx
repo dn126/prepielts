@@ -6,6 +6,7 @@ import { useOnline } from '@/lib/useOnline';
 import { Button } from '@/components/ui/Button';
 import { Logo } from './Logo';
 import { TabBar } from './TabBar';
+import { MigrationNotice } from './AccountSync';
 
 export function SkipLink() {
   const { t } = useTranslation();
@@ -77,6 +78,7 @@ export function AppShell() {
         </div>
       </header>
       <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1100px] px-4 pt-5 pb-tabbar lg:pb-12 outline-none">
+        <MigrationNotice />
         <Outlet />
       </main>
       <TabBar variant="bottom" />

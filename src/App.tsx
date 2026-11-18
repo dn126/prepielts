@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider, type RouteObject } from 'react-router';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { A11yProvider } from '@/lib/A11yProvider';
+import { ProfileSync } from '@/components/layout/AccountSync';
 import { DataProvider } from '@/data/DataProvider';
 import { AppShell } from '@/components/layout/AppShell';
 import { Skeleton } from '@/components/ui/Display';
@@ -15,6 +16,13 @@ const LessonPage = lazy(() => import('@/pages/LessonPage'));
 const WritingPage = lazy(() => import('@/pages/WritingPage'));
 const WritingTaskPage = lazy(() => import('@/pages/WritingTaskPage'));
 const ReadingPage = lazy(() => import('@/pages/ReadingPage'));
+const SearchPage = lazy(() => import('@/pages/SearchPage'));
+const FavoritesPage = lazy(() => import('@/pages/FavoritesPage'));
+const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
+const SignInPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.SignInPage })));
+const SignUpPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.SignUpPage })));
+const ResetPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.ResetPage })));
+const UpdatePasswordPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.UpdatePasswordPage })));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -31,8 +39,8 @@ export const routes: RouteObject[] = [
     errorElement: <ErrorPage />,
     children: [
       { index: true, element: lazyEl(<HomePage />) },
-      { path: 'search', element: <Placeholder titleKey="placeholder.search" back /> },
-      { path: 'favorites', element: <Placeholder titleKey="placeholder.favorites" back /> },
+      { path: 'search', element: lazyEl(<SearchPage />) },
+      { path: 'favorites', element: lazyEl(<FavoritesPage />) },
       { path: 'reading', element: lazyEl(<ReadingPage />) },
       { path: 'reading/guides/:lessonSlug', element: lazyEl(<LessonPage section="reading" />) },
       { path: 'reading/passages/:slug', element: <Placeholder titleKey="placeholder.passage" back /> },
@@ -44,7 +52,11 @@ export const routes: RouteObject[] = [
       { path: 'grammar', element: lazyEl(<GrammarPage />) },
       { path: 'grammar/:categorySlug', element: lazyEl(<CategoryPage />) },
       { path: 'grammar/:categorySlug/:lessonSlug', element: lazyEl(<LessonPage section="grammar" />) },
-      { path: 'profile/*', element: <Placeholder titleKey="placeholder.profile" /> },
+      { path: 'profile', element: lazyEl(<ProfilePage />) },
+      { path: 'auth/sign-in', element: lazyEl(<SignInPage />) },
+      { path: 'auth/sign-up', element: lazyEl(<SignUpPage />) },
+      { path: 'auth/reset', element: lazyEl(<ResetPage />) },
+      { path: 'auth/update-password', element: lazyEl(<UpdatePasswordPage />) },
       { path: 'ui-kit', element: lazyEl(<UiKitPage />) },
       { path: '*', element: <NotFoundPage /> },
     ],
@@ -58,6 +70,7 @@ export default function App() {
     <QueryClientProvider client={queryClient}>
       <DataProvider>
         <A11yProvider>
+          <ProfileSync />
           <RouterProvider router={router} />
         </A11yProvider>
       </DataProvider>
