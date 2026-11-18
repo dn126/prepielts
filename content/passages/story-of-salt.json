@@ -1,0 +1,170 @@
+{
+  "id": "story-of-salt",
+  "title": "The Story of Salt",
+  "topic": "history",
+  "level": "B2",
+  "minutes": 20,
+  "sort_order": 2,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Few substances are as ordinary as salt. It sits on almost every kitchen table, it costs very little, and most people give it no more thought than they give to water. Yet for most of human history, salt was a valuable and sometimes scarce commodity. Wars were fought over access to it, governments raised money by taxing it, and whole towns grew up around the places where it could be produced. To understand why, it is necessary to look at both the needs of the human body and the needs of human societies."
+    },
+    {
+      "label": "B",
+      "text": "At the most basic level, people and animals need salt to survive. The sodium it contains helps to control the balance of fluids in the body and allows nerves and muscles to work properly. Early hunters probably obtained enough salt from the meat they ate, but when people began to farm and their diet came to depend more heavily on grain, they needed additional sources. Domestic animals, too, required salt, and herders learned to provide it for their cattle and sheep. The development of agriculture, in other words, made salt a necessity that had to be found, made or bought."
+    },
+    {
+      "label": "C",
+      "text": "Even more important, perhaps, was the ability of salt to preserve food. Before refrigeration, fresh meat and fish spoiled within days, particularly in warm weather. Salt draws moisture out of food and creates conditions in which most harmful bacteria cannot grow, so salted products could be stored for months and transported over long distances. This allowed communities to survive winters and poor harvests, fed sailors on long voyages, and made it possible to trade fish caught in northern seas with people living far inland. Salted fish, salted pork and cheese, which also relies on salt, became staple foods in many parts of the world."
+    },
+    {
+      "label": "D",
+      "text": "Producing salt, however, was not always easy. In coastal areas with hot, dry summers, seawater could be let into shallow pools and left to evaporate in the sun, leaving a crust of salt behind. In cooler or wetter climates this method worked poorly, and producers instead boiled seawater or the water from natural salt springs in large metal pans over fires, which required huge quantities of fuel. Elsewhere, people dug into underground deposits of rock salt, the remains of ancient seas that had dried up millions of years earlier. In England, several towns in the county of Cheshire, such as Northwich and Nantwich, developed as centres of salt production based on such natural resources."
+    },
+    {
+      "label": "E",
+      "text": "Because everyone needed salt and its sources were limited, rulers quickly recognised it as an ideal thing to tax. In ancient China, the state at various times took control of salt production and sale, and the income helped to pay for armies and public works. In France, a salt tax known as the gabelle was charged for centuries. It was widely resented, partly because the rate varied greatly from one region to another, and it is often listed among the grievances that contributed to the French Revolution. Salt taxes were simple to collect, but because poor families spent a larger part of their income on basic goods, they fell most heavily on those least able to pay."
+    },
+    {
+      "label": "F",
+      "text": "Salt also travelled great distances. For centuries, caravans of camels crossed the Sahara carrying slabs of salt cut from desert mines to markets in West Africa, where it was in great demand and was sometimes exchanged for gold. In Europe, roads used by salt traders became important routes, and some still carry names that recall the trade. The influence of salt can even be seen in language. The English word salary comes from the Latin salarium, which is connected with the Latin word for salt. It is often said that Roman soldiers were paid in salt, but historians point out that there is little direct evidence for this, and the precise origin of the term remains uncertain."
+    },
+    {
+      "label": "G",
+      "text": "Today, the situation has been reversed. Modern mining and evaporation techniques produce salt so cheaply and in such quantities that it has become one of the least valuable goods in the shop. In fact, only a small share of the salt produced worldwide now ends up in food; much larger amounts are used by the chemical industry and, in colder countries, to keep roads free of ice in winter. The main concern of health authorities is no longer that people get too little salt but that many get too much, since a diet high in salt is linked to raised blood pressure. A substance that was once worth fighting for is now something that doctors advise us to limit."
+    }
+  ],
+  "groups": [
+    {
+      "key": "matching-info",
+      "type": "matching",
+      "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" }
+      ],
+      "questions": [
+        {
+          "prompt": "an example of income from salt being used to fund the military",
+          "answer": ["E"],
+          "explanation": "In ancient China, income from salt helped to pay for armies.",
+          "evidence": { "paragraph": "E", "quote": "the income helped to pay for armies and public works" }
+        },
+        {
+          "prompt": "a description of salt being produced by the heat of the sun",
+          "answer": ["D"],
+          "explanation": "Seawater was left to evaporate in the sun, leaving a crust of salt.",
+          "evidence": { "paragraph": "D", "quote": "left to evaporate in the sun, leaving a crust of salt behind" }
+        },
+        {
+          "prompt": "an explanation of how salt stops food from going bad",
+          "answer": ["C"],
+          "explanation": "Salt draws out moisture and prevents most harmful bacteria from growing.",
+          "evidence": { "paragraph": "C", "quote": "Salt draws moisture out of food and creates conditions in which most harmful bacteria cannot grow" }
+        },
+        {
+          "prompt": "a reference to the use of salt on roads",
+          "answer": ["G"],
+          "explanation": "In colder countries, salt is used to keep roads free of ice.",
+          "evidence": { "paragraph": "G", "quote": "to keep roads free of ice in winter" }
+        },
+        {
+          "prompt": "a change in diet that increased the need for salt",
+          "answer": ["B"],
+          "explanation": "When diets came to depend more on grain, people needed additional sources of salt.",
+          "evidence": { "paragraph": "B", "quote": "their diet came to depend more heavily on grain, they needed additional sources" }
+        }
+      ]
+    },
+    {
+      "key": "tfng",
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "prompt": "Early hunters probably had to look for extra sources of salt.",
+          "answer": ["FALSE"],
+          "explanation": "The passage says early hunters probably obtained enough salt from the meat they ate.",
+          "evidence": { "paragraph": "B", "quote": "Early hunters probably obtained enough salt from the meat they ate" }
+        },
+        {
+          "prompt": "Salting made it possible for people living far from the sea to eat sea fish.",
+          "answer": ["TRUE"],
+          "explanation": "Salted fish from northern seas could be traded with people living far inland.",
+          "evidence": { "paragraph": "C", "quote": "made it possible to trade fish caught in northern seas with people living far inland" }
+        },
+        {
+          "prompt": "Salt produced by boiling was of higher quality than salt dried in the sun.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph D describes both methods but says nothing about the quality of the salt.",
+          "evidence": { "paragraph": "D", "quote": "boiled seawater or the water from natural salt springs in large metal pans over fires" }
+        },
+        {
+          "prompt": "The gabelle was charged at the same rate in every part of France.",
+          "answer": ["FALSE"],
+          "explanation": "The rate varied greatly from one region to another.",
+          "evidence": { "paragraph": "E", "quote": "the rate varied greatly from one region to another" }
+        },
+        {
+          "prompt": "There is strong evidence that Roman soldiers received their pay in salt.",
+          "answer": ["FALSE"],
+          "explanation": "Historians point out that there is little direct evidence for this story.",
+          "evidence": { "paragraph": "F", "quote": "historians point out that there is little direct evidence for this" }
+        }
+      ]
+    },
+    {
+      "key": "summary",
+      "type": "summary_completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "Salt was carried across the Sahara by ___ of camels.",
+          "answer": ["caravans"],
+          "word_limit": 1,
+          "explanation": "Paragraph F: caravans of camels crossed the Sahara carrying slabs of salt.",
+          "evidence": { "paragraph": "F", "quote": "caravans of camels crossed the Sahara" }
+        },
+        {
+          "prompt": "In West Africa, salt was sometimes traded for ___.",
+          "answer": ["gold"],
+          "word_limit": 1,
+          "explanation": "*Exchanged for gold* is paraphrased as *traded for gold*.",
+          "evidence": { "paragraph": "F", "quote": "was sometimes exchanged for gold" }
+        },
+        {
+          "prompt": "Today, a diet containing too much salt is associated with raised blood ___.",
+          "answer": ["pressure"],
+          "word_limit": 1,
+          "explanation": "Paragraph G: a diet high in salt is linked to raised blood pressure.",
+          "evidence": { "paragraph": "G", "quote": "a diet high in salt is linked to raised blood pressure" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-g",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "Salt is now produced mainly for the food industry." },
+        { "key": "B", "text": "The value of salt and attitudes towards it have changed completely." },
+        { "key": "C", "text": "Modern salt is less healthy than salt in the past." },
+        { "key": "D", "text": "Salt mining has become more dangerous." }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the writer's main point in paragraph G?",
+          "answer": ["B"],
+          "explanation": "Salt was once precious and is now cheap, and doctors advise people to limit it. A contradicts the paragraph; C and D are not mentioned.",
+          "evidence": { "paragraph": "G", "quote": "Today, the situation has been reversed." }
+        }
+      ]
+    }
+  ]
+}

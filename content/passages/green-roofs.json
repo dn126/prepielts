@@ -1,0 +1,177 @@
+{
+  "id": "green-roofs",
+  "title": "Gardens in the Sky",
+  "topic": "cities",
+  "level": "B1",
+  "minutes": 20,
+  "sort_order": 1,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Look down on almost any large city from a tall building and you will see a landscape of grey: flat roofs covered in tar, gravel or metal, absorbing the sun's heat by day and releasing it at night. Yet in a growing number of cities, some of those roofs are turning green. A green roof is one that is partly or completely covered with vegetation, planted over a waterproof layer. The idea is not new. Turf roofs have been used for centuries in parts of northern Europe to keep houses warm. Modern versions, however, are designed with very different goals in mind."
+    },
+    {
+      "label": "B",
+      "text": "Engineers usually divide green roofs into two broad types. Extensive roofs have a thin layer of growing material, often only a few centimetres deep, and are planted with hardy, low-growing species such as sedums and mosses that need little water or attention. They are relatively light and cheap, and people do not normally walk on them. Intensive roofs, by contrast, have a much deeper layer of soil and can support grasses, shrubs and even small trees. They are, in effect, rooftop parks, but they are heavy, expensive to build and require regular maintenance, including watering in dry periods."
+    },
+    {
+      "label": "C",
+      "text": "The most frequently cited benefit of green roofs concerns rainwater. When heavy rain falls on a conventional roof, the water runs off almost immediately into drains, and in densely built areas this sudden flow can overwhelm the sewer system and cause flooding. A green roof behaves more like a sponge. The plants and growing material hold a proportion of the rain, some of which later evaporates, and release the rest slowly. The amount retained depends on the depth of the soil and on the season, but even a thin extensive roof can noticeably reduce the peak flow of water after a storm."
+    },
+    {
+      "label": "D",
+      "text": "Green roofs also affect temperature, both inside and outside buildings. In summer, a layer of plants shades the roof surface and cools it through the evaporation of water from leaves, so the rooms below need less air conditioning. In winter, the growing material adds a modest layer of insulation. On a larger scale, researchers believe that covering many roofs with vegetation could help to reduce the so-called urban heat island effect, in which city centres remain noticeably warmer than the surrounding countryside, particularly at night. However, the size of this effect depends heavily on how many roofs are converted, and a few scattered green roofs are unlikely to change the climate of a whole district."
+    },
+    {
+      "label": "E",
+      "text": "Supporters also point to the value of green roofs for wildlife. Insects such as bees and butterflies visit the flowering plants, and some birds use roofs for feeding or nesting. In cities where open ground is scarce, even small patches of vegetation can act as stepping stones, allowing species to move between parks and gardens. Ecologists caution, though, that a roof planted with only one or two kinds of sedum offers far less to wildlife than one with a varied mix of native plants. Some now recommend adding features such as logs, stones and areas of bare ground to create a wider range of habitats."
+    },
+    {
+      "label": "F",
+      "text": "Despite these advantages, green roofs remain relatively uncommon, and the main obstacle is cost. A green roof is more expensive to install than a conventional one, and many existing buildings cannot carry the extra weight of wet soil without structural reinforcement. Owners may also worry about leaks, since repairing a waterproof layer hidden beneath plants is difficult. Well-designed modern systems include protective layers that make leaks rare, and a covered roof surface is shielded from sunlight and extreme temperatures, which may actually help it to last longer. Nevertheless, many of the benefits of green roofs are shared by the whole community, in the form of less flooding and cooler streets, while the costs fall on the individual owner."
+    },
+    {
+      "label": "G",
+      "text": "For this reason, several cities have introduced policies to encourage green roofs. Some offer grants or reduced fees to owners who install them; others require new buildings above a certain size to include vegetation on part of the roof. In my view, such measures are justified. A green roof will not solve a city's environmental problems on its own, and in some locations solar panels may be a better use of the space. But as cities grow denser and summers become hotter, it seems wasteful to leave so many flat roofs doing nothing but keeping out the rain."
+    }
+  ],
+  "groups": [
+    {
+      "key": "headings",
+      "type": "headings",
+      "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+      "options": [
+        { "key": "i", "text": "Why green roofs are still rare" },
+        { "key": "ii", "text": "The history of turf houses in Europe" },
+        { "key": "iii", "text": "Managing water during storms" },
+        { "key": "iv", "text": "Creating space for other species" },
+        { "key": "v", "text": "Choosing plants that need no water" },
+        { "key": "vi", "text": "Two different approaches to roof planting" },
+        { "key": "vii", "text": "Effects on temperature inside and outside buildings" },
+        { "key": "viii", "text": "Comparing solar panels with vegetation" }
+      ],
+      "questions": [
+        {
+          "prompt": "Paragraph B",
+          "answer": ["vi"],
+          "explanation": "Paragraph B compares extensive and intensive roofs, the two main types.",
+          "evidence": { "paragraph": "B", "quote": "Engineers usually divide green roofs into two broad types." }
+        },
+        {
+          "prompt": "Paragraph C",
+          "answer": ["iii"],
+          "explanation": "The whole paragraph explains how green roofs hold rainwater and reduce flooding after storms.",
+          "evidence": { "paragraph": "C", "quote": "A green roof behaves more like a sponge." }
+        },
+        {
+          "prompt": "Paragraph D",
+          "answer": ["vii"],
+          "explanation": "Paragraph D covers cooling and insulation inside buildings and the heat island effect outside.",
+          "evidence": { "paragraph": "D", "quote": "Green roofs also affect temperature, both inside and outside buildings." }
+        },
+        {
+          "prompt": "Paragraph E",
+          "answer": ["iv"],
+          "explanation": "Paragraph E is about insects, birds and habitats, that is, other species.",
+          "evidence": { "paragraph": "E", "quote": "Supporters also point to the value of green roofs for wildlife." }
+        },
+        {
+          "prompt": "Paragraph F",
+          "answer": ["i"],
+          "explanation": "Paragraph F explains why green roofs remain uncommon: cost, weight and fear of leaks.",
+          "evidence": { "paragraph": "F", "quote": "green roofs remain relatively uncommon, and the main obstacle is cost" }
+        }
+      ]
+    },
+    {
+      "key": "tfng",
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "prompt": "Turf roofs have traditionally been used in parts of northern Europe to help keep houses warm.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph A says turf roofs have been used for centuries in northern Europe to keep houses warm.",
+          "evidence": { "paragraph": "A", "quote": "Turf roofs have been used for centuries in parts of northern Europe to keep houses warm." }
+        },
+        {
+          "prompt": "People usually walk on extensive green roofs.",
+          "answer": ["FALSE"],
+          "explanation": "The passage says people do not normally walk on extensive roofs.",
+          "evidence": { "paragraph": "B", "quote": "people do not normally walk on them" }
+        },
+        {
+          "prompt": "Intensive green roofs can be planted with trees.",
+          "answer": ["TRUE"],
+          "explanation": "Intensive roofs can support grasses, shrubs and even small trees.",
+          "evidence": { "paragraph": "B", "quote": "can support grasses, shrubs and even small trees" }
+        },
+        {
+          "prompt": "A thin green roof holds more rainwater in winter than in summer.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage says the amount depends on the season, but not in which season more water is held.",
+          "evidence": { "paragraph": "C", "quote": "The amount retained depends on the depth of the soil and on the season" }
+        },
+        {
+          "prompt": "Leaks are a common problem in modern green roof systems.",
+          "answer": ["FALSE"],
+          "explanation": "Well-designed modern systems include protective layers that make leaks rare.",
+          "evidence": { "paragraph": "F", "quote": "Well-designed modern systems include protective layers that make leaks rare" }
+        }
+      ]
+    },
+    {
+      "key": "sentences",
+      "type": "sentence_completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "On a conventional roof, heavy rain can overwhelm the ___ and lead to flooding.",
+          "answer": ["sewer system"],
+          "word_limit": 2,
+          "explanation": "Paragraph C: the sudden flow of water can overwhelm the sewer system and cause flooding.",
+          "evidence": { "paragraph": "C", "quote": "this sudden flow can overwhelm the sewer system and cause flooding" }
+        },
+        {
+          "prompt": "In winter, the growing material provides a small amount of ___.",
+          "answer": ["insulation"],
+          "word_limit": 2,
+          "explanation": "*A modest layer of insulation* is paraphrased as *a small amount of insulation*.",
+          "evidence": { "paragraph": "D", "quote": "the growing material adds a modest layer of insulation" }
+        },
+        {
+          "prompt": "Some ecologists suggest adding logs, stones and areas of ___ to a roof.",
+          "answer": ["bare ground"],
+          "word_limit": 2,
+          "explanation": "Paragraph E lists logs, stones and areas of bare ground as features that create more habitats.",
+          "evidence": { "paragraph": "E", "quote": "adding features such as logs, stones and areas of bare ground" }
+        }
+      ]
+    },
+    {
+      "key": "ynng",
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "questions": [
+        {
+          "prompt": "Public policies that encourage green roofs are reasonable.",
+          "answer": ["YES"],
+          "explanation": "The writer says directly: *In my view, such measures are justified.*",
+          "evidence": { "paragraph": "G", "quote": "In my view, such measures are justified." }
+        },
+        {
+          "prompt": "Green roofs are always a better use of roof space than solar panels.",
+          "answer": ["NO"],
+          "explanation": "The writer says that in some locations solar panels may be a better use of the space.",
+          "evidence": { "paragraph": "G", "quote": "in some locations solar panels may be a better use of the space" }
+        },
+        {
+          "prompt": "Green roofs make buildings more attractive to people who want to buy them.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The writer discusses environmental benefits and public policy, but gives no view on property buyers.",
+          "evidence": { "paragraph": "G", "quote": "A green roof will not solve a city's environmental problems on its own" }
+        }
+      ]
+    }
+  ]
+}

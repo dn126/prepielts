@@ -1,0 +1,179 @@
+{
+  "id": "bird-navigation",
+  "title": "How Birds Find Their Way",
+  "topic": "science",
+  "level": "C1",
+  "minutes": 20,
+  "sort_order": 3,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Every autumn, enormous numbers of birds leave their breeding grounds and set off on journeys that may take them across continents and oceans. Some of these travellers are small songbirds weighing no more than a few coins, yet many return in spring not only to the same region but to the same wood or garden where they nested the year before. How they achieve this has puzzled people for centuries, and although scientists have made remarkable progress, the answer is still not complete. What has become clear is that birds do not rely on a single sense but combine several sources of information."
+    },
+    {
+      "label": "B",
+      "text": "To navigate successfully, a bird needs two kinds of knowledge. The first is a compass: a way of telling which direction is north, south, east or west. The second, which is much harder to explain, is a map: some sense of where it is in relation to its destination. A compass alone is of limited use. A person taken blindfolded to an unknown place and then given a compass would know which way was north but not which way to go. Researchers have therefore studied the two problems separately, and far more is known about how birds find direction than about how they determine position."
+    },
+    {
+      "label": "C",
+      "text": "One of the first compasses to be identified was the sun. Because the sun moves across the sky during the day, a bird using it must also know the time, and experiments have shown that birds combine the sun's position with their internal biological clock. When scientists kept birds under artificial lighting that shifted their sense of time by several hours, the birds set off in a predictably wrong direction, just as a person would if they read a compass at the wrong time of day. Many songbirds, however, migrate at night. For them, the stars provide an alternative. Experiments in planetariums have shown that young birds learn to recognise the point in the night sky around which the stars appear to rotate, and use it to identify north. Birds raised under an artificial sky that rotated around a different star treated that star as north instead."
+    },
+    {
+      "label": "D",
+      "text": "Birds can also sense the Earth's magnetic field, which gives them a compass that works in cloudy weather. Interestingly, their magnetic sense seems to work differently from a human compass. Rather than detecting which end of the field is north, birds appear to sense the angle at which the field lines meet the ground, which tells them whether they are heading towards a pole or towards the equator. How they detect the field is still debated. One theory proposed that iron-containing cells in the beak acted as tiny magnets, but later studies suggested that at least some of these cells were not nerve cells at all. Many researchers now favour a mechanism involving light-sensitive proteins in the eye, although this remains difficult to prove."
+    },
+    {
+      "label": "E",
+      "text": "The map sense is more mysterious. Some evidence comes from experiments in which migrating birds were caught, transported hundreds of kilometres to one side of their normal route and released. Young birds making their first journey generally continued to fly in their usual direction and therefore ended up in the wrong place, as if following an inherited instruction to travel a certain distance in a certain direction. Adult birds, by contrast, often corrected their course and headed towards their normal wintering area. This suggests that experience allows birds to build up some kind of map, although it is unclear what information the map is based on. Variations in the magnetic field across the Earth's surface may play a part, and in pigeons and some seabirds there is evidence that smell is involved."
+    },
+    {
+      "label": "F",
+      "text": "As birds approach their destination, familiar landmarks become more important. Coastlines, rivers and mountain ranges can guide birds over long distances, and tracking studies of homing pigeons suggest that some individuals follow roads and railway lines for parts of their journey. Near the end of the trip, birds may recognise particular features of a landscape they have seen before, much as a person returning home relies less on a map and more on memory in the final few streets."
+    },
+    {
+      "label": "G",
+      "text": "Understanding bird navigation is not only of scientific interest. Artificial light at night can confuse migrating birds, drawing them towards brightly lit buildings, where many die in collisions, or causing them to circle until they are exhausted. Some cities now encourage the owners of tall buildings to dim their lights during peak migration periods. There is also some evidence that electromagnetic noise from electronic equipment can disrupt the magnetic compass of birds kept in experimental conditions. As knowledge grows, it may become possible to reduce such threats and help these remarkable travellers to complete journeys that their species have made for thousands of years."
+    }
+  ],
+  "groups": [
+    {
+      "key": "features",
+      "type": "matching",
+      "instructions": "Classify the following statements as referring to A the sun, B the stars or C the Earth's magnetic field.",
+      "options": [
+        { "key": "A", "text": "The sun" },
+        { "key": "B", "text": "The stars" },
+        { "key": "C", "text": "The Earth's magnetic field" }
+      ],
+      "questions": [
+        {
+          "prompt": "It allows birds to find direction even when the sky is covered by cloud.",
+          "answer": ["C"],
+          "explanation": "The magnetic field gives birds a compass that works in cloudy weather.",
+          "evidence": { "paragraph": "D", "quote": "which gives them a compass that works in cloudy weather" }
+        },
+        {
+          "prompt": "Young birds must learn how to use it.",
+          "answer": ["B"],
+          "explanation": "Young birds learn to recognise the point around which the stars appear to rotate.",
+          "evidence": { "paragraph": "C", "quote": "young birds learn to recognise the point in the night sky around which the stars appear to rotate" }
+        },
+        {
+          "prompt": "Birds must combine it with a sense of time.",
+          "answer": ["A"],
+          "explanation": "Because the sun moves, birds combine its position with their internal clock.",
+          "evidence": { "paragraph": "C", "quote": "birds combine the sun's position with their internal biological clock" }
+        },
+        {
+          "prompt": "Its detection may depend on proteins in the eye.",
+          "answer": ["C"],
+          "explanation": "Many researchers think the magnetic field is detected by light-sensitive proteins in the eye.",
+          "evidence": { "paragraph": "D", "quote": "a mechanism involving light-sensitive proteins in the eye" }
+        }
+      ]
+    },
+    {
+      "key": "tfng",
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "prompt": "Scientists now fully understand how birds navigate.",
+          "answer": ["FALSE"],
+          "explanation": "The passage says that the answer is still not complete.",
+          "evidence": { "paragraph": "A", "quote": "the answer is still not complete" }
+        },
+        {
+          "prompt": "More is known about how birds find direction than about how they work out their position.",
+          "answer": ["TRUE"],
+          "explanation": "*Far more is known about how birds find direction than about how they determine position.*",
+          "evidence": { "paragraph": "B", "quote": "far more is known about how birds find direction than about how they determine position" }
+        },
+        {
+          "prompt": "Birds whose sense of time had been artificially changed flew in the wrong direction.",
+          "answer": ["TRUE"],
+          "explanation": "Birds kept under shifted lighting set off in a predictably wrong direction.",
+          "evidence": { "paragraph": "C", "quote": "the birds set off in a predictably wrong direction" }
+        },
+        {
+          "prompt": "Birds detect which end of the magnetic field points north.",
+          "answer": ["FALSE"],
+          "explanation": "Rather than detecting which end of the field is north, birds appear to sense the angle of the field lines.",
+          "evidence": { "paragraph": "D", "quote": "Rather than detecting which end of the field is north, birds appear to sense the angle" }
+        },
+        {
+          "prompt": "Seabirds rely on smell more than pigeons do.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage says smell may be involved in both groups, but does not compare them.",
+          "evidence": { "paragraph": "E", "quote": "in pigeons and some seabirds there is evidence that smell is involved" }
+        }
+      ]
+    },
+    {
+      "key": "sentences",
+      "type": "sentence_completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "prompt": "When they were moved, young birds behaved as if they were following an ___ to fly a set distance in a set direction.",
+          "answer": ["inherited instruction"],
+          "word_limit": 2,
+          "explanation": "Young birds continued as if following an inherited instruction to travel a certain distance in a certain direction.",
+          "evidence": { "paragraph": "E", "quote": "as if following an inherited instruction to travel a certain distance in a certain direction" }
+        },
+        {
+          "prompt": "Tracking studies suggest that some homing pigeons follow roads and ___.",
+          "answer": ["railway lines"],
+          "word_limit": 2,
+          "explanation": "Paragraph F: some pigeons follow roads and railway lines for parts of their journey.",
+          "evidence": { "paragraph": "F", "quote": "some individuals follow roads and railway lines for parts of their journey" }
+        },
+        {
+          "prompt": "Some cities ask the owners of tall buildings to ___ their lights during migration.",
+          "answer": ["dim"],
+          "word_limit": 2,
+          "explanation": "Cities encourage owners of tall buildings to dim their lights during peak migration periods.",
+          "evidence": { "paragraph": "G", "quote": "encourage the owners of tall buildings to dim their lights during peak migration periods" }
+        }
+      ]
+    },
+    {
+      "key": "mcq-compass",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "to show that a compass alone is not enough to reach a destination" },
+        { "key": "B", "text": "to compare the eyesight of humans and birds" },
+        { "key": "C", "text": "to explain how the compass was invented" },
+        { "key": "D", "text": "to suggest that birds navigate better than people" }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the writer mention a blindfolded person with a compass in paragraph B?",
+          "answer": ["A"],
+          "explanation": "The example illustrates the previous sentence: a compass alone is of limited use without a map.",
+          "evidence": { "paragraph": "B", "quote": "A compass alone is of limited use." }
+        }
+      ]
+    },
+    {
+      "key": "mcq-experiments",
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "options": [
+        { "key": "A", "text": "All birds are born with a complete map." },
+        { "key": "B", "text": "Young birds navigate better than adult birds." },
+        { "key": "C", "text": "Experience helps birds to correct their route." },
+        { "key": "D", "text": "Birds cannot tell when they have been moved." }
+      ],
+      "questions": [
+        {
+          "prompt": "What did the experiments described in paragraph E suggest?",
+          "answer": ["C"],
+          "explanation": "Adult birds corrected their course but young birds did not, which suggests that experience builds a map.",
+          "evidence": { "paragraph": "E", "quote": "This suggests that experience allows birds to build up some kind of map" }
+        }
+      ]
+    }
+  ]
+}
