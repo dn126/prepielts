@@ -31,8 +31,12 @@ export function EssayEditor({ task, initial }: { task: WritingTaskRow; initial: 
 
   const [id] = useState(() => initial?.id ?? uuid());
   const [text, setText] = useState(initial?.text ?? '');
-  const [elapsed, setElapsed] = useState(initial?.duration_sec ?? 0);
-  const [running, setRunning] = useState(false);
+  // elapsed = time saved before + time since the timer was (re)started; measured from timestamps
+  const [baseElapsed, setBaseElapsed] = useState(initial?.duration_sec ?? 0);
+  const [runStart, setRunStart] = useState<number | null>(null);
+  const [now, setNow] = useState(0);
+  const running = runStart !== null;
+  const elapsed = baseElapsed + (runStart !== null ? Math.max(0, Math.floor((now - runStart) / 1000)) : 0);
   const [checks, setChecks] = useState<EssayCheck[] | null>(initial?.checks ?? null);
   const [checkedText, setCheckedText] = useState<string | null>(initial?.status === 'checked' ? initial.text : null);
   const [savedAt, setSavedAt] = useState<Date | null>(initial ? new Date(initial.updated_at) : null);
@@ -76,9 +80,19 @@ export function EssayEditor({ task, initial }: { task: WritingTaskRow; initial: 
   // timer
   useEffect(() => {
     if (!running) return;
-    const h = setInterval(() => setElapsed((e) => e + 1), 1000);
+    const h = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(h);
   }, [running]);
+
+  const start = () => {
+    const t = Date.now();
+    setNow(t);
+    setRunStart(t);
+  };
+  const stop = () => {
+    setBaseElapsed(elapsed);
+    setRunStart(null);
+  };
 
   // autosave shortly after typing stops
   useEffect(() => {
@@ -92,22 +106,22 @@ export function EssayEditor({ task, initial }: { task: WritingTaskRow; initial: 
   const onChange = (value: string) => {
     latest.current.dirty = true;
     setText(value);
-    if (!running && elapsed === 0) setRunning(true);
+    if (!running && elapsed === 0) start();
   };
 
   const toggleTimer = () => {
     if (running) {
       latest.current.dirty = true;
       persist();
-    }
-    setRunning(!running);
+      stop();
+    } else start();
   };
 
   const onCheck = () => {
     const result = checkEssay(text, task);
     setChecks(result);
     setCheckedText(text);
-    setRunning(false);
+    if (running) stop();
     latest.current = { ...latest.current, checks: result, checkedText: text, dirty: true };
     persist({ checks: result, status: 'checked' });
     // results are rendered by now (discrete event updates flush synchronously)

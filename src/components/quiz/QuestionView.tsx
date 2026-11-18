@@ -3,13 +3,16 @@ import type { ReactNode, Ref } from 'react';
 import { CheckCircle2, Info, XCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { InlineMd } from '@/components/lesson/InlineMd';
-import { TextField } from '@/components/ui/Field';
+import { Select, TextField } from '@/components/ui/Field';
 import { AnswerOption, type OptionState } from '@/components/ui/Quiz';
 import { correctShownKeys, type Grade, type PreparedQuestion } from '@/lib/quiz';
 
+/** Option lists longer than this (headings, paragraphs A–G) use a native select instead of radios. */
+const LONG_LIST = 4;
+
 /** Prompt text: paragraphs, inline markdown, and "___" shown as a blank (read out as "blank"). */
 export function PromptText({ text, id }: { text: string; id?: string }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
     <div id={id} lang="en" className="flex flex-col gap-2 text-lg">
       {text.split(/\n{2,}/).map((para, i) => (
@@ -20,7 +23,10 @@ export function PromptText({ text, id }: { text: string; id?: string }) {
               {j < all.length - 1 && (
                 <>
                   <span aria-hidden className="mx-1 inline-block w-16 border-b-2 border-text-2 align-baseline" />
-                  <span className="sr-only"> {t('quiz.blank')} </span>
+                  <span className="sr-only" lang={i18n.language}>
+                    {' '}
+                    {t('quiz.blank')}{' '}
+                  </span>
                 </>
               )}
             </Fragment>
@@ -83,7 +89,34 @@ export function QuestionView({
       {heading}
       <PromptText text={p.q.prompt} id={promptId} />
 
-      {p.options ? (
+      {p.options && p.options.length > LONG_LIST ? (
+        <div className="flex flex-col gap-2">
+          <Select
+            id={`${uid}-select`}
+            label={t('quiz.chooseAnswer')}
+            aria-describedby={promptId}
+            value={value}
+            disabled={review}
+            onChange={(e) => onChange?.(e.target.value)}
+            options={[{ value: '', label: t('quiz.choose') }, ...p.options.map((o) => ({ value: o.key, label: `${o.key}. ${o.text}` }))]}
+          />
+          {review && (
+            <div className="flex flex-col gap-1 rounded-xl bg-surface-2 p-3">
+              <ResultLine correct={result.correct}>
+                {result.reason === 'empty' && <span className="font-normal text-text-2">· {t('common.notAnswered')}</span>}
+              </ResultLine>
+              {!result.correct && (
+                <p>
+                  {t('common.correctAnswer')}:{' '}
+                  <strong lang="en">
+                    {correctKeys.map((k) => `${k}. ${p.options!.find((o) => o.key === k)?.text ?? ''}`).join(' / ')}
+                  </strong>
+                </p>
+              )}
+            </div>
+          )}
+        </div>
+      ) : p.options ? (
         <fieldset aria-describedby={promptId} className="flex flex-col gap-2">
           <legend className="sr-only">{t('quiz.chooseAnswer')}</legend>
           {p.options.map((o) => {
@@ -139,7 +172,7 @@ export function QuestionView({
         </div>
       )}
 
-      {review && p.options && result.reason === 'empty' && <ResultLine correct={false}><span className="font-normal text-text-2">· {t('common.notAnswered')}</span></ResultLine>}
+      {review && p.options && p.options.length <= LONG_LIST && result.reason === 'empty' && <ResultLine correct={false}><span className="font-normal text-text-2">· {t('common.notAnswered')}</span></ResultLine>}
 
       {review && (
         <div className="flex flex-col gap-2 rounded-xl border border-border bg-primary-soft p-3">

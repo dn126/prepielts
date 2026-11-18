@@ -291,7 +291,7 @@ export default function UiKitPage() {
 
       <Section id="feedback" title={t('uikit.feedback')}>
         <Alert tone="info" title="Info">
-          {t('common.comingSoon')}
+          {t('auth.demoNotice')}
         </Alert>
         <Alert tone="success" title={t('common.correct')}>
           11 / 13

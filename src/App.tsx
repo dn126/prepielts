@@ -6,7 +6,7 @@ import { ProfileSync } from '@/components/layout/AccountSync';
 import { DataProvider } from '@/data/DataProvider';
 import { AppShell } from '@/components/layout/AppShell';
 import { Skeleton } from '@/components/ui/Display';
-import { ErrorPage, NotFoundPage, Placeholder } from '@/pages/StatusPages';
+import { ErrorPage, NotFoundPage } from '@/pages/StatusPages';
 
 const UiKitPage = lazy(() => import('@/pages/UiKitPage'));
 const HomePage = lazy(() => import('@/pages/HomePage'));
@@ -20,6 +20,8 @@ const SearchPage = lazy(() => import('@/pages/SearchPage'));
 const FavoritesPage = lazy(() => import('@/pages/FavoritesPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
 const HistoryPage = lazy(() => import('@/pages/HistoryPage'));
+const PassagePage = lazy(() => import('@/pages/ReadingTestPages').then((m) => ({ default: m.PassagePage })));
+const MockTestPage = lazy(() => import('@/pages/ReadingTestPages').then((m) => ({ default: m.MockTestPage })));
 const LessonQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.LessonQuizPage })));
 const CategoryQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.CategoryQuizPage })));
 const RandomQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.RandomQuizPage })));
@@ -50,8 +52,8 @@ export const routes: RouteObject[] = [
       { path: 'favorites', element: lazyEl(<FavoritesPage />) },
       { path: 'reading', element: lazyEl(<ReadingPage />) },
       { path: 'reading/guides/:lessonSlug', element: lazyEl(<LessonPage section="reading" />) },
-      { path: 'reading/passages/:slug', element: <Placeholder titleKey="placeholder.passage" back /> },
-      { path: 'reading/mock', element: <Placeholder titleKey="placeholder.mock" back /> },
+      { path: 'reading/passages/:slug', element: lazyEl(<PassagePage />) },
+      { path: 'reading/mock', element: lazyEl(<MockTestPage />) },
       { path: 'writing', element: lazyEl(<WritingPage />) },
       { path: 'writing/guides/:lessonSlug', element: lazyEl(<LessonPage section="writing" />) },
       { path: 'writing/tasks/:taskId', element: lazyEl(<WritingTaskPage />) },

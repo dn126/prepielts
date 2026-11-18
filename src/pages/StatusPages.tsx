@@ -1,9 +1,8 @@
 import { isRouteErrorResponse, useRouteError } from 'react-router';
-import { Construction, FileQuestion, RefreshCw, ServerCrash } from 'lucide-react';
+import { FileQuestion, RefreshCw, ServerCrash } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { ButtonLink, Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/Display';
-import { PageHeader } from '@/components/layout/PageHeader';
 import { SkipLink } from '@/components/layout/AppShell';
 import { Logo } from '@/components/layout/Logo';
 
@@ -61,16 +60,5 @@ export function ErrorPage() {
         )}
       </main>
     </div>
-  );
-}
-
-/** Temporary page for screens that are filled in later stages. */
-export function Placeholder({ titleKey, back }: { titleKey: string; back?: boolean }) {
-  const { t } = useTranslation();
-  return (
-    <>
-      <PageHeader title={t(titleKey)} back={back} />
-      <EmptyState icon={<Construction />} title={t(titleKey)} text={t('common.comingSoon')} />
-    </>
   );
 }

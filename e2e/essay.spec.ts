@@ -48,6 +48,21 @@ test.describe('essay editor', () => {
     await expect(page.getByRole('figure')).toContainText('Average daily journeys');
   });
 
+  test('timer counts real time and stops while paused', async ({ page }) => {
+    await page.clock.install();
+    await page.goto('/writing/tasks/t2-sugar-tax/write');
+    await expect(page.getByRole('timer')).toHaveText('40:00');
+    await page.getByLabel('Сіздің жауабыңыз').fill('Taxes on sugary drinks');
+    await page.clock.fastForward('05:00');
+    await expect(page.getByRole('timer')).toHaveText('35:00');
+    await page.getByRole('button', { name: 'Таймерді тоқтату' }).click();
+    await page.clock.fastForward('10:00');
+    await expect(page.getByRole('timer')).toHaveText('35:00');
+    await page.getByRole('button', { name: 'Таймерді жалғастыру' }).click();
+    await page.clock.fastForward('01:00');
+    await expect(page.getByRole('timer')).toHaveText('34:00');
+  });
+
   test('+25 % time applies to the timer', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('rw.a11y', JSON.stringify({ extraTime: true })));
     await page.goto('/writing/tasks/t2-food-waste/write');
