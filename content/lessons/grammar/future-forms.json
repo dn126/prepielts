@@ -1,0 +1,318 @@
+{
+  "category_id": "future-forms",
+  "lessons": [
+    {
+      "id": "will-going-to",
+      "title": "Will and be going to",
+      "level": "A2",
+      "summary_kk": "Will болжамдар, пікірлер және сол сәтте қабылданған шешімдер үшін, ал be going to алдын ала жоспарланған ниеттер мен айқын белгілерге негізделген болжамдар үшін қолданылады. Task 2 эссесінде will нәтижелер мен салдарды сипаттауға ыңғайлы.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "English has no single future tense. **Will** and **be going to** are the two most common ways to talk about the future, and the choice depends on *why* we think something will happen."
+        },
+        {
+          "type": "table",
+          "caption": "Will or going to?",
+          "headers": ["Use", "will", "be going to"],
+          "rows": [
+            ["prediction based on opinion", "✓ I think prices **will** rise.", "possible"],
+            ["prediction based on present evidence", "possible", "✓ Look at the clouds — it**'s going to** rain."],
+            ["decision made now", "✓ I**'ll** check the figures.", "✗"],
+            ["plan or intention made before", "✗", "✓ The council **is going to** build a park."],
+            ["consequence in an argument", "✓ This **will** lead to higher costs.", "less common"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "will + base verb · am / is / are going to + base verb",
+          "body": "Negatives: *will not (won't)*, *is not going to*. In formal essays, prefer the full forms *will not* and *is not going to*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Without action, traffic congestion **will** become worse." },
+            { "en": "The university **is going to** open a new campus next year.", "note": "a plan already decided" },
+            { "en": "Many experts believe that robots **will** replace some office jobs." },
+            { "en": "Higher fuel taxes **will not** solve the problem on their own." },
+            { "en": "Sales are falling quickly; the company **is going to** lose money this year.", "note": "prediction from present evidence" },
+            { "en": "This policy **will** encourage people to use public transport." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "I think the problem will becomes worse.", "right": "I think the problem will become worse.", "why": "After *will* use the base form without -s." },
+            { "wrong": "The government going to raise taxes.", "right": "The government is going to raise taxes.", "why": "*Be going to* needs *am / is / are*." },
+            { "wrong": "In the future, people will to work from home.", "right": "In the future, people will work from home.", "why": "No *to* after *will*." },
+            { "wrong": "This will leads to unemployment.", "right": "This will lead to unemployment.", "why": "Base form after *will*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, *will* describes consequences: *If cities ban cars, air quality will improve.* Soften strong predictions with *is likely to* or *may* — this sounds more academic."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "I think online learning ___ more popular in the next decade.",
+          "options": [
+            { "key": "A", "text": "will become" },
+            { "key": "B", "text": "will becomes" },
+            { "key": "C", "text": "is become" }
+          ],
+          "answer": ["A"],
+          "explanation": "A prediction based on opinion (*I think*) → *will* + base form."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The council has approved the plan: it ___ a new bridge next spring.",
+          "options": [
+            { "key": "A", "text": "will to build" },
+            { "key": "B", "text": "is going to build" },
+            { "key": "C", "text": "going to build" }
+          ],
+          "answer": ["B"],
+          "explanation": "A plan decided before now → *be going to*, with *is*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the full negative form (two words): Lower prices ___ solve the problem on their own.",
+          "answer": ["will not"],
+          "word_limit": 2,
+          "explanation": "The negative of *will* is *will not*; in formal essays avoid the contraction *won't*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "This will leads to higher costs." },
+            { "key": "B", "text": "This will lead to higher costs." },
+            { "key": "C", "text": "This will leading to higher costs." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Will* is followed by the base form: *will lead*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Look at the sky! It ___ rain.",
+          "options": [
+            { "key": "A", "text": "is going to" },
+            { "key": "B", "text": "will to" },
+            { "key": "C", "text": "goes to" }
+          ],
+          "answer": ["A"],
+          "explanation": "A prediction based on what we can see now → *be going to*."
+        }
+      ]
+    },
+    {
+      "id": "present-for-future",
+      "title": "Present tenses for the future",
+      "level": "B1",
+      "summary_kk": "Келісілген жоспарлар үшін Present Continuous, кесте мен бағдарламалар үшін Present Simple қолданылады. When, if, as soon as, until сөздерінен кейін болашақ мағынасында да осы шақ қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "English often uses **present** tenses to talk about the future. This is especially important after time words such as **when, before, after, as soon as, until** and after **if**: we never use *will* directly after them."
+        },
+        {
+          "type": "table",
+          "caption": "Present forms with future meaning",
+          "headers": ["Form", "Use", "Example"],
+          "rows": [
+            ["present continuous", "fixed arrangements", "We **are meeting** the director on Monday."],
+            ["present simple", "timetables and schedules", "The conference **starts** at nine tomorrow."],
+            ["present simple after *when, if, until…*", "future time clauses", "When the bridge **opens**, traffic will fall."],
+            ["present perfect after *when, after…*", "completed future action", "After students **have finished** the course, they receive a certificate."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "No will after when / if",
+          "body": "In time and condition clauses the future is shown by the **main** clause only: *When the new law **comes** into force, companies **will** have to report their emissions.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The new metro line **opens** in March.", "note": "a timetable" },
+            { "en": "I **am starting** a new job next week.", "note": "an arrangement" },
+            { "en": "When the population **reaches** ten million, the city will need more schools." },
+            { "en": "Prices will stay high until supply **increases**." },
+            { "en": "As soon as the results **are** published, we will analyse them." },
+            { "en": "If governments **invest** in solar power, emissions will fall." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "When the factory will close, many people will lose their jobs.", "right": "When the factory closes, many people will lose their jobs.", "why": "No *will* after *when* in a time clause." },
+            { "wrong": "We will wait until the rain will stop.", "right": "We will wait until the rain stops.", "why": "No *will* after *until*." },
+            { "wrong": "The train will leave at 6.15 tomorrow according to the timetable.", "right": "The train leaves at 6.15 tomorrow.", "why": "Timetables usually take the present simple." },
+            { "wrong": "If people will recycle more, there will be less waste.", "right": "If people recycle more, there will be less waste.", "why": "No *will* in the *if* clause." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 2 solutions often use this pattern: *When / If + present simple, … will + verb*. It shows clear cause and effect and accurate grammar."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "When the new airport ___, tourism will increase.",
+          "options": [
+            { "key": "A", "text": "will open" },
+            { "key": "B", "text": "opens" },
+            { "key": "C", "text": "opening" }
+          ],
+          "answer": ["B"],
+          "explanation": "After *when* in a future time clause we use the present simple, not *will*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: We will not decide until we ___ (receive) all the data.",
+          "answer": ["receive", "have received"],
+          "word_limit": 2,
+          "explanation": "After *until* we use a present form with future meaning: *receive* (or *have received*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The lecture ___ at 10 a.m. tomorrow (it is in the university timetable).",
+          "options": [
+            { "key": "A", "text": "starts" },
+            { "key": "B", "text": "will starting" },
+            { "key": "C", "text": "is start" }
+          ],
+          "answer": ["A"],
+          "explanation": "Scheduled events from a timetable take the present simple."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "If the government will lower taxes, people will spend more." },
+            { "key": "B", "text": "If the government lowers taxes, people will spend more." },
+            { "key": "C", "text": "If the government lowers taxes, people spend will more." }
+          ],
+          "answer": ["B"],
+          "explanation": "Present simple in the *if* clause, *will* in the main clause."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the present continuous: I ___ (meet) my supervisor on Friday — we arranged it yesterday.",
+          "answer": ["am meeting", "'m meeting"],
+          "word_limit": 2,
+          "explanation": "A fixed personal arrangement → present continuous: *am meeting*."
+        }
+      ]
+    },
+    {
+      "id": "future-predictions",
+      "title": "Describing predictions in Task 1",
+      "level": "B2",
+      "summary_kk": "Task 1 графигінде болжамды деректер болса, will, is expected to, is projected to, is likely to сияқты құрылымдар қолданылады. Бұл болашақ сандарды ресми әрі нақты сипаттауға мүмкіндік береді.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Some Task 1 charts include **future years** (for example 2030 or 2050). These numbers are **predictions**, so we must not describe them as facts.\n\nAcademic English uses special structures to show that a figure is expected, not certain."
+        },
+        {
+          "type": "table",
+          "caption": "Useful structures for projections",
+          "headers": ["Structure", "Example"],
+          "rows": [
+            ["subject + is expected / predicted / projected to + verb", "The population **is expected to reach** nine million."],
+            ["subject + is likely to + verb", "Car use **is likely to fall** after 2030."],
+            ["it is predicted / estimated that + clause", "**It is predicted that** demand will double."],
+            ["subject + will + verb (+ according to the forecast)", "Sales **will** probably **peak** in 2040."],
+            ["by + year + future perfect", "**By 2050**, the figure **will have tripled**."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Mixing past and future",
+          "body": "When a graph shows past **and** future years, change the tense at the boundary: *Emissions **rose** until 2020 and **are projected to decline** steadily after that.*\n\nKeep the forecast language through all the future years — do not switch back to the past simple."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The number of electric cars **is projected to overtake** petrol cars by 2040." },
+            { "en": "**It is estimated that** water demand will rise by a third." },
+            { "en": "The proportion of older people **is likely to increase** significantly." },
+            { "en": "Coal consumption **is predicted to fall** to almost zero." },
+            { "en": "Rural population figures **are expected to remain** stable." },
+            { "en": "By 2060, solar power **will have become** the main source of electricity." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "In 2040 the figure rose to sixty per cent.", "right": "In 2040 the figure is expected to rise to sixty per cent.", "why": "Future years are predictions; do not use the past simple." },
+            { "wrong": "The population is expected reach five million.", "right": "The population is expected to reach five million.", "why": "*Expected* is followed by *to* + verb." },
+            { "wrong": "It is predicted the demand to double.", "right": "It is predicted that demand will double.", "why": "*It is predicted that* + full clause." },
+            { "wrong": "Sales are projected to rising.", "right": "Sales are projected to rise.", "why": "After *to* use the base form." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Vary the structures: one *is expected to*, one *is projected to*, one *it is predicted that*. Using *will* in every sentence sounds repetitive and less precise."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The number of students ___ to reach 50,000 by 2035.",
+          "options": [
+            { "key": "A", "text": "is expected" },
+            { "key": "B", "text": "expected" },
+            { "key": "C", "text": "is expecting" }
+          ],
+          "answer": ["A"],
+          "explanation": "The structure is passive: subject + *is expected to* + verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A graph shows data for 2000–2040. How should you describe 2040?",
+          "options": [
+            { "key": "A", "text": "In 2040 the figure reached 80%." },
+            { "key": "B", "text": "In 2040 the figure is predicted to reach 80%." },
+            { "key": "C", "text": "In 2040 the figure has reached 80%." }
+          ],
+          "answer": ["B"],
+          "explanation": "2040 is in the future, so the number is a prediction: *is predicted to reach*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Car ownership is likely ___ fall after 2030.",
+          "answer": ["to"],
+          "word_limit": 1,
+          "explanation": "*Be likely* is followed by *to* + base verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "It is estimated that energy use will double." },
+            { "key": "B", "text": "It is estimated energy use to double." },
+            { "key": "C", "text": "It estimated that energy use will double." }
+          ],
+          "answer": ["A"],
+          "explanation": "*It is estimated that* + subject + verb is the correct impersonal structure."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: Wind power is projected to ___ (become) the main energy source.",
+          "answer": ["become"],
+          "word_limit": 1,
+          "explanation": "After *projected to* we use the base form: *become*."
+        }
+      ]
+    }
+  ]
+}

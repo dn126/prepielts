@@ -24,7 +24,10 @@ describe('LocalContentRepo (demo mode)', () => {
     expect(l?.title).toBe('Present Perfect');
     const qs = await repo.questions({ lessonId: 'present-perfect' });
     expect(qs.length).toBeGreaterThanOrEqual(5);
-    expect(await repo.questions({ categoryId: 'perfect-tenses' })).toHaveLength(qs.length);
+    const cat = await repo.questions({ categoryId: 'perfect-tenses' });
+    expect(cat.length).toBeGreaterThanOrEqual(qs.length);
+    expect(qs.every((q) => cat.some((c) => c.id === q.id))).toBe(true);
+    expect(cat.every((q) => q.category_id === 'perfect-tenses')).toBe(true);
   });
   it('random questions come from grammar lessons, capped', async () => {
     const qs = await repo.randomQuestions(3);
@@ -33,7 +36,7 @@ describe('LocalContentRepo (demo mode)', () => {
   });
   it('search finds lessons in Latin and Kazakh', async () => {
     expect((await repo.search('present perfect'))[0]?.href).toBe('/grammar/perfect-tenses/present-perfect');
-    expect((await repo.search('PERFECT'))[0]?.id).toBe('present-perfect');
+    expect((await repo.search('PERFECT')).map((h) => h.id)).toContain('present-perfect');
     expect((await repo.search('трендтерді')).some((h) => h.id === 'present-perfect')).toBe(true);
     expect(await repo.search('zzzz-nothing')).toEqual([]);
     expect(await repo.search('   ')).toEqual([]);

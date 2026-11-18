@@ -1,0 +1,326 @@
+{
+  "category_id": "past-tenses",
+  "lessons": [
+    {
+      "id": "past-simple",
+      "title": "Past Simple",
+      "level": "A2",
+      "summary_kk": "Past Simple өткен шақта аяқталған әрекетті нақты уақытпен бірге сипаттайды. Task 1-де өткен жылдардың деректері әрдайым осы шақта жазылады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The past simple describes **finished** actions and situations at a **specific time** in the past: *in 2010, last year, two years ago*.\n\nIt is the main tense of Task 1 when the chart shows past years."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "verb-ed (regular) / second form (irregular)",
+          "body": "Regular verbs add **-ed**: *increase → increased*. Spelling: *stop → stopped* (double consonant), *study → studied* (y → ied), *decrease → decreased* (only -d).\n\nNegatives and questions use **did** + base form: *Sales did not rise. Did sales rise?*"
+        },
+        {
+          "type": "table",
+          "caption": "Irregular verbs often used in Task 1",
+          "headers": ["Base form", "Past simple", "Past participle"],
+          "rows": [
+            ["rise", "rose", "risen"],
+            ["fall", "fell", "fallen"],
+            ["grow", "grew", "grown"],
+            ["become", "became", "become"],
+            ["spend", "spent", "spent"],
+            ["stand (at)", "stood", "stood"],
+            ["make up", "made up", "made up"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Sales **rose** steadily between 2005 and 2010." },
+            { "en": "The figure **fell** to its lowest point in 2012." },
+            { "en": "Unemployment **stood** at eight per cent in 1995.", "note": "*stand at* = be at a level" },
+            { "en": "Households **spent** less on food than on housing." },
+            { "en": "The number of visitors **did not change** significantly." },
+            { "en": "Coal **made up** almost half of energy production in 1990." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Prices raised in 2008.", "right": "Prices rose in 2008.", "why": "*Rise* (intransitive) → *rose*. *Raise* needs an object: *The government raised taxes.*" },
+            { "wrong": "The number of cars has fallen in 2015.", "right": "The number of cars fell in 2015.", "why": "A finished time needs the past simple." },
+            { "wrong": "Sales didn't increased.", "right": "Sales didn't increase.", "why": "After *did / didn't* use the base form." },
+            { "wrong": "The rate stoped growing.", "right": "The rate stopped growing.", "why": "Double the final consonant: *stopped*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "If the chart shows only past years, write the whole Task 1 body in the past simple. Learn the trio *rise – rose – risen*, *fall – fell – fallen*, *grow – grew – grown*: they appear in almost every report."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In 2010 the price of oil ___ sharply.",
+          "options": [
+            { "key": "A", "text": "raised" },
+            { "key": "B", "text": "rose" },
+            { "key": "C", "text": "has risen" }
+          ],
+          "answer": ["B"],
+          "explanation": "*In 2010* is a finished time → past simple. *Rise* has no object, so the form is *rose*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past simple: The figure ___ (fall) to ten per cent.",
+          "answer": ["fell"],
+          "word_limit": 1,
+          "explanation": "*Fall* is irregular: *fall – fell – fallen*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past simple: The population ___ (grow) slowly in the 1990s.",
+          "answer": ["grew"],
+          "word_limit": 1,
+          "explanation": "*Grow* is irregular: *grow – grew – grown*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The number of students didn't changed." },
+            { "key": "B", "text": "The number of students didn't change." },
+            { "key": "C", "text": "The number of students not changed." }
+          ],
+          "answer": ["B"],
+          "explanation": "Negative past simple: *didn't* + base form (*change*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past simple: Spending on transport ___ (stand) at two hundred million dollars.",
+          "answer": ["stood"],
+          "word_limit": 1,
+          "explanation": "*Stand at* (= be at a level) is irregular: *stood*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The government ___ taxes on fuel last year.",
+          "options": [
+            { "key": "A", "text": "rose" },
+            { "key": "B", "text": "raised" },
+            { "key": "C", "text": "risen" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Taxes* is the object, so we need the transitive verb *raise – raised*."
+        }
+      ]
+    },
+    {
+      "id": "past-continuous",
+      "title": "Past Continuous",
+      "level": "B1",
+      "summary_kk": "Past Continuous өткен шақтың белгілі бір сәтінде созылып жатқан әрекетті білдіреді және was немесе were мен -ing формасы арқылы жасалады. Ол көбіне қысқа әрекетке фон ретінде when және while сөздерімен қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The past continuous describes an action that was **in progress** at a moment in the past. It often gives the **background** for a shorter action in the past simple."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "was / were + verb-ing",
+          "body": "*I / he / she / it* → **was**; *you / we / they* → **were**.\n\nUse **when** + past simple for the short action and **while** + past continuous for the longer one: *While the city was growing, the river became polluted.*"
+        },
+        {
+          "type": "table",
+          "caption": "Past simple and past continuous together",
+          "headers": ["Longer action (past continuous)", "Shorter action (past simple)"],
+          "rows": [
+            ["The economy was recovering", "when the second crisis began."],
+            ["While researchers were testing the drug,", "they noticed a side effect."],
+            ["She was living in Paris", "when she got the job offer."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "At that time, the country **was investing** heavily in railways." },
+            { "en": "While prices **were rising**, wages remained stable." },
+            { "en": "The scientists **were studying** the ice when they found the fossil." },
+            { "en": "Many families **were moving** to the suburbs during the 1970s." },
+            { "en": "I **was not paying** attention when the instructions were given." },
+            { "en": "What **were** people **doing** before the internet existed?" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "When I arrived, they were start the meeting.", "right": "When I arrived, they were starting the meeting.", "why": "After *was / were* use the *-ing* form." },
+            { "wrong": "The students was waiting outside.", "right": "The students were waiting outside.", "why": "Plural subject → *were*." },
+            { "wrong": "While I walked home, I was seeing an accident.", "right": "While I was walking home, I saw an accident.", "why": "The longer action is continuous; the short event is past simple. *See* is usually not continuous." },
+            { "wrong": "I was knowing the answer.", "right": "I knew the answer.", "why": "*Know* is stative and is not used in continuous forms." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, the past continuous can introduce a short personal or historical example: *While cities were expanding in the twentieth century, green spaces were often lost.* Use it sparingly — one or two sentences are enough."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "While the population ___, the number of schools stayed the same.",
+          "options": [
+            { "key": "A", "text": "was growing" },
+            { "key": "B", "text": "grows" },
+            { "key": "C", "text": "were growing" }
+          ],
+          "answer": ["A"],
+          "explanation": "*While* introduces the longer background action → past continuous; *the population* is singular → *was growing*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *was* or *were*: The engineers ___ testing the bridge when the storm started.",
+          "answer": ["were"],
+          "word_limit": 1,
+          "explanation": "*The engineers* is plural, so *were*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "When the power went off, we were working on the report." },
+            { "key": "B", "text": "When the power was going off, we worked on the report." },
+            { "key": "C", "text": "When the power went off, we was working on the report." }
+          ],
+          "answer": ["A"],
+          "explanation": "The short event (*went off*) is past simple; the longer action in progress (*were working*) is past continuous."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: She ___ (live) in Shymkent when she started university.",
+          "answer": ["was living"],
+          "word_limit": 2,
+          "explanation": "The longer background situation is in the past continuous: *was living*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which verb is NOT normally used in the past continuous?",
+          "options": [
+            { "key": "A", "text": "work" },
+            { "key": "B", "text": "believe" },
+            { "key": "C", "text": "travel" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Believe* is a stative verb, so we say *I believed*, not *I was believing*."
+        }
+      ]
+    },
+    {
+      "id": "used-to-would",
+      "title": "Used to and would",
+      "level": "B1",
+      "summary_kk": "Used to өткендегі әдеттер мен қазір жоқ күйлерді білдіреді, ал would тек қайталанып тұрған әрекеттер үшін қолданылады. Олар бұрынғы және қазіргі жағдайды салыстыруға ыңғайлы.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Used to** and **would** talk about the past when it was **different from now**. They are useful in Task 2 for comparing the past and the present."
+        },
+        {
+          "type": "rule",
+          "title": "Form and meaning",
+          "formula": "used to + base verb · would + base verb",
+          "body": "**used to** = past habits **and** past states: *People used to write letters. The town used to be quiet.*\n\n**would** = only repeated past **actions**, not states: *Every summer we would visit our grandparents.* (Not: *The town would be quiet.*)\n\nNegative and question: *didn't use to, Did you use to…?*"
+        },
+        {
+          "type": "table",
+          "caption": "Used to or would?",
+          "headers": ["Meaning", "used to", "would"],
+          "rows": [
+            ["repeated past action", "✓ People used to walk to work.", "✓ People would walk to work."],
+            ["past state (be, have, live, know)", "✓ The area used to be farmland.", "✗"],
+            ["one action at one time", "✗ (use the past simple)", "✗ (use the past simple)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Most people **used to** buy newspapers every day." },
+            { "en": "The site **used to be** a car factory.", "note": "a past state → only *used to*" },
+            { "en": "In the past, families **would** eat together every evening." },
+            { "en": "Children **didn't use to** have mobile phones." },
+            { "en": "**Did** people **use to** work longer hours?" },
+            { "en": "This street **used to have** three cinemas." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "People use to write letters.", "right": "People used to write letters.", "why": "In positive sentences the form is *used to*." },
+            { "wrong": "I didn't used to like vegetables.", "right": "I didn't use to like vegetables.", "why": "After *didn't* use the base form: *use to*." },
+            { "wrong": "The area would be a forest.", "right": "The area used to be a forest.", "why": "*Would* is not used for past states." },
+            { "wrong": "I am used to play football at school.", "right": "I used to play football at school.", "why": "*Be used to + -ing* means *be accustomed to*; a past habit is *used to + verb*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In a Task 1 map description, *used to* is a natural way to show change: *The area to the north used to be farmland, but it is now a housing estate.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The building ___ a hospital; now it is a museum.",
+          "options": [
+            { "key": "A", "text": "would be" },
+            { "key": "B", "text": "used to be" },
+            { "key": "C", "text": "was used to be" }
+          ],
+          "answer": ["B"],
+          "explanation": "This is a past state, so only *used to* is possible."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct negative.",
+          "options": [
+            { "key": "A", "text": "People didn't use to recycle." },
+            { "key": "B", "text": "People didn't used to recycle." },
+            { "key": "C", "text": "People not used to recycle." }
+          ],
+          "answer": ["A"],
+          "explanation": "After *didn't* we use the base form *use to*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write two words (not *would*): When I was a child, we ___ go fishing every weekend.",
+          "answer": ["used to"],
+          "word_limit": 2,
+          "explanation": "A repeated past action: *used to go*. (*Would go* is also correct, but the task asks for the other form.)"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is NOT correct?",
+          "options": [
+            { "key": "A", "text": "Every evening my grandfather would read the news." },
+            { "key": "B", "text": "My grandfather would have a large garden." },
+            { "key": "C", "text": "My grandfather used to have a large garden." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Have* (own) is a state, and *would* cannot express past states."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ people use to travel by train more often?",
+          "options": [
+            { "key": "A", "text": "Did" },
+            { "key": "B", "text": "Were" },
+            { "key": "C", "text": "Used" }
+          ],
+          "answer": ["A"],
+          "explanation": "Questions with *use to* are formed with *did*: *Did people use to…?*"
+        }
+      ]
+    }
+  ]
+}

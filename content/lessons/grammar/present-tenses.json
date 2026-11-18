@@ -1,0 +1,310 @@
+{
+  "category_id": "present-tenses",
+  "lessons": [
+    {
+      "id": "present-simple",
+      "title": "Present Simple",
+      "level": "A2",
+      "summary_kk": "Present Simple фактілерді, әдеттерді және жалпы ақиқаттарды сипаттайды, үшінші жақ жекеше түрде етістікке -s жалғанады. IELTS-те ол графикті таныстыруда (The graph shows) және процесті сипаттауда қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The present simple describes things that are **generally true**, **regular** or **permanent**: facts, habits, routines and scientific processes.\n\nIn IELTS it is the main tense for introducing a chart (*The graph shows…*) and for describing a process (*The water is heated…* uses the passive form of the present simple)."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "I / you / we / they + verb · he / she / it + verb-s",
+          "body": "Add **-s** for *he, she, it* and singular nouns: *The chart shows…*. Add **-es** after *-s, -sh, -ch, -x, -o*: *it reaches, she goes*. Consonant + y → **-ies**: *it carries*.\n\nQuestions and negatives use **do / does**: *Does the table include…? It does not show…*."
+        },
+        {
+          "type": "table",
+          "caption": "Present simple: form",
+          "headers": ["Subject", "Positive", "Negative", "Question"],
+          "rows": [
+            ["I / you / we / they", "work", "do not (don't) work", "Do they work?"],
+            ["he / she / it", "works", "does not (doesn't) work", "Does it work?"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The bar chart **shows** the number of students in four faculties." },
+            { "en": "Water **boils** at one hundred degrees Celsius at sea level.", "note": "a scientific fact" },
+            { "en": "Most commuters in the city **travel** by bus." },
+            { "en": "The process **consists** of six stages.", "note": "Task 1 process description" },
+            { "en": "The table **does not include** data for children under five." },
+            { "en": "Regular exercise **reduces** the risk of heart disease." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The graph show the sales of three products.", "right": "The graph shows the sales of three products.", "why": "*The graph* = it, so the verb needs -s." },
+            { "wrong": "The table doesn't shows any data for 2005.", "right": "The table doesn't show any data for 2005.", "why": "After *does / doesn't* use the base form, without -s." },
+            { "wrong": "The number of tourists increase every year.", "right": "The number of tourists increases every year.", "why": "The subject is *the number* (singular)." },
+            { "wrong": "People is worried about prices.", "right": "People are worried about prices.", "why": "*People* is plural." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Use the present simple for the first sentence of Task 1 (*The line graph illustrates…*) and for the whole of a process or map description when no years are given."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The pie chart ___ how household income is spent.",
+          "options": [
+            { "key": "A", "text": "show" },
+            { "key": "B", "text": "shows" },
+            { "key": "C", "text": "is show" }
+          ],
+          "answer": ["B"],
+          "explanation": "*The pie chart* is singular (it), so the present simple verb takes -s: *shows*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: The machine ___ (wash) the bottles before they are filled.",
+          "answer": ["washes"],
+          "word_limit": 1,
+          "explanation": "After *-sh* we add *-es*: *washes*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct negative: The survey ___ include rural areas.",
+          "options": [
+            { "key": "A", "text": "doesn't" },
+            { "key": "B", "text": "don't" },
+            { "key": "C", "text": "isn't" }
+          ],
+          "answer": ["A"],
+          "explanation": "*The survey* is singular (it), so the negative is *doesn't* + base form."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: The river ___ (carry) sediment to the sea.",
+          "answer": ["carries"],
+          "word_limit": 1,
+          "explanation": "Consonant + y changes to *-ies* for *he / she / it*: *carries*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a general fact?",
+          "options": [
+            { "key": "A", "text": "Plants are needing light to grow." },
+            { "key": "B", "text": "Plants need light to grow." },
+            { "key": "C", "text": "Plants needs light to grow." }
+          ],
+          "answer": ["B"],
+          "explanation": "General facts take the present simple; *plants* is plural, so no -s."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous",
+      "title": "Present Continuous",
+      "level": "A2",
+      "summary_kk": "Present Continuous қазір болып жатқан немесе уақытша әрекеттерді және біртіндеп өзгеріп жатқан трендтерді білдіреді. Ол am, is, are және етістіктің -ing формасы арқылы жасалады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The present continuous describes actions **in progress now**, **temporary** situations and **changing trends**.\n\nIn Task 2 essays it is very useful for describing how the world is changing: *More people are working from home.*"
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "am / is / are + verb-ing",
+          "body": "Spelling: drop a final *-e* (*make → making*), double a final consonant after one short stressed vowel (*run → running, stop → stopping*), and keep *-y* (*study → studying*)."
+        },
+        {
+          "type": "table",
+          "caption": "Present simple or present continuous?",
+          "headers": ["Present simple", "Present continuous"],
+          "rows": [
+            ["permanent: *She lives in Almaty.*", "temporary: *She is living with friends this term.*"],
+            ["routine: *He usually walks to work.*", "now: *He is walking to work right now.*"],
+            ["general fact: *Prices rise in winter.*", "changing trend: *Prices are rising steadily.*"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "More and more people **are choosing** to shop online.", "note": "a changing trend" },
+            { "en": "The city **is building** a new metro line." },
+            { "en": "Global demand for fresh water **is growing**." },
+            { "en": "My cousin **is studying** in Manchester this year.", "note": "temporary situation" },
+            { "en": "Many companies **are not hiring** new staff at the moment." },
+            { "en": "**Are** young people **reading** fewer books than before?" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Nowadays more people work from home than ever, and the number grow.", "right": "Nowadays more people work from home than ever, and the number is growing.", "why": "A trend that is happening now needs the present continuous." },
+            { "wrong": "The prices are riseing.", "right": "The prices are rising.", "why": "Drop the final *-e* before *-ing*." },
+            { "wrong": "Technology changing our lives.", "right": "Technology is changing our lives.", "why": "Do not forget *am / is / are*." },
+            { "wrong": "He is plaing tennis.", "right": "He is playing tennis.", "why": "Keep the *-y* before *-ing*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In a Task 2 introduction, the present continuous shows a current trend: *Increasingly, universities are offering courses online.* In Task 1 about past data, do not use it — use the past simple."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The number of electric cars ___ rapidly at the moment.",
+          "options": [
+            { "key": "A", "text": "grows" },
+            { "key": "B", "text": "is growing" },
+            { "key": "C", "text": "are growing" }
+          ],
+          "answer": ["B"],
+          "explanation": "*At the moment* describes a change in progress now. The subject *the number* is singular, so *is growing*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the -ing form: stop → ___",
+          "answer": ["stopping"],
+          "word_limit": 1,
+          "explanation": "One short stressed vowel + one consonant: double the consonant (*stopping*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "She is living with her aunt until she finds a flat." },
+            { "key": "B", "text": "She living with her aunt until she finds a flat." },
+            { "key": "C", "text": "She are living with her aunt until she finds a flat." }
+          ],
+          "answer": ["A"],
+          "explanation": "A temporary situation takes the present continuous: *she is living*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: Many universities ___ (offer) online courses these days.",
+          "answer": ["are offering", "offer"],
+          "word_limit": 2,
+          "explanation": "*These days* describes a current trend, so the present continuous (*are offering*) is most natural; the present simple *offer* is also acceptable as a general statement."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a permanent situation?",
+          "options": [
+            { "key": "A", "text": "The river flows into the Caspian Sea." },
+            { "key": "B", "text": "The river is flowing into the Caspian Sea." },
+            { "key": "C", "text": "The river flowing into the Caspian Sea." }
+          ],
+          "answer": ["A"],
+          "explanation": "Permanent facts take the present simple: *flows*."
+        }
+      ]
+    },
+    {
+      "id": "stative-verbs",
+      "title": "Stative verbs",
+      "level": "B1",
+      "summary_kk": "Stative етістіктер әрекетті емес, күйді, ойды немесе иелікті білдіреді, сондықтан әдетте continuous формада қолданылмайды. Мысалы, know, believe, belong, consist of, depend on етістіктері -ing формасында қолданылмайды.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Some verbs describe **states**, not actions: what we think, feel, own or what something is like. These **stative verbs** are normally used in simple forms, even when we talk about *now*.\n\n*I know the answer* — not *I am knowing the answer*."
+        },
+        {
+          "type": "table",
+          "caption": "Common stative verbs",
+          "headers": ["Group", "Verbs"],
+          "rows": [
+            ["thinking and opinion", "know, believe, understand, agree, mean, realise, suppose"],
+            ["feelings", "like, love, hate, prefer, want, need"],
+            ["possession and parts", "have (own), own, belong, include, contain, consist of"],
+            ["being and seeming", "be, seem, appear, depend on, involve, cost, exist"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Verbs with two meanings",
+          "body": "Some verbs can be stative or active with a different meaning.\n\n*I think it is a good idea* (opinion = stative) / *I am thinking about my essay* (mental activity).\n\n*She has a car* (owns = stative) / *She is having lunch* (eating = action)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The course **consists of** four modules." },
+            { "en": "Many people **believe** that public transport should be free." },
+            { "en": "The price of a ticket **depends on** the time of travel." },
+            { "en": "This category **includes** both cars and motorbikes." },
+            { "en": "Researchers **are thinking** about new ways to store energy.", "note": "*think* = mental activity, so continuous is fine" },
+            { "en": "The results **seem** reliable." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "I am believing that education should be free.", "right": "I believe that education should be free.", "why": "*Believe* is stative." },
+            { "wrong": "The process is consisting of five stages.", "right": "The process consists of five stages.", "why": "*Consist of* is stative." },
+            { "wrong": "Success is depending on hard work.", "right": "Success depends on hard work.", "why": "*Depend on* is stative." },
+            { "wrong": "This book is belonging to the library.", "right": "This book belongs to the library.", "why": "*Belong* is stative." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, write *I believe / I agree / I understand* — never *I am believing* or *I am agreeing*. In Task 1 processes, use *consists of / involves / includes*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The cycle ___ five main stages.",
+          "options": [
+            { "key": "A", "text": "is consisting of" },
+            { "key": "B", "text": "consists of" },
+            { "key": "C", "text": "consist of" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Consist of* is stative and the subject is singular: *consists of*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "I am agreeing with this view." },
+            { "key": "B", "text": "I agree with this view." },
+            { "key": "C", "text": "I agreeing with this view." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Agree* is a stative verb of opinion, so we use the simple form."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: The final price ___ (depend) on the season.",
+          "answer": ["depends"],
+          "word_limit": 1,
+          "explanation": "*Depend on* is stative, so the present simple is used: *depends*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence uses *have* as an action (so the continuous is correct)?",
+          "options": [
+            { "key": "A", "text": "The team is having a meeting now." },
+            { "key": "B", "text": "The city is having two airports." },
+            { "key": "C", "text": "She is having a degree in law." }
+          ],
+          "answer": ["A"],
+          "explanation": "*Have a meeting* is an activity, so the continuous is possible. *Have* meaning *own / possess* is stative."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: The package ___ (contain) a user guide and a charger.",
+          "answer": ["contains"],
+          "word_limit": 1,
+          "explanation": "*Contain* is stative: *contains*, not *is containing*."
+        }
+      ]
+    }
+  ]
+}

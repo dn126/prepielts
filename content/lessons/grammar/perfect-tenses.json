@@ -21,10 +21,25 @@
         {
           "type": "table",
           "caption": "Present perfect: form",
-          "headers": ["Subject", "Positive", "Negative", "Question"],
+          "headers": [
+            "Subject",
+            "Positive",
+            "Negative",
+            "Question"
+          ],
           "rows": [
-            ["I / you / we / they", "have studied", "have not (haven't) studied", "Have they studied?"],
-            ["he / she / it", "has studied", "has not (hasn't) studied", "Has she studied?"]
+            [
+              "I / you / we / they",
+              "have studied",
+              "have not (haven't) studied",
+              "Have they studied?"
+            ],
+            [
+              "he / she / it",
+              "has studied",
+              "has not (hasn't) studied",
+              "Has she studied?"
+            ]
           ]
         },
         {
@@ -35,31 +50,75 @@
         {
           "type": "table",
           "caption": "Time expressions",
-          "headers": ["Present perfect", "Past simple"],
+          "headers": [
+            "Present perfect",
+            "Past simple"
+          ],
           "rows": [
-            ["since 2010, for ten years", "in 2010, ten years ago"],
-            ["so far, up to now, over the past decade", "last year, yesterday, in the 1990s"],
-            ["ever, never, already, yet", "at that time, then, when it happened"]
+            [
+              "since 2010, for ten years",
+              "in 2010, ten years ago"
+            ],
+            [
+              "so far, up to now, over the past decade",
+              "last year, yesterday, in the 1990s"
+            ],
+            [
+              "ever, never, already, yet",
+              "at that time, then, when it happened"
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "en": "Average temperatures in many regions **have risen** over the past century.", "note": "*over the past century* — a period up to now" },
-            { "en": "Several researchers **have questioned** the reliability of these results.", "note": "Result now: the doubt still exists" },
-            { "en": "The number of online courses **has grown** rapidly in recent years.", "note": "*the number* is singular → *has*" },
-            { "en": "The city council **has not yet decided** how to fund the new metro line." },
-            { "en": "**Have** governments **done** enough to reduce plastic waste?" },
-            { "en": "Since the factory closed, unemployment in the town **has remained** high.", "note": "*since* + an event that started the period" }
+            {
+              "en": "Average temperatures in many regions **have risen** over the past century.",
+              "note": "*over the past century* — a period up to now"
+            },
+            {
+              "en": "Several researchers **have questioned** the reliability of these results.",
+              "note": "Result now: the doubt still exists"
+            },
+            {
+              "en": "The number of online courses **has grown** rapidly in recent years.",
+              "note": "*the number* is singular → *has*"
+            },
+            {
+              "en": "The city council **has not yet decided** how to fund the new metro line."
+            },
+            {
+              "en": "**Have** governments **done** enough to reduce plastic waste?"
+            },
+            {
+              "en": "Since the factory closed, unemployment in the town **has remained** high.",
+              "note": "*since* + an event that started the period"
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "The population has increased in 2015.", "right": "The population increased in 2015.", "why": "A finished time (*in 2015*) needs the past simple." },
-            { "wrong": "Prices have rose sharply.", "right": "Prices have risen sharply.", "why": "Use the past participle (V3): *rise – rose – risen*." },
-            { "wrong": "The town has had a library since ten years.", "right": "The town has had a library for ten years.", "why": "*for* + a length of time; *since* + a starting point." },
-            { "wrong": "The number of students have increased.", "right": "The number of students has increased.", "why": "The subject is *the number* (singular), so use *has*." }
+            {
+              "wrong": "The population has increased in 2015.",
+              "right": "The population increased in 2015.",
+              "why": "A finished time (*in 2015*) needs the past simple."
+            },
+            {
+              "wrong": "Prices have rose sharply.",
+              "right": "Prices have risen sharply.",
+              "why": "Use the past participle (V3): *rise – rose – risen*."
+            },
+            {
+              "wrong": "The town has had a library since ten years.",
+              "right": "The town has had a library for ten years.",
+              "why": "*for* + a length of time; *since* + a starting point."
+            },
+            {
+              "wrong": "The number of students have increased.",
+              "right": "The number of students has increased.",
+              "why": "The subject is *the number* (singular), so use *has*."
+            }
           ]
         },
         {
@@ -72,29 +131,57 @@
           "type": "mcq",
           "prompt": "Since 2010, the number of electric cars ___ dramatically.",
           "options": [
-            { "key": "A", "text": "increased" },
-            { "key": "B", "text": "has increased" },
-            { "key": "C", "text": "is increasing" },
-            { "key": "D", "text": "had increased" }
+            {
+              "key": "A",
+              "text": "increased"
+            },
+            {
+              "key": "B",
+              "text": "has increased"
+            },
+            {
+              "key": "C",
+              "text": "is increasing"
+            },
+            {
+              "key": "D",
+              "text": "had increased"
+            }
           ],
-          "answer": ["B"],
+          "answer": [
+            "B"
+          ],
           "explanation": "*Since 2010* describes a period that continues up to now, and *the number* is singular, so we use *has increased*."
         },
         {
           "type": "mcq",
           "prompt": "The survey ___ in 2019 and included two thousand participants.",
           "options": [
-            { "key": "A", "text": "has been carried out" },
-            { "key": "B", "text": "was carried out" },
-            { "key": "C", "text": "has carried out" }
+            {
+              "key": "A",
+              "text": "has been carried out"
+            },
+            {
+              "key": "B",
+              "text": "was carried out"
+            },
+            {
+              "key": "C",
+              "text": "has carried out"
+            }
           ],
-          "answer": ["B"],
+          "answer": [
+            "B"
+          ],
           "explanation": "*In 2019* is a finished time, so the past simple passive is needed: *was carried out*."
         },
         {
           "type": "gap",
           "prompt": "Write the correct form of the verb in brackets: Researchers ___ (not / find) a cure for the disease yet.",
-          "answer": ["have not found", "haven't found"],
+          "answer": [
+            "have not found",
+            "haven't found"
+          ],
           "word_limit": 3,
           "explanation": "*yet* in a negative sentence points to the present perfect. The subject is plural, so: *have not found* (or *haven't found*)."
         },
@@ -102,17 +189,30 @@
           "type": "mcq",
           "prompt": "Choose the correct sentence.",
           "options": [
-            { "key": "A", "text": "The company has opened a new office last month." },
-            { "key": "B", "text": "The company opened a new office last month." },
-            { "key": "C", "text": "The company has open a new office last month." }
+            {
+              "key": "A",
+              "text": "The company has opened a new office last month."
+            },
+            {
+              "key": "B",
+              "text": "The company opened a new office last month."
+            },
+            {
+              "key": "C",
+              "text": "The company has open a new office last month."
+            }
           ],
-          "answer": ["B"],
+          "answer": [
+            "B"
+          ],
           "explanation": "*Last month* is a finished time, so we need the past simple. Option C also uses the wrong verb form (*open* instead of *opened*)."
         },
         {
           "type": "gap",
           "prompt": "Write *for* or *since*: Air quality in the capital has improved ___ the new law was introduced.",
-          "answer": ["since"],
+          "answer": [
+            "since"
+          ],
           "word_limit": 1,
           "explanation": "*since* is followed by a starting point (a date or an event); *for* is followed by a length of time."
         },
@@ -120,19 +220,569 @@
           "type": "mcq",
           "prompt": "Prices have ___ steadily over the past decade.",
           "options": [
-            { "key": "A", "text": "rose" },
-            { "key": "B", "text": "risen" },
-            { "key": "C", "text": "rised" }
+            {
+              "key": "A",
+              "text": "rose"
+            },
+            {
+              "key": "B",
+              "text": "risen"
+            },
+            {
+              "key": "C",
+              "text": "rised"
+            }
           ],
-          "answer": ["B"],
+          "answer": [
+            "B"
+          ],
           "explanation": "The past participle of *rise* is *risen* (rise – rose – risen). The form *rised* does not exist."
         },
         {
           "type": "gap",
           "prompt": "Write the correct form of the verb in brackets: The number of international students ___ (grow) every year since 2015.",
-          "answer": ["has grown", "has been growing"],
+          "answer": [
+            "has grown",
+            "has been growing"
+          ],
           "word_limit": 3,
           "explanation": "The subject *the number* is singular and *since 2015* marks a period up to now, so we use *has grown*. *Has been growing* is also correct, because it stresses that the change is continuous."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "level": "B2",
+      "summary_kk": "Present Perfect Continuous өткенде басталып, осы уақытқа дейін созылып келе жатқан әрекеттің ұзақтығына назар аударады. Нәтиже немесе сан туралы айтқанда Present Perfect Simple қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The present perfect continuous focuses on an **activity** that started in the past and is **still continuing** (or has just stopped). It answers the question *How long?*\n\nThe present perfect simple focuses on the **result** or a **number**: *How much? How many?*"
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "have / has been + verb-ing",
+          "body": "*Researchers have been studying the problem for ten years.*\n\nStative verbs (*know, believe, own, belong*) are not used in this form: *I have known her for years*, not *I have been knowing her*."
+        },
+        {
+          "type": "table",
+          "caption": "Simple or continuous?",
+          "headers": [
+            "Present perfect continuous (activity, duration)",
+            "Present perfect simple (result, quantity)"
+          ],
+          "rows": [
+            [
+              "She **has been writing** her thesis since May.",
+              "She **has written** three chapters."
+            ],
+            [
+              "Prices **have been rising** for months.",
+              "Prices **have risen** by ten per cent."
+            ],
+            [
+              "I**'ve been reading** about climate change.",
+              "I**'ve read** two books about it."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The city **has been investing** in cycle lanes since 2015."
+            },
+            {
+              "en": "Scientists **have been monitoring** the glacier for two decades."
+            },
+            {
+              "en": "House prices **have been rising** steadily, but wages **have not kept** pace.",
+              "note": "continuous for the ongoing trend, simple for the result"
+            },
+            {
+              "en": "How long **have** you **been learning** English?"
+            },
+            {
+              "en": "The roads are wet because it **has been raining**.",
+              "note": "a recent activity with a visible result"
+            },
+            {
+              "en": "The company **has been losing** customers to online competitors."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "I have been knowing him since school.",
+              "right": "I have known him since school.",
+              "why": "*Know* is stative."
+            },
+            {
+              "wrong": "She has been writing four essays this week.",
+              "right": "She has written four essays this week.",
+              "why": "A number of finished items → present perfect simple."
+            },
+            {
+              "wrong": "They have been work here for years.",
+              "right": "They have been working here for years.",
+              "why": "*been* + *-ing* form."
+            },
+            {
+              "wrong": "Unemployment is rising since 2019.",
+              "right": "Unemployment has been rising since 2019.",
+              "why": "*Since* + a period up to now needs a perfect form."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In a Task 2 introduction, this form shows a long-term ongoing trend: *Governments have been debating this issue for decades.* In Task 1 it is rarely needed."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Engineers ___ the bridge since January, and the work is not finished yet.",
+          "options": [
+            {
+              "key": "A",
+              "text": "have been repairing"
+            },
+            {
+              "key": "B",
+              "text": "are repairing"
+            },
+            {
+              "key": "C",
+              "text": "repaired"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "An activity that started in the past and continues now (*since January*, *not finished*) → present perfect continuous."
+        },
+        {
+          "type": "mcq",
+          "prompt": "So far, the team ___ three reports.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has been writing"
+            },
+            {
+              "key": "B",
+              "text": "has written"
+            },
+            {
+              "key": "C",
+              "text": "is writing"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A number of completed items (*three reports*) → present perfect simple."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: Prices ___ (rise) for six months now.",
+          "answer": [
+            "have been rising",
+            "have risen"
+          ],
+          "word_limit": 3,
+          "explanation": "Duration up to now: *have been rising* (activity). *Have risen* is also grammatically correct."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "I have been believing this for years."
+            },
+            {
+              "key": "B",
+              "text": "I have believed this for years."
+            },
+            {
+              "key": "C",
+              "text": "I am believing this for years."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*Believe* is stative, so the continuous form is not used."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: How long have you ___ waiting?",
+          "answer": [
+            "been"
+          ],
+          "word_limit": 1,
+          "explanation": "Present perfect continuous: *have* + *been* + *-ing*."
+        }
+      ]
+    },
+    {
+      "id": "past-perfect",
+      "title": "Past Perfect",
+      "level": "B1",
+      "summary_kk": "Past Perfect өткендегі бір сәттен бұрын болған әрекетті білдіреді және had мен етістіктің үшінші формасы арқылы жасалады. Task 1-де by 2010 сияқты тіркестермен белгілі бір жылға дейінгі өзгерісті сипаттауға ыңғайлы.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The past perfect shows that one past event happened **before** another past event or before a past time. It is the *past of the past*."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "had + past participle (V3)",
+          "body": "The form is the same for all subjects: *I / she / they had finished*.\n\nTypical signals: **by** (+ a past time), **by the time**, **before**, **after**, **already**: *By 2010, the figure had doubled.*"
+        },
+        {
+          "type": "table",
+          "caption": "Order of events",
+          "headers": [
+            "Earlier event (past perfect)",
+            "Later event or time (past simple)"
+          ],
+          "rows": [
+            [
+              "The factory **had closed**",
+              "when the new owners arrived."
+            ],
+            [
+              "By 1990, most households **had bought** a television.",
+              "(1990 = the past point)"
+            ],
+            [
+              "After the government **had introduced** the tax,",
+              "fuel use fell."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "By 2015, the number of users **had risen** to two million."
+            },
+            {
+              "en": "When the researchers arrived, the ice **had** already **melted**."
+            },
+            {
+              "en": "Sales recovered after the company **had changed** its strategy."
+            },
+            {
+              "en": "By the end of the period, coal **had fallen** to just five per cent."
+            },
+            {
+              "en": "Many people **had never used** the internet before 2000."
+            },
+            {
+              "en": "The population **had** already **reached** its peak when the decline began."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "By 2010, the figure has doubled.",
+              "right": "By 2010, the figure had doubled.",
+              "why": "*By* + a past year → past perfect."
+            },
+            {
+              "wrong": "When I arrived, the lecture already started.",
+              "right": "When I arrived, the lecture had already started.",
+              "why": "The lecture started before I arrived."
+            },
+            {
+              "wrong": "The price had rose before the crisis.",
+              "right": "The price had risen before the crisis.",
+              "why": "Use the past participle after *had*."
+            },
+            {
+              "wrong": "I had visited Paris last year.",
+              "right": "I visited Paris last year.",
+              "why": "With only one past event and a time, use the past simple."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*By + year + past perfect* is a strong Task 1 structure: *By 2005, the proportion had fallen to a quarter.* Use it once or twice to show range, not in every sentence."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "By 2000, the number of mobile phone users ___ significantly.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has grown"
+            },
+            {
+              "key": "B",
+              "text": "had grown"
+            },
+            {
+              "key": "C",
+              "text": "grows"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*By* + a past year describes change before that time → past perfect: *had grown*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "When we reached the station, the train ___.",
+          "options": [
+            {
+              "key": "A",
+              "text": "had already left"
+            },
+            {
+              "key": "B",
+              "text": "already leaves"
+            },
+            {
+              "key": "C",
+              "text": "has already left"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The train left before we reached the station → past perfect."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: By the end of the decade, unemployment ___ (fall) to four per cent.",
+          "answer": [
+            "had fallen"
+          ],
+          "word_limit": 2,
+          "explanation": "*By the end of the decade* (past) → *had* + past participle: *had fallen*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "She had graduated in 2019."
+            },
+            {
+              "key": "B",
+              "text": "She graduated in 2019."
+            },
+            {
+              "key": "C",
+              "text": "She has graduated in 2019."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "There is only one past event with a specific time, so the past simple is correct."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: After the council ___ built the new road, traffic in the centre decreased.",
+          "answer": [
+            "had"
+          ],
+          "word_limit": 1,
+          "explanation": "The road was built first → past perfect: *had built*."
+        }
+      ]
+    },
+    {
+      "id": "future-perfect",
+      "title": "Future Perfect",
+      "level": "B2",
+      "summary_kk": "Future Perfect болашақтағы белгілі бір уақытқа дейін аяқталатын әрекетті білдіреді және will have мен етістіктің үшінші формасы арқылы жасалады. Ол Task 1-дегі болжамдарда by 2050 сияқты тіркестермен жиі қолданылады.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The future perfect describes something that will be **completed before** a certain time in the future. We usually use it with **by**: *by 2050, by the end of the year*."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "will have + past participle (V3)",
+          "body": "*By 2030, the city will have built three new lines.*\n\nNegative: *will not have finished*. For a cautious prediction use *is likely to have* or *may have*: *By 2040, sales may have doubled.*"
+        },
+        {
+          "type": "table",
+          "caption": "Future simple and future perfect",
+          "headers": [
+            "will + verb",
+            "will have + V3"
+          ],
+          "rows": [
+            [
+              "The project **will finish** in 2030. (at that time)",
+              "The project **will have finished** by 2030. (before or at that time)"
+            ],
+            [
+              "Prices **will rise** next year.",
+              "By next year, prices **will have risen** by five per cent."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "By 2050, the world population **will have passed** nine billion, according to many forecasts."
+            },
+            {
+              "en": "By the end of the course, students **will have written** ten essays."
+            },
+            {
+              "en": "The forecast suggests that coal use **will have fallen** to almost zero by 2045."
+            },
+            {
+              "en": "By the time the bridge opens, the city **will have spent** a great deal of money."
+            },
+            {
+              "en": "The company **will not have repaid** its loans by next year."
+            },
+            {
+              "en": "By 2040, electric cars **may have replaced** most petrol cars."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "By 2030, the figure will has doubled.",
+              "right": "By 2030, the figure will have doubled.",
+              "why": "After *will* always *have*, never *has*."
+            },
+            {
+              "wrong": "By 2030, the population will have grew.",
+              "right": "By 2030, the population will have grown.",
+              "why": "Use the past participle after *have*."
+            },
+            {
+              "wrong": "By next year, I finish my degree.",
+              "right": "By next year, I will have finished my degree.",
+              "why": "*By* + a future time with a completed action → future perfect."
+            },
+            {
+              "wrong": "When the bridge will have opened, traffic will fall.",
+              "right": "When the bridge has opened (opens), traffic will fall.",
+              "why": "No *will* after *when*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 1 projections, one future perfect sentence shows a wide grammar range: *By 2040, renewable sources will have overtaken fossil fuels.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "By 2035, the number of electric buses ___.",
+          "options": [
+            {
+              "key": "A",
+              "text": "will have tripled"
+            },
+            {
+              "key": "B",
+              "text": "will has tripled"
+            },
+            {
+              "key": "C",
+              "text": "has tripled"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "*By* + a future year with a completed change → *will have* + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: By the end of the month, we ___ (complete) the survey.",
+          "answer": [
+            "will have completed"
+          ],
+          "word_limit": 3,
+          "explanation": "Action completed before a future time → *will have completed*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "By 2040, sea levels will have risen further."
+            },
+            {
+              "key": "B",
+              "text": "By 2040, sea levels will have rose further."
+            },
+            {
+              "key": "C",
+              "text": "By 2040, sea levels will rising further."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "*Will have* + past participle: *risen*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past participle: By 2050, demand will have ___ (grow) by half.",
+          "answer": [
+            "grown"
+          ],
+          "word_limit": 1,
+          "explanation": "*Grow – grew – grown*; the future perfect uses the past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence talks about an action completed BEFORE a future time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The station will open in 2030."
+            },
+            {
+              "key": "B",
+              "text": "The station will have opened by 2030."
+            },
+            {
+              "key": "C",
+              "text": "The station opens in 2030."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*Will have opened by 2030* means the opening happens before or at 2030."
         }
       ]
     }
