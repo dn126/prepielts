@@ -1,0 +1,148 @@
+{
+  "app": {
+    "name": "R&W Prep",
+    "tagline": "IELTS Reading және Writing дайындығы",
+    "logoAlt": "R&W Prep логотипі"
+  },
+  "nav": {
+    "main": "Негізгі мәзір",
+    "home": "Басты",
+    "reading": "Reading",
+    "writing": "Writing",
+    "grammar": "Грамматика",
+    "profile": "Профиль",
+    "search": "Іздеу",
+    "favorites": "Таңдаулылар",
+    "skipToContent": "Негізгі мазмұнға өту",
+    "back": "Артқа"
+  },
+  "common": {
+    "continue": "Жалғастыру",
+    "start": "Бастау",
+    "save": "Сақтау",
+    "cancel": "Болдырмау",
+    "close": "Жабу",
+    "retry": "Қайталау",
+    "check": "Тексеру",
+    "next": "Келесі",
+    "previous": "Алдыңғы",
+    "finish": "Аяқтау",
+    "loading": "Жүктелуде…",
+    "minutes": "{{count}} мин",
+    "questionsCount": "{{count}} сұрақ",
+    "lessonsCount": "{{count}} сабақ",
+    "correct": "Дұрыс",
+    "incorrect": "Қате",
+    "correctAnswer": "Дұрыс жауап",
+    "yourAnswer": "Сіздің жауабыңыз",
+    "notAnswered": "Жауап берілмеген",
+    "favoriteAdd": "Таңдаулыларға қосу: {{title}}",
+    "comingSoon": "Бұл бөлім келесі кезеңде толтырылады.",
+    "approx": "шамамен",
+    "listen": "Тыңдау",
+    "stop": "Тоқтату",
+    "selfCheck": "Өзіңді тексер",
+    "of": "{{current}} / {{total}}",
+    "optional": "міндетті емес"
+  },
+  "theme": {
+    "label": "Тақырып",
+    "light": "Жарық",
+    "dark": "Қараңғы",
+    "system": "Жүйелік"
+  },
+  "lang": {
+    "label": "Интерфейс тілі",
+    "kk": "Қазақша",
+    "ru": "Русский"
+  },
+  "a11y": {
+    "title": "Қолжетімділік",
+    "textSize": "Мәтін өлшемі",
+    "lineHeight": "Жол аралығы",
+    "lineHeightNormal": "Қалыпты",
+    "lineHeightRelaxed": "Кеңірек",
+    "lineHeightLoose": "Ең кең",
+    "dyslexiaFont": "Atkinson Hyperlegible қаріпі",
+    "dyslexiaFontHint": "Әріптері оңай ажыратылатын қаріп. Ағылшын мәтіндеріне қолданылады.",
+    "highContrast": "Жоғары контраст",
+    "reduceMotion": "Анимацияны азайту",
+    "extraTime": "+25 % уақыт",
+    "extraTimeHint": "Барлық таймерге қосымша уақыт (IELTS special arrangements сияқты).",
+    "ttsRate": "Тыңдау жылдамдығы",
+    "preview": "Мысал мәтін: The number of students rose sharply between 2010 and 2020."
+  },
+  "timer": {
+    "label": "Қалған уақыт",
+    "fiveMinutes": "5 минут қалды",
+    "timeUp": "Уақыт бітті"
+  },
+  "offline": {
+    "title": "Интернет байланысы жоқ",
+    "text": "Бұрын ашылған сабақтар қолжетімді. Нәтижелер желі қосылғанда сақталады."
+  },
+  "errors": {
+    "title": "Бірдеңе дұрыс болмады",
+    "text": "Бетті жүктеу мүмкін болмады. Қайталап көріңіз немесе басты бетке оралыңыз.",
+    "notFoundTitle": "Бет табылмады",
+    "notFoundText": "Сілтеме қате болуы мүмкін немесе бет жойылған.",
+    "goHome": "Басты бетке оралу",
+    "required": "Бұл өрісті толтырыңыз",
+    "email": "Email дұрыс емес. Мысалы: name@mail.kz",
+    "passwordMin": "Құпиясөз кемінде 8 таңбадан тұруы керек",
+    "passwordsMatch": "Құпиясөздер сәйкес келмейді"
+  },
+  "form": {
+    "email": "Email",
+    "password": "Құпиясөз",
+    "showPassword": "Құпиясөзді көрсету",
+    "hidePassword": "Құпиясөзді жасыру",
+    "name": "Аты",
+    "essay": "Эссе мәтіні",
+    "words": "{{count}} сөз"
+  },
+  "placeholder": {
+    "home": "Басты бет",
+    "reading": "Reading бөлімі",
+    "writing": "Writing бөлімі",
+    "grammar": "Грамматика бөлімдері",
+    "profile": "Профиль",
+    "search": "Іздеу",
+    "favorites": "Таңдаулылар"
+  },
+  "uikit": {
+    "title": "UI Kit",
+    "intro": "R&W Prep интерфейсінің барлық компоненттері мен нұсқалары.",
+    "colors": "Түстер",
+    "typography": "Типография",
+    "buttons": "Батырмалар",
+    "forms": "Пішіндер",
+    "selection": "Таңдау элементтері",
+    "feedback": "Хабарламалар",
+    "lists": "Тізімдер мен карточкалар",
+    "quiz": "Тест элементтері",
+    "lesson": "Сабақ блоктары",
+    "navigation": "Навигация",
+    "overlays": "Диалог",
+    "states": "Бос күйлер және жүктелу",
+    "openDialog": "Диалогты ашу",
+    "dialogTitle": "Тестті аяқтау керек пе?",
+    "dialogText": "3 сұраққа жауап берілмеген. Жауапсыз сұрақтар қате деп саналады.",
+    "emptyTitle": "Таңдаулылар бос",
+    "emptyText": "Сабақтағы ♡ белгісін басып, оны осында сақтаңыз.",
+    "primary": "Негізгі",
+    "secondary": "Қосымша",
+    "ghost": "Мөлдір",
+    "danger": "Қауіпті"
+  },
+  "lesson": {
+    "rule": "Ереже",
+    "examples": "Мысалдар",
+    "mistakes": "Жиі қателер",
+    "tip": "IELTS-кеңес"
+  },
+  "reading": {
+    "textTab": "Мәтін",
+    "questionsTab": "Сұрақтар"
+  }
+}

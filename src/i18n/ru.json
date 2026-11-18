@@ -1,0 +1,148 @@
+{
+  "app": {
+    "name": "R&W Prep",
+    "tagline": "Подготовка к IELTS Reading и Writing",
+    "logoAlt": "Логотип R&W Prep"
+  },
+  "nav": {
+    "main": "Главное меню",
+    "home": "Главная",
+    "reading": "Reading",
+    "writing": "Writing",
+    "grammar": "Грамматика",
+    "profile": "Профиль",
+    "search": "Поиск",
+    "favorites": "Избранное",
+    "skipToContent": "Перейти к основному содержимому",
+    "back": "Назад"
+  },
+  "common": {
+    "continue": "Продолжить",
+    "start": "Начать",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "close": "Закрыть",
+    "retry": "Повторить",
+    "check": "Проверить",
+    "next": "Далее",
+    "previous": "Назад",
+    "finish": "Завершить",
+    "loading": "Загрузка…",
+    "minutes": "{{count}} мин",
+    "questionsCount": "Вопросов: {{count}}",
+    "lessonsCount": "Уроков: {{count}}",
+    "correct": "Верно",
+    "incorrect": "Неверно",
+    "correctAnswer": "Правильный ответ",
+    "yourAnswer": "Ваш ответ",
+    "notAnswered": "Нет ответа",
+    "favoriteAdd": "Добавить в избранное: {{title}}",
+    "comingSoon": "Этот раздел будет заполнен на следующем этапе.",
+    "approx": "примерно",
+    "listen": "Слушать",
+    "stop": "Остановить",
+    "selfCheck": "Проверь себя",
+    "of": "{{current}} / {{total}}",
+    "optional": "необязательно"
+  },
+  "theme": {
+    "label": "Тема",
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "system": "Системная"
+  },
+  "lang": {
+    "label": "Язык интерфейса",
+    "kk": "Қазақша",
+    "ru": "Русский"
+  },
+  "a11y": {
+    "title": "Доступность",
+    "textSize": "Размер текста",
+    "lineHeight": "Межстрочный интервал",
+    "lineHeightNormal": "Обычный",
+    "lineHeightRelaxed": "Шире",
+    "lineHeightLoose": "Самый широкий",
+    "dyslexiaFont": "Шрифт Atkinson Hyperlegible",
+    "dyslexiaFontHint": "Шрифт с легко различимыми буквами. Применяется к английским текстам.",
+    "highContrast": "Высокий контраст",
+    "reduceMotion": "Уменьшить анимацию",
+    "extraTime": "+25 % времени",
+    "extraTimeHint": "Дополнительное время во всех таймерах (как special arrangements на IELTS).",
+    "ttsRate": "Скорость озвучки",
+    "preview": "Пример текста: The number of students rose sharply between 2010 and 2020."
+  },
+  "timer": {
+    "label": "Осталось времени",
+    "fiveMinutes": "Осталось 5 минут",
+    "timeUp": "Время вышло"
+  },
+  "offline": {
+    "title": "Нет подключения к интернету",
+    "text": "Открытые ранее уроки доступны. Результаты сохранятся, когда появится сеть."
+  },
+  "errors": {
+    "title": "Что-то пошло не так",
+    "text": "Не удалось загрузить страницу. Попробуйте ещё раз или вернитесь на главную.",
+    "notFoundTitle": "Страница не найдена",
+    "notFoundText": "Возможно, ссылка неверна или страница удалена.",
+    "goHome": "На главную",
+    "required": "Заполните это поле",
+    "email": "Неверный email. Например: name@mail.kz",
+    "passwordMin": "Пароль должен быть не короче 8 символов",
+    "passwordsMatch": "Пароли не совпадают"
+  },
+  "form": {
+    "email": "Email",
+    "password": "Пароль",
+    "showPassword": "Показать пароль",
+    "hidePassword": "Скрыть пароль",
+    "name": "Имя",
+    "essay": "Текст эссе",
+    "words": "Слов: {{count}}"
+  },
+  "placeholder": {
+    "home": "Главная",
+    "reading": "Раздел Reading",
+    "writing": "Раздел Writing",
+    "grammar": "Разделы грамматики",
+    "profile": "Профиль",
+    "search": "Поиск",
+    "favorites": "Избранное"
+  },
+  "uikit": {
+    "title": "UI Kit",
+    "intro": "Все компоненты интерфейса R&W Prep и их варианты.",
+    "colors": "Цвета",
+    "typography": "Типографика",
+    "buttons": "Кнопки",
+    "forms": "Формы",
+    "selection": "Элементы выбора",
+    "feedback": "Сообщения",
+    "lists": "Списки и карточки",
+    "quiz": "Элементы теста",
+    "lesson": "Блоки урока",
+    "navigation": "Навигация",
+    "overlays": "Диалог",
+    "states": "Пустые состояния и загрузка",
+    "openDialog": "Открыть диалог",
+    "dialogTitle": "Завершить тест?",
+    "dialogText": "На 3 вопроса нет ответа. Вопросы без ответа считаются неверными.",
+    "emptyTitle": "В избранном пусто",
+    "emptyText": "Нажмите ♡ в уроке, чтобы сохранить его здесь.",
+    "primary": "Основная",
+    "secondary": "Вторичная",
+    "ghost": "Прозрачная",
+    "danger": "Опасная"
+  },
+  "lesson": {
+    "rule": "Правило",
+    "examples": "Примеры",
+    "mistakes": "Частые ошибки",
+    "tip": "Совет для IELTS"
+  },
+  "reading": {
+    "textTab": "Текст",
+    "questionsTab": "Вопросы"
+  }
+}

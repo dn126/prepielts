@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>R&amp;W Prep — IELTS Reading және Writing</title>
+    <meta name="description" content="IELTS Academic Reading және Writing дайындығы: грамматика, эссе тексеру, пассаждар." />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png" />
+    <meta name="theme-color" content="#1D4ED8" />
+    <script>
+      // Apply saved accessibility settings before first paint (no flash of wrong theme/size).
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('rw.a11y') || '{}');
+          var d = document.documentElement;
+          var dark = s.theme === 'dark' || ((!s.theme || s.theme === 'system') && matchMedia('(prefers-color-scheme: dark)').matches);
+          d.dataset.theme = dark ? 'dark' : 'light';
+          if (s.highContrast) d.dataset.contrast = 'high';
+          if (s.dyslexiaFont) d.dataset.font = 'atkinson';
+          if (s.reduceMotion) d.dataset.motion = 'reduce';
+          if (s.textScale) d.style.setProperty('--font-scale', String(s.textScale / 100));
+          if (s.lineHeight) d.style.setProperty('--leading', String(s.lineHeight));
+          var lang = localStorage.getItem('rw.lang');
+          if (lang === 'ru' || lang === 'kk') d.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>R&amp;W Prep жұмыс істеуі үшін JavaScript қосыңыз.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
