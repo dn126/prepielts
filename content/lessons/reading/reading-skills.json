@@ -1,0 +1,600 @@
+{
+  "category_id": "reading-skills",
+  "lessons": [
+    {
+      "id": "reading-test-overview",
+      "title": "The IELTS Reading test: format and timing",
+      "level": "B1",
+      "summary_kk": "IELTS Academic Reading бөлімінде 60 минут ішінде үш мәтін бойынша 40 сұраққа жауап бересіз. Жауаптарды көшіруге қосымша уақыт берілмейді, сондықтан әр мәтінге шамамен 20 минут бөлген дұрыс.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The Academic Reading test lasts **60 minutes**. You read **three passages**, taken from books, journals, magazines and newspapers and written for a non-specialist audience, and you answer **40 questions**. Each correct answer is worth one mark."
+        },
+        {
+          "type": "table",
+          "caption": "The test at a glance",
+          "headers": ["Feature", "Details"],
+          "rows": [
+            ["Passages", "3, usually getting more difficult"],
+            ["Total length", "about 2,150–2,750 words"],
+            ["Questions", "40, one mark each"],
+            ["Time", "60 minutes, including writing your answers"],
+            ["Wrong answers", "no penalty, so never leave a question blank"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "No extra transfer time",
+          "body": "In the paper-based test you write your answers on the answer sheet **within the 60 minutes**: there is no extra time at the end. In the computer-delivered test you type your answers directly. Either way, record each answer as you go."
+        },
+        {
+          "type": "steps",
+          "title": "A 60-minute plan",
+          "items": [
+            "Passage 1: about 17–18 minutes.",
+            "Passage 2: about 20 minutes.",
+            "Passage 3: about 22 minutes, as it is usually the hardest.",
+            "If a question takes more than two minutes, guess, mark it and move on."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Question types you will meet",
+          "headers": ["Type", "What you do", "In passage order?"],
+          "rows": [
+            ["True / False / Not Given", "Check facts against the passage", "Yes"],
+            ["Yes / No / Not Given", "Check the writer's views", "Yes"],
+            ["Matching headings", "Choose a heading for each paragraph", "No"],
+            ["Matching information / features", "Find where something is mentioned, or match statements to people or categories", "No"],
+            ["Multiple choice", "Choose the correct option", "Yes"],
+            ["Sentence / summary completion", "Fill gaps with words from the passage", "Usually"],
+            ["Short-answer questions", "Answer with words from the passage", "Yes"]
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Reading the whole passage slowly and carefully before looking at the questions.",
+              "right": "Skim the passage quickly, then read the questions and scan for the answers.",
+              "why": "Reading every word carefully takes far too long."
+            },
+            {
+              "wrong": "Spending ten minutes on one difficult question.",
+              "right": "Guess, mark the question and return to it at the end.",
+              "why": "Each question is worth only one mark."
+            },
+            {
+              "wrong": "Writing *enviroment*, or three words when the limit is two.",
+              "right": "Copy the spelling exactly from the passage and respect the word limit.",
+              "why": "Misspelt answers and answers over the word limit are marked wrong."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "As a rough guide, about **30 correct answers out of 40** is usually enough for band 7 in Academic Reading. The exact conversion can vary slightly between versions of the test."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "How many questions are there in the Academic Reading test?",
+          "options": [
+            { "key": "A", "text": "30" },
+            { "key": "B", "text": "40" },
+            { "key": "C", "text": "50" }
+          ],
+          "answer": ["B"],
+          "explanation": "There are 40 questions across three passages, each worth one mark."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What happens if you give a wrong answer?",
+          "options": [
+            { "key": "A", "text": "You get no mark for that question, but nothing is taken away." },
+            { "key": "B", "text": "You lose one mark from your total." },
+            { "key": "C", "text": "You lose two marks from your total." }
+          ],
+          "answer": ["A"],
+          "explanation": "There is no penalty for wrong answers, so it is always better to guess than to leave a blank."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In the paper-based test, when do you write your answers on the answer sheet?",
+          "options": [
+            { "key": "A", "text": "During ten extra minutes at the end" },
+            { "key": "B", "text": "After the Writing test" },
+            { "key": "C", "text": "Within the 60 minutes" }
+          ],
+          "answer": ["C"],
+          "explanation": "Reading has no extra transfer time: the 60 minutes include writing your answers on the sheet."
+        },
+        {
+          "type": "gap",
+          "prompt": "There are ___ passages in the Academic Reading test.",
+          "answer": ["3", "three"],
+          "word_limit": 1,
+          "explanation": "The test has three passages, which usually become more difficult."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which question type does NOT usually follow the order of the passage?",
+          "options": [
+            { "key": "A", "text": "True / False / Not Given" },
+            { "key": "B", "text": "Matching headings" },
+            { "key": "C", "text": "Short-answer questions" }
+          ],
+          "answer": ["B"],
+          "explanation": "Headings and other matching tasks can refer to any part of the passage; most other types follow the passage order."
+        }
+      ]
+    },
+    {
+      "id": "skimming-scanning",
+      "title": "Skimming and scanning",
+      "level": "B1",
+      "summary_kk": "Skimming мәтіннің жалпы мазмұнын тез түсіну үшін, ал scanning белгілі бір сөзді, санды немесе атауды табу үшін қолданылады. Екі дағды да уақытты үнемдеуге көмектеседі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "You do not have time to read every word of three long passages. Strong candidates switch between two fast reading techniques and read slowly **only** the sentences that contain answers."
+        },
+        {
+          "type": "table",
+          "caption": "Skimming and scanning compared",
+          "headers": ["Feature", "Skimming", "Scanning"],
+          "rows": [
+            ["Purpose", "Get the general idea and the structure", "Find a specific word, number or name"],
+            ["What you read", "The title, the first sentence of each paragraph, key nouns", "Nothing in detail until you find the target"],
+            ["When", "The first 2–3 minutes with a passage; headings questions", "Completion, short-answer and matching questions"],
+            ["Speed", "Fast", "Very fast"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How to skim a passage",
+          "items": [
+            "Read the title and any subtitle.",
+            "Read the first sentence, and often the last, of each paragraph.",
+            "Note in two or three words what each paragraph is about.",
+            "Do not stop at difficult words."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How to scan",
+          "items": [
+            "Choose a target: names, dates, numbers and words with capital letters are the easiest to spot.",
+            "Predict its form: will the answer be a number, a place, a noun?",
+            "Move your eyes quickly through the text until you see the target.",
+            "Stop, and read the sentences around it carefully."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Good scanning targets",
+          "items": [
+            { "en": "Dates and numbers: *1987*, *two-thirds*, *the 19th century*" },
+            { "en": "Names of people, places and organisations, which start with capital letters" },
+            { "en": "Technical terms, which are often in italics or inverted commas" },
+            { "en": "Distinctive words that are unlikely to be paraphrased, such as *penicillin* or *Antarctica*" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Scanning for a common word such as *people* or *important*.",
+              "right": "Scan for a distinctive word, a name or a number.",
+              "why": "Common words appear everywhere and are usually paraphrased."
+            },
+            {
+              "wrong": "Choosing an answer as soon as you find a matching word.",
+              "right": "Read the whole sentence around it before answering.",
+              "why": "A matching word can be a trap: the meaning may be different."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Skim first, then scan. A quick skim tells you **where** information is likely to be, so scanning becomes much faster."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "You want to find the year a bridge was built. Which technique do you use?",
+          "options": [
+            { "key": "A", "text": "Skimming" },
+            { "key": "B", "text": "Scanning" },
+            { "key": "C", "text": "Reading every word" }
+          ],
+          "answer": ["B"],
+          "explanation": "A year is a specific target, so you scan for numbers."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which part of a paragraph is usually most useful when skimming?",
+          "options": [
+            { "key": "A", "text": "The first sentence" },
+            { "key": "B", "text": "The longest word" },
+            { "key": "C", "text": "Numbers in brackets" }
+          ],
+          "answer": ["A"],
+          "explanation": "The first sentence is often the topic sentence, which states the main idea of the paragraph."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the best target to scan for?",
+          "options": [
+            { "key": "A", "text": "increase" },
+            { "key": "B", "text": "society" },
+            { "key": "C", "text": "Tasmania" }
+          ],
+          "answer": ["C"],
+          "explanation": "A proper noun with a capital letter is easy to spot and cannot easily be paraphrased."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you do when you find your scanning target?",
+          "options": [
+            { "key": "A", "text": "Copy the word into the answer immediately" },
+            { "key": "B", "text": "Read the sentences around it carefully" },
+            { "key": "C", "text": "Start skimming the passage again" }
+          ],
+          "answer": ["B"],
+          "explanation": "Scanning finds the right place; careful reading of that place finds the right answer."
+        },
+        {
+          "type": "short_answer",
+          "prompt": "*The first public library in the town opened in 1874, and a second branch followed in 1903. A mobile library service began in 1961.*\n\nScan the text: when did the mobile library service begin?",
+          "answer": ["1961", "in 1961"],
+          "word_limit": 2,
+          "explanation": "Scan for *mobile*: the sentence gives the year 1961. The other years refer to the library branches."
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-recognition",
+      "title": "Recognising paraphrase",
+      "level": "B2",
+      "summary_kk": "IELTS сұрақтары мәтіндегі сөздерді сирек қайталайды, көбінесе синонимдер мен басқа құрылымдар қолданылады. Сұрақ пен мәтін арасындағы перифразды тани білу дұрыс жауап табудың негізі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Questions almost never repeat the passage word for word. Instead, they **paraphrase** it: the same meaning, different words. Recognising paraphrase is the most important skill in IELTS Reading."
+        },
+        {
+          "type": "table",
+          "caption": "Question ↔ passage",
+          "headers": ["Question says", "Passage says", "Technique"],
+          "rows": [
+            ["children", "young people", "synonym"],
+            ["the number of visitors grew", "attendance rose", "synonym + new subject"],
+            ["scientists have not yet found", "the cause remains unknown to researchers", "different structure"],
+            ["was cheaper", "cost less", "adjective ↔ verb"],
+            ["not common", "rare", "negative ↔ positive"],
+            ["most of", "the majority of", "synonym"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Beware of word-matching",
+          "body": "When an option contains **exactly the same words** as the passage, be careful: such options are often distractors. The correct answer usually matches the **meaning**, not the words."
+        },
+        {
+          "type": "examples",
+          "title": "Paraphrase pairs",
+          "items": [
+            { "en": "*Passage:* The project was abandoned owing to a lack of funds. → *Question:* The project stopped because there was not enough money." },
+            { "en": "*Passage:* Few early settlers could read. → *Question:* Literacy was uncommon among early settlers." },
+            { "en": "*Passage:* The device is far lighter than its predecessor. → *Question:* The new model weighs less than the earlier one." },
+            { "en": "*Passage:* Researchers have yet to establish why the birds migrate at night. → *Question:* The reason for night-time migration is still unclear." },
+            { "en": "*Passage:* The scheme was extended to rural areas. → *Question:* The programme was expanded into the countryside." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Choosing an option because it repeats three words from the passage.",
+              "right": "Check that the option has the same meaning as the passage.",
+              "why": "Repeated words are a common trap."
+            },
+            {
+              "wrong": "Ignoring small words such as *only*, *all*, *some* and *never*.",
+              "right": "Underline qualifiers in the question and look for them in the passage.",
+              "why": "One qualifier can change the answer completely."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Keep a personal list of paraphrase pairs from every practice test. The same pairs, such as *rise / increase* and *not enough / a lack of*, appear again and again."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which phrase is the best paraphrase of *a shortage of qualified staff*?",
+          "options": [
+            { "key": "A", "text": "too few trained workers" },
+            { "key": "B", "text": "a short member of staff" },
+            { "key": "C", "text": "many qualified employees" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Shortage* = too few; *qualified staff* = trained workers. C has the opposite meaning."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Passage: The bridge was completed ahead of schedule.* Which statement has the same meaning?",
+          "options": [
+            { "key": "A", "text": "The bridge was completed on time." },
+            { "key": "B", "text": "The bridge was finished earlier than planned." },
+            { "key": "C", "text": "The bridge was the first of its kind." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Ahead of schedule* means earlier than planned, not exactly on time."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why are options that repeat the passage's exact words risky?",
+          "options": [
+            { "key": "A", "text": "They are always correct." },
+            { "key": "B", "text": "They never appear in the test." },
+            { "key": "C", "text": "They are often distractors with a different meaning." }
+          ],
+          "answer": ["C"],
+          "explanation": "Test writers reuse passage words in wrong options to catch candidates who match words instead of meaning."
+        },
+        {
+          "type": "gap",
+          "prompt": "*Passage: Most residents opposed the plan.* → The ___ of residents were against the plan.",
+          "answer": ["majority"],
+          "word_limit": 1,
+          "explanation": "*Most* is paraphrased as *the majority of*; *opposed* is paraphrased as *were against*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Some species of the plant are poisonous.* Which word is most important for the meaning of this statement?",
+          "options": [
+            { "key": "A", "text": "species" },
+            { "key": "B", "text": "Some" },
+            { "key": "C", "text": "plant" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Some* is a qualifier: a passage saying that *all* species are poisonous, or that *one* is, would give a different answer."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-in-context",
+      "title": "Guessing unknown words from context",
+      "level": "B2",
+      "summary_kk": "Мәтінде таныс емес сөз кездессе, тоқтап қалмай, оның мағынасын контекстен, сөз құрамынан және жақын тұрған синонимдерден болжаңыз. Көп жағдайда жауап табу үшін сөздің нақты аудармасын білу қажет емес.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Every IELTS passage contains words you do not know. That is normal. Often you do not need the exact meaning, only enough to answer the question."
+        },
+        {
+          "type": "table",
+          "caption": "Clues in the sentence",
+          "headers": ["Clue", "Example", "Meaning of the unknown word"],
+          "rows": [
+            ["Definition after a dash or comma", "The seeds were *dormant*, inactive but still alive.", "not active"],
+            ["Examples after *such as*", "*Ungulates*, such as deer, horses and cattle, …", "animals with hooves"],
+            ["Contrast word", "Unlike his *gregarious* brother, Tom preferred to be alone.", "sociable"],
+            ["Synonym nearby", "The farm was *derelict*. Nobody had lived in the abandoned buildings for decades.", "abandoned and in poor condition"],
+            ["Cause and effect", "The soil was so *arid* that nothing could grow.", "very dry"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Word parts",
+          "body": "Prefixes and suffixes give you part of the meaning.\n\n**un-, in-, im-, ir-, dis-** = not: *impermeable* = not letting liquid through\n\n**re-** = again: *reintroduce*\n\n**-able / -ible** = can be: *renewable*\n\n**-less** = without: *odourless*"
+        },
+        {
+          "type": "steps",
+          "title": "When you meet an unknown word",
+          "items": [
+            "Ask yourself whether you need this word to answer the question. Often you do not.",
+            "Identify its part of speech: noun, verb or adjective?",
+            "Look for clues before and after it: definitions, examples, contrasts.",
+            "Decide whether its meaning is positive or negative.",
+            "Move on after a few seconds."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Stopping at every unknown word.",
+              "right": "Keep reading; return to a word only if a question depends on it.",
+              "why": "Time is limited."
+            },
+            {
+              "wrong": "Guessing from a word that only looks similar, such as reading *sensible* as *sensitive*.",
+              "right": "Check your guess against the context.",
+              "why": "Similar-looking words can have very different meanings."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Dictionaries are not allowed in the test, so practise reading articles without translating every word."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*The bark of the tree is extremely **brittle**; it breaks into pieces at the slightest touch.* What does *brittle* mean?",
+          "options": [
+            { "key": "A", "text": "easily broken" },
+            { "key": "B", "text": "very soft" },
+            { "key": "C", "text": "brightly coloured" }
+          ],
+          "answer": ["A"],
+          "explanation": "The second half of the sentence explains it: something that *breaks into pieces at the slightest touch* is easily broken."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Unlike the **nocturnal** owl, the hawk hunts during the day.* What does *nocturnal* mean?",
+          "options": [
+            { "key": "A", "text": "large and heavy" },
+            { "key": "B", "text": "active at night" },
+            { "key": "C", "text": "living in groups" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Unlike* signals a contrast with *during the day*, so *nocturnal* means active at night."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does the prefix *ir-* mean in *irreversible*?",
+          "options": [
+            { "key": "A", "text": "again" },
+            { "key": "B", "text": "not" },
+            { "key": "C", "text": "before" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Ir-* is a negative prefix: *irreversible* means that something cannot be reversed."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Several **pollinators**, such as bees, moths and hummingbirds, visit the flower.* What are pollinators?",
+          "options": [
+            { "key": "A", "text": "types of flower" },
+            { "key": "B", "text": "plant diseases" },
+            { "key": "C", "text": "animals that carry pollen between flowers" }
+          ],
+          "answer": ["C"],
+          "explanation": "The examples after *such as* (bees, moths, hummingbirds) are all animals that visit flowers."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you do first when you meet an unknown word in the test?",
+          "options": [
+            { "key": "A", "text": "Decide whether you need it to answer a question" },
+            { "key": "B", "text": "Stop and try to translate it exactly" },
+            { "key": "C", "text": "Skip the whole paragraph" }
+          ],
+          "answer": ["A"],
+          "explanation": "Many unknown words are not needed for any answer, so checking first saves time."
+        }
+      ]
+    },
+    {
+      "id": "text-structure",
+      "title": "Following the writer: reference words and signposts",
+      "level": "B2",
+      "summary_kk": "This, these, such сияқты сілтеме сөздер мен however, as a result сияқты байланыстырғыштар мәтіндегі ойлардың байланысын көрсетеді. Оларды бақылау абзацтың негізгі идеясын тез түсінуге көмектеседі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Academic passages are carefully organised. Small words such as *this*, *such*, *however* and *as a result* show how each sentence connects to the previous one. Following them helps you find the **main idea** of a paragraph and avoid traps."
+        },
+        {
+          "type": "table",
+          "caption": "Reference words",
+          "headers": ["Word", "Refers back to", "Example"],
+          "rows": [
+            ["this / that", "a whole idea in the previous sentence", "Many farmers switched to new crops. **This** led to a fall in prices."],
+            ["these / those", "plural nouns", "The early maps were inaccurate. **These** errors …"],
+            ["such", "a type of thing just described", "… floods and droughts. **Such** events …"],
+            ["the former / the latter", "the first / the second of two things", "Coal and wind … **The latter** is renewable."],
+            ["it / they", "a noun mentioned earlier", "The museum opened in 1990. **It** …"]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Signposts and what they tell you",
+          "headers": ["Signpost", "Function", "What comes next"],
+          "rows": [
+            ["However, / Yet / Nevertheless,", "contrast", "an idea that goes against the previous one, often the writer's real point"],
+            ["As a result, / Consequently,", "result", "an effect of what came before"],
+            ["For example, / For instance,", "example", "support for the previous claim"],
+            ["In other words,", "restatement", "the same idea, often in simpler words"],
+            ["Moreover, / Furthermore,", "addition", "another point in the same direction"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Main idea or supporting detail?",
+          "body": "The main idea of a paragraph is usually in the **first or second sentence**, but a **contrast signpost** (*However, …*) can introduce the real point later. Examples and figures are supporting details, so they rarely make good headings."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Choosing a heading that matches one example in the paragraph.",
+              "right": "Choose the heading that matches the paragraph's main idea.",
+              "why": "Examples are details, not the main idea."
+            },
+            {
+              "wrong": "Ignoring *however* in the middle of a paragraph.",
+              "right": "Read the sentence after *however* carefully.",
+              "why": "It often changes the direction of the paragraph."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "When a sentence starts with *this* or *such*, ask yourself: *this what?* The answer is usually in the previous sentence."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*Early telescopes produced blurred images. **This** made it difficult to observe distant planets.* What does *this* refer to?",
+          "options": [
+            { "key": "A", "text": "The blurred images" },
+            { "key": "B", "text": "Distant planets" },
+            { "key": "C", "text": "Telescope makers" }
+          ],
+          "answer": ["A"],
+          "explanation": "*This* refers back to the idea in the previous sentence: the telescopes produced blurred images."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Coal and natural gas are both fossil fuels, but **the latter** produces less carbon dioxide when burned.* What does *the latter* refer to?",
+          "options": [
+            { "key": "A", "text": "Coal" },
+            { "key": "B", "text": "Natural gas" },
+            { "key": "C", "text": "Fossil fuels in general" }
+          ],
+          "answer": ["B"],
+          "explanation": "*The latter* means the second of two things mentioned: natural gas."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What usually follows *In other words*?",
+          "options": [
+            { "key": "A", "text": "A contrasting idea" },
+            { "key": "B", "text": "A new example" },
+            { "key": "C", "text": "A restatement of the previous idea" }
+          ],
+          "answer": ["C"],
+          "explanation": "*In other words* repeats the same idea, often more simply, which makes it a useful clue to meaning."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A paragraph describes an old belief and then says *However, recent research suggests …*. Where is its main idea most likely to be?",
+          "options": [
+            { "key": "A", "text": "In the first sentence" },
+            { "key": "B", "text": "After *However*" },
+            { "key": "C", "text": "In the last example" }
+          ],
+          "answer": ["B"],
+          "explanation": "The old belief is background; *However* introduces the point the writer wants to make."
+        }
+      ]
+    }
+  ]
+}

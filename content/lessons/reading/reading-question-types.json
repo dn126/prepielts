@@ -1,0 +1,720 @@
+{
+  "category_id": "reading-question-types",
+  "lessons": [
+    {
+      "id": "reading-tfng",
+      "title": "True / False / Not Given",
+      "level": "B2",
+      "summary_kk": "True/False/Not Given сұрақтарында мәлімдеменің мәтіндегі ақпаратқа сәйкестігін тексересіз. False мәтін керісінше айтқанда, ал Not Given мәтінде бұл туралы ақпарат болмағанда таңдалады.",
+      "read_minutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "These questions test **factual information**. You compare each statement with the passage and decide whether the passage confirms it, contradicts it or says nothing about it."
+        },
+        {
+          "type": "table",
+          "caption": "The three answers",
+          "headers": ["Answer", "Meaning", "Test"],
+          "rows": [
+            ["TRUE", "The passage gives the same information.", "You can point to a sentence that says the same thing in different words."],
+            ["FALSE", "The passage says the opposite.", "You can point to a sentence that contradicts the statement."],
+            ["NOT GIVEN", "The passage does not say.", "You cannot find information either way, even if the statement seems likely."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "FALSE or NOT GIVEN?",
+          "body": "This is where most marks are lost. Ask yourself: *Does the passage tell me that the statement is wrong?* If it does, the answer is **FALSE**. If the passage simply **does not mention** that point, the answer is **NOT GIVEN**.\n\nNever use your own knowledge: a statement can be true in real life and still be NOT GIVEN."
+        },
+        {
+          "type": "examples",
+          "title": "One sentence, three statements",
+          "items": [
+            { "en": "*Passage:* The bridge, completed in 1932, was at the time the longest of its kind in Europe.", "note": "source sentence" },
+            { "en": "The bridge was finished in the 1930s. → **TRUE**", "note": "1932 is in the 1930s" },
+            { "en": "When it opened, a longer bridge of the same type existed elsewhere in Europe. → **FALSE**", "note": "the passage says it was the longest" },
+            { "en": "The bridge was the most expensive in Europe. → **NOT GIVEN**", "note": "the cost is not mentioned" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Method",
+          "items": [
+            "Underline the key words in the statement, especially names, numbers and qualifiers such as *all*, *only*, *always* and *some*.",
+            "Scan for the part of the passage that discusses the topic; the answers follow the order of the passage.",
+            "Read that part carefully and compare meaning, not words.",
+            "Check every part of the statement: if one detail is contradicted, the answer is FALSE; if one detail is not mentioned, it is NOT GIVEN."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Choosing FALSE because the statement seems unlikely.",
+              "right": "Choose FALSE only if the passage contradicts the statement.",
+              "why": "Your opinion and general knowledge do not count."
+            },
+            {
+              "wrong": "Choosing TRUE because the statement uses the same words as the passage.",
+              "right": "Check that the meaning matches, including qualifiers such as *only* or *most*.",
+              "why": "Changed qualifiers are a common trap."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Watch the qualifiers. *Some scientists believe …* in the passage does not support *Scientists believe …*, and *often* is not the same as *always*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "prompt": "*Passage:* Honeybees communicate the location of food through a series of movements known as the waggle dance.\n\n*Statement:* Honeybees use movement to share information about where food can be found.",
+          "answer": ["TRUE"],
+          "explanation": "*Communicate the location of food* is paraphrased as *share information about where food can be found*, and *a series of movements* as *movement*."
+        },
+        {
+          "type": "tfng",
+          "prompt": "*Passage:* Although tea was introduced to Britain in the 17th century, it remained an expensive luxury for many decades.\n\n*Statement:* Tea was cheap when it first arrived in Britain.",
+          "answer": ["FALSE"],
+          "explanation": "The passage says tea was an *expensive luxury*, which contradicts *cheap*."
+        },
+        {
+          "type": "tfng",
+          "prompt": "*Passage:* The museum's new wing, designed by a local architect, opened in 2019.\n\n*Statement:* The new wing has attracted more visitors than the original building.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage mentions the architect and the opening date, but says nothing about visitor numbers."
+        },
+        {
+          "type": "tfng",
+          "prompt": "*Passage:* Researchers disagree about the main cause of the decline in bird numbers: some blame habitat loss, while others point to climate change.\n\n*Statement:* There is general agreement among researchers about why bird numbers are falling.",
+          "answer": ["FALSE"],
+          "explanation": "*Researchers disagree* directly contradicts *general agreement*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the difference between FALSE and NOT GIVEN?",
+          "options": [
+            { "key": "A", "text": "FALSE means the statement is unlikely; NOT GIVEN means it is likely." },
+            { "key": "B", "text": "FALSE means the passage contradicts the statement; NOT GIVEN means the passage does not mention it." },
+            { "key": "C", "text": "There is no real difference between them." }
+          ],
+          "answer": ["B"],
+          "explanation": "FALSE needs evidence of the opposite in the passage; NOT GIVEN means there is no evidence either way."
+        }
+      ]
+    },
+    {
+      "id": "reading-ynng",
+      "title": "Yes / No / Not Given: the writer's views",
+      "level": "B2",
+      "summary_kk": "Yes/No/Not Given сұрақтары фактілерді емес, автордың пікірі мен көзқарасын тексереді. Автордың позициясын білдіретін сөздерге және басқа адамдардың пікірінен айырмашылығына назар аударыңыз.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Yes / No / Not Given questions look like True / False / Not Given, but they test the **writer's opinions or claims**, not facts. They usually appear with argumentative passages."
+        },
+        {
+          "type": "table",
+          "caption": "The three answers",
+          "headers": ["Answer", "Meaning"],
+          "rows": [
+            ["YES", "The statement agrees with the writer's view."],
+            ["NO", "The statement contradicts the writer's view."],
+            ["NOT GIVEN", "It is impossible to say what the writer thinks about this."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Find the writer's voice",
+          "body": "Separate the writer's opinion from other people's. *Critics claim that …* reports someone else's view. *I would argue …*, *This is clearly a mistake* and evaluative words such as *unfortunately*, *rightly* or *surprisingly* show the writer's own view."
+        },
+        {
+          "type": "phrases",
+          "title": "Signals of the writer's opinion",
+          "items": [
+            "Unfortunately, …",
+            "It is hard to see why …",
+            "There is little doubt that …",
+            "Rightly / Wrongly, …",
+            "This view is misleading because …",
+            "The evidence strongly suggests …"
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "One passage, three statements",
+          "items": [
+            { "en": "*Passage:* Critics claim the new curriculum is too demanding. In fact, the opposite is true: many pupils find it insufficiently challenging.", "note": "source" },
+            { "en": "The writer believes the new curriculum is too demanding. → **NO**", "note": "the writer says the opposite" },
+            { "en": "The writer thinks some pupils need more challenging work. → **YES**" },
+            { "en": "The writer believes teachers were not consulted about the curriculum. → **NOT GIVEN**", "note": "teachers are not mentioned" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Answering YES because the passage mentions the view.",
+              "right": "Check whose view it is: the writer's or someone else's.",
+              "why": "Views reported by the writer are not necessarily the writer's own."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Read the first and last paragraphs of an argumentative passage carefully: writers often state their main position there."
+        }
+      ],
+      "questions": [
+        {
+          "type": "ynng",
+          "prompt": "*Passage:* Some argue that city parks are a waste of valuable land. This view ignores the many benefits that green spaces bring to residents' health.\n\n*Statement:* The writer believes that city parks are a waste of land.",
+          "answer": ["NO"],
+          "explanation": "The writer reports this view and then rejects it: *This view ignores the many benefits …*"
+        },
+        {
+          "type": "ynng",
+          "prompt": "*Passage:* It is encouraging that more schools now teach basic cooking skills.\n\n*Statement:* The writer approves of schools teaching cooking.",
+          "answer": ["YES"],
+          "explanation": "*It is encouraging* shows that the writer has a positive view of this trend."
+        },
+        {
+          "type": "ynng",
+          "prompt": "*Passage:* The new railway line will connect the two cities, and construction is due to begin next year.\n\n*Statement:* The writer thinks the railway line will be too expensive.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The passage gives facts about the railway but no opinion about its cost."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase shows the writer's own view?",
+          "options": [
+            { "key": "A", "text": "Critics claim that …" },
+            { "key": "B", "text": "Some experts suggest …" },
+            { "key": "C", "text": "Unfortunately, …" }
+          ],
+          "answer": ["C"],
+          "explanation": "*Unfortunately* is an evaluative word that expresses the writer's attitude; A and B report other people's views."
+        }
+      ]
+    },
+    {
+      "id": "reading-matching-headings",
+      "title": "Matching headings",
+      "level": "B2",
+      "summary_kk": "Matching headings тапсырмасында әр абзацтың негізгі идеясына сай келетін тақырыпты таңдайсыз. Тақырыптар саны абзацтардан көп болады, сондықтан артық нұсқалар қалады.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "You choose the best heading for each paragraph or section from a list. There are **more headings than paragraphs**, and each heading can be used only once. The heading must summarise the **main idea** of the whole paragraph."
+        },
+        {
+          "type": "steps",
+          "title": "Method",
+          "items": [
+            "Read the list of headings first and underline the key idea in each one.",
+            "Read one paragraph at a time, focusing on its first two sentences and any contrast signpost.",
+            "Summarise the paragraph in a few words of your own.",
+            "Choose the heading that matches your summary, not one that simply repeats a word.",
+            "Do the easier paragraphs first and cross out the headings you have used."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Main idea or detail?",
+          "items": [
+            {
+              "en": "*Paragraph:* Many early settlers built houses from timber, which was plentiful. However, frequent fires soon persuaded towns to require stone or brick. Within fifty years, most new buildings in the region were made of masonry.",
+              "note": "source"
+            },
+            { "en": "✓ *A shift in building materials*", "note": "the main idea of the whole paragraph" },
+            { "en": "✗ *The abundance of timber*", "note": "only the first sentence" },
+            { "en": "✗ *Methods of fighting fires*", "note": "fire is mentioned, but fire-fighting is not" }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Three kinds of wrong heading",
+          "body": "Wrong headings usually **repeat a word** from the paragraph without matching its meaning, describe only **one detail or example**, or are **too general** and could fit any paragraph."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Matching a heading because it contains a word from the paragraph.",
+              "right": "Match the meaning of the whole paragraph.",
+              "why": "Word-matching is the most common trap."
+            },
+            {
+              "wrong": "Reading the whole passage in detail before looking at the headings.",
+              "right": "Work paragraph by paragraph.",
+              "why": "This saves time and keeps each main idea fresh in your mind."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "If two headings seem to fit one paragraph, leave it and come back later. Once the other paragraphs are matched, fewer headings are left to choose from."
+        }
+      ],
+      "questions": [
+        {
+          "type": "headings",
+          "prompt": "*Paragraph:* For centuries, sailors relied on the stars to find their way at sea. The magnetic compass gave them a tool that worked even under cloudy skies, and over time it became standard equipment on almost every ship.\n\nChoose the best heading.",
+          "options": [
+            { "key": "i", "text": "A new tool for navigation" },
+            { "key": "ii", "text": "The beauty of the night sky" },
+            { "key": "iii", "text": "Daily life on board a ship" }
+          ],
+          "answer": ["i"],
+          "explanation": "The paragraph is about how the compass changed navigation. The stars are only background, and daily life is not discussed."
+        },
+        {
+          "type": "headings",
+          "prompt": "*Paragraph:* City authorities first tried to reduce traffic by building wider roads. Within a few years, however, the new roads were as congested as the old ones. Planners now accept that extra road space tends to attract extra traffic.\n\nChoose the best heading.",
+          "options": [
+            { "key": "i", "text": "The cost of road building" },
+            { "key": "ii", "text": "Why wider roads did not solve congestion" },
+            { "key": "iii", "text": "The history of city planning" }
+          ],
+          "answer": ["ii"],
+          "explanation": "The main idea comes after *however*: wider roads failed because they attracted more traffic. Cost is not mentioned, and iii is too general."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is a heading that describes one example usually wrong?",
+          "options": [
+            { "key": "A", "text": "It does not summarise the main idea of the whole paragraph." },
+            { "key": "B", "text": "Examples are never mentioned in headings." },
+            { "key": "C", "text": "It is always too long." }
+          ],
+          "answer": ["A"],
+          "explanation": "A heading must cover the whole paragraph; an example supports the main idea but is not the main idea."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In a matching headings task, how many times can each heading be used?",
+          "options": [
+            { "key": "A", "text": "Twice" },
+            { "key": "B", "text": "As many times as needed" },
+            { "key": "C", "text": "Once" }
+          ],
+          "answer": ["C"],
+          "explanation": "Each heading fits only one paragraph, and some headings are not used at all."
+        }
+      ]
+    },
+    {
+      "id": "reading-matching",
+      "title": "Matching information and features",
+      "level": "B2",
+      "summary_kk": "Matching information тапсырмасында ақпарат қай абзацта екенін, ал matching features тапсырмасында тұжырымды адамға немесе санатқа сәйкестендіресіз. Бұл сұрақтар мәтін ретімен берілмейді.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Two matching tasks are common. In **matching information**, you find which paragraph contains a piece of information, such as *a comparison between two methods*. In **matching features**, you decide which person, period or category each statement belongs to, such as which researcher made which claim."
+        },
+        {
+          "type": "table",
+          "caption": "Two matching tasks",
+          "headers": ["Task", "You match", "Tip"],
+          "rows": [
+            ["Matching information", "a piece of information → a paragraph letter", "Some paragraphs may be used more than once, and others not at all."],
+            ["Matching features", "a statement → a person, place, period or category", "Scan for each name, then read what is said around it."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Information is often a detail",
+          "body": "Unlike headings, matching-information questions often target a **small detail**, such as *an example*, *a reason* or *a reference to a cost*. The question describes the **type of information**, so think about what it would look like in the text: *a reference to a cost* might be a sentence with *expensive*, *price* or a sum of money."
+        },
+        {
+          "type": "steps",
+          "title": "Matching features: method",
+          "items": [
+            "Scan the passage and mark every mention of each name or category.",
+            "Read the statements and underline their key ideas.",
+            "For each name, read the sentences around it and compare them with the statements.",
+            "Remember that names may appear more than once and that statements are paraphrased."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Expecting the answers to follow the order of the passage.",
+              "right": "Search the whole passage for each item.",
+              "why": "Matching questions are not in passage order."
+            },
+            {
+              "wrong": "Matching a statement to the first name you see near similar words.",
+              "right": "Check who actually made the claim.",
+              "why": "One paragraph, or even one sentence, can mention two people with different views."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Do matching-information questions **after** the other questions on the same passage. By then you know the passage well and can locate details faster."
+        }
+      ],
+      "questions": [
+        {
+          "type": "matching",
+          "prompt": "*Dr Patel:* Remote learning works best for older students, who can organise their own time. *Dr Moreau:* Younger children need face-to-face contact with their teachers.\n\nWho thinks young pupils benefit from being taught in person?",
+          "options": [
+            { "key": "A", "text": "Dr Patel" },
+            { "key": "B", "text": "Dr Moreau" },
+            { "key": "C", "text": "Neither of them" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Younger children need face-to-face contact* is paraphrased as *young pupils benefit from being taught in person*."
+        },
+        {
+          "type": "matching",
+          "prompt": "*A* The town's first hospital was funded by local merchants. *B* Doctors at the hospital trained new nurses in modern methods. *C* By 1900 the building was too small for the growing population.\n\nWhich paragraph mentions how the hospital was paid for?",
+          "options": [
+            { "key": "A", "text": "Paragraph A" },
+            { "key": "B", "text": "Paragraph B" },
+            { "key": "C", "text": "Paragraph C" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Funded by local merchants* tells us how the hospital was paid for."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Do matching-information questions follow the order of the passage?",
+          "options": [
+            { "key": "A", "text": "Yes, always" },
+            { "key": "B", "text": "No, so you need to search the whole passage" },
+            { "key": "C", "text": "Only in the third passage" }
+          ],
+          "answer": ["B"],
+          "explanation": "Matching questions can refer to any paragraph, in any order."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A question asks for *a reference to a cost*. Which sentence matches?",
+          "options": [
+            { "key": "A", "text": "The bridge took six years to build." },
+            { "key": "B", "text": "The bridge was designed by two engineers." },
+            { "key": "C", "text": "The final bill was almost double the original estimate." }
+          ],
+          "answer": ["C"],
+          "explanation": "*The final bill* and *estimate* refer to money, even though the word *cost* does not appear."
+        }
+      ]
+    },
+    {
+      "id": "reading-mcq",
+      "title": "Multiple choice",
+      "level": "B1",
+      "summary_kk": "Multiple choice сұрақтарында бірнеше нұсқаның ішінен мәтінге сәйкес келетінін таңдайсыз. Қате нұсқалар көбінесе мәтіндегі сөздерді қайталайды, бірақ мағынасы басқа болады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Multiple-choice questions ask you to choose one answer, usually from **four options** (A–D), or sometimes two or three answers from a longer list. They follow the order of the passage."
+        },
+        {
+          "type": "steps",
+          "title": "Method",
+          "items": [
+            "Read the question stem first, without the options, and underline the key words.",
+            "Find the relevant part of the passage.",
+            "Read it carefully and form your own answer.",
+            "Now read the options and choose the one that matches your answer in meaning.",
+            "Check why each of the other options is wrong."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Why wrong options are wrong",
+          "headers": ["Trap", "Example"],
+          "rows": [
+            ["True in the passage, but does not answer the question", "The option describes the bridge's design, but the question asks why it was built."],
+            ["Repeats passage words with a different meaning", "The option says *rarely used*; the passage says *widely used*."],
+            ["Too extreme", "*always*, *all* or *completely* when the passage says *often* or *many*"],
+            ["Not mentioned", "A reasonable idea that the passage never states"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Questions about the whole passage",
+          "body": "The last question sometimes asks for the **best title** or the **writer's main purpose**. Choose the option that covers the whole passage, not just one paragraph."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Reading the options first and looking for each of them in the text.",
+              "right": "Answer the question in your own words first, then compare with the options.",
+              "why": "The options are designed to distract you."
+            },
+            {
+              "wrong": "Choosing an option because it is true.",
+              "right": "Choose the option that answers this particular question.",
+              "why": "Several options may be true facts from the passage."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Eliminate clearly wrong options first. Choosing between two possible answers is much easier than choosing between four."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "*Passage:* The town grew rapidly after the railway arrived in 1850, as farmers could now send their produce to city markets.\n\nWhy did the town grow?",
+          "options": [
+            { "key": "A", "text": "Farmers moved there from the city." },
+            { "key": "B", "text": "The railway gave farmers access to city markets." },
+            { "key": "C", "text": "A market was built in the town in 1850." }
+          ],
+          "answer": ["B"],
+          "explanation": "The reason follows *as*: farmers could send produce to city markets by rail. C reuses *market* and *1850* with a different meaning."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which option is most likely to be a trap because it is too extreme?",
+          "options": [
+            { "key": "A", "text": "All experts completely agree that …" },
+            { "key": "B", "text": "Most experts agree that …" },
+            { "key": "C", "text": "Some experts suggest that …" }
+          ],
+          "answer": ["A"],
+          "explanation": "*All* and *completely* are absolute words; academic passages rarely make claims this strong."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should you do before you read the options?",
+          "options": [
+            { "key": "A", "text": "Guess the answer from your general knowledge" },
+            { "key": "B", "text": "Read the next question" },
+            { "key": "C", "text": "Read the question stem and find the answer in the passage" }
+          ],
+          "answer": ["C"],
+          "explanation": "Forming your own answer first protects you from distractors."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The last question asks for the best title for the passage. What should the title cover?",
+          "options": [
+            { "key": "A", "text": "The whole passage" },
+            { "key": "B", "text": "The first paragraph only" },
+            { "key": "C", "text": "The most interesting example" }
+          ],
+          "answer": ["A"],
+          "explanation": "A title summarises the whole text; an option about one paragraph is too narrow."
+        }
+      ]
+    },
+    {
+      "id": "reading-completion",
+      "title": "Sentence and summary completion",
+      "level": "B2",
+      "summary_kk": "Толықтыру тапсырмаларында бос орынға мәтіннен алынған сөздерді жазасыз және сөз шегін қатаң сақтайсыз. Бос орынның алдындағы және кейінгі сөздер қандай сөз табы керек екенін көрсетеді.",
+      "read_minutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In **sentence completion** you finish sentences with words from the passage. In **summary completion** you fill gaps in a short summary of part of the passage, either with words from the passage or by choosing from a box of options. Table, note, flow-chart and diagram completion work in the same way."
+        },
+        {
+          "type": "rule",
+          "title": "Word limits",
+          "body": "Read the instruction carefully. *NO MORE THAN TWO WORDS AND/OR A NUMBER* means you can write one word, two words, a number, or up to two words and a number.\n\nIf you write more words than allowed, the answer is wrong, even if it contains the correct word. A hyphenated word such as *well-known* counts as one word."
+        },
+        {
+          "type": "steps",
+          "title": "Method",
+          "items": [
+            "Check the word limit and circle it.",
+            "Read the sentence or summary and predict the type of word for each gap: noun, verb, number, adjective?",
+            "Scan for the matching part of the passage; the gaps usually follow the passage order.",
+            "Copy the words exactly and make sure the completed sentence is grammatical.",
+            "Check your spelling."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Predicting the gap",
+          "headers": ["Gap", "What fits"],
+          "rows": [
+            ["The scientists used a ___ to measure the temperature.", "a singular noun (after *a*)"],
+            ["By 1900, the population had ___.", "a past participle (after *had*)"],
+            ["Visitors are asked to avoid ___ the animals.", "an *-ing* form (after *avoid*)"],
+            ["The festival takes place every ___.", "a time word, such as *summer* or *year*"]
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The passage says *pollution*, but you write *polluted*.",
+              "right": "Copy the word exactly as it appears in the passage.",
+              "why": "When the answer comes from the passage, it must be copied in the same form."
+            },
+            {
+              "wrong": "Writing *the ancient roads* when the limit is two words.",
+              "right": "*ancient roads*",
+              "why": "Three words exceed the limit, so the answer is marked wrong."
+            },
+            {
+              "wrong": "Spelling mistakes such as *enviroment* or *goverment*.",
+              "right": "Copy carefully: *environment*, *government*.",
+              "why": "Misspelt answers are marked wrong."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "When a summary has a **box of options**, the options are often paraphrases, so you will not find them word for word in the passage. Match the meaning, then check the grammar."
+        }
+      ],
+      "questions": [
+        {
+          "type": "sentence_completion",
+          "prompt": "*Passage:* Engineers chose bamboo for the scaffolding because it is both light and remarkably strong.\n\nComplete the sentence with NO MORE THAN TWO WORDS: Bamboo was used for the scaffolding because it is light and ___.",
+          "answer": ["remarkably strong", "strong"],
+          "word_limit": 2,
+          "explanation": "The passage gives two reasons: *light* and *remarkably strong*. *Strong* alone is also correct and within the limit."
+        },
+        {
+          "type": "summary_completion",
+          "prompt": "*Passage:* The settlers dug channels to bring water from the mountains to their fields, a system that allowed them to grow crops even during the dry season.\n\nComplete the summary with ONE WORD: Thanks to a system of ___, the settlers could farm in the dry season.",
+          "answer": ["channels"],
+          "word_limit": 1,
+          "explanation": "The system was made of *channels* that brought water to the fields; *a system of* needs a plural noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The instruction says NO MORE THAN TWO WORDS. Which answer is acceptable?",
+          "options": [
+            { "key": "A", "text": "the old harbour" },
+            { "key": "B", "text": "old harbour" },
+            { "key": "C", "text": "the very old harbour" }
+          ],
+          "answer": ["B"],
+          "explanation": "Only *old harbour* has two words; the other answers exceed the limit and would be marked wrong."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*The village was ___ in the 12th century.* What type of word is missing?",
+          "options": [
+            { "key": "A", "text": "A past participle, such as *founded*" },
+            { "key": "B", "text": "A plural noun" },
+            { "key": "C", "text": "An adverb" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Was* + gap + time phrase needs a passive verb, so a past participle fits."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How many words is a hyphenated word such as *well-known*?",
+          "options": [
+            { "key": "A", "text": "Two" },
+            { "key": "B", "text": "One" },
+            { "key": "C", "text": "It depends on the passage" }
+          ],
+          "answer": ["B"],
+          "explanation": "In IELTS, a hyphenated word counts as a single word."
+        }
+      ]
+    },
+    {
+      "id": "reading-short-answer",
+      "title": "Short-answer questions",
+      "level": "B1",
+      "summary_kk": "Қысқа жауапты сұрақтарға мәтіннен алынған бірнеше сөзбен немесе санмен жауап бересіз. Сұрақ сөзі қандай ақпаратты іздеу керек екенін көрсетеді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Short-answer questions ask *who*, *what*, *where*, *when*, *how many* and so on. You answer with words or numbers **from the passage**, within the word limit. The questions follow the order of the passage."
+        },
+        {
+          "type": "table",
+          "caption": "Question words tell you what to look for",
+          "headers": ["Question word", "Look for"],
+          "rows": [
+            ["Who", "a person, a group or an organisation"],
+            ["When", "a date, a year or a period"],
+            ["Where", "a place"],
+            ["How many / How much", "a number or an amount"],
+            ["What", "usually a noun or a noun phrase"],
+            ["Which + noun", "one item of that type: *which material* → a material"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Method",
+          "items": [
+            "Underline the question word and the key words.",
+            "Scan for the key words or their paraphrases.",
+            "Read the sentence and find the exact words that answer the question.",
+            "Write only the answer, not a full sentence, within the word limit."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Q: *Which material was used for the roof?* A: *It was made of slate.*",
+              "right": "slate",
+              "why": "Write only the answer words; extra words can take you over the limit."
+            },
+            {
+              "wrong": "Writing a number twice, in words and in figures: *twelve (12)*.",
+              "right": "*12* or *twelve*",
+              "why": "One form is enough, and extra words can exceed the limit."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Numbers can be written in figures. *1,500* is quicker and safer than *one thousand five hundred*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "short_answer",
+          "prompt": "*Passage:* The lighthouse, built from local granite, was completed in 1871 and was operated by the same family for three generations.\n\nWhat material was the lighthouse built from? Write NO MORE THAN TWO WORDS.",
+          "answer": ["local granite", "granite"],
+          "word_limit": 2,
+          "explanation": "*Built from local granite*: both *granite* and *local granite* answer the question within the limit."
+        },
+        {
+          "type": "short_answer",
+          "prompt": "*Passage:* The lighthouse, built from local granite, was completed in 1871 and was operated by the same family for three generations.\n\nIn which year was the lighthouse completed? Write A NUMBER.",
+          "answer": ["1871"],
+          "word_limit": 1,
+          "explanation": "*Completed in 1871*: the question word *which year* asks for a date."
+        },
+        {
+          "type": "short_answer",
+          "prompt": "*Passage:* The lighthouse, built from local granite, was completed in 1871 and was operated by the same family for three generations.\n\nWho operated the lighthouse for three generations? Write NO MORE THAN THREE WORDS.",
+          "answer": ["the same family", "same family"],
+          "word_limit": 3,
+          "explanation": "*Who* asks for a person or group: *the same family* operated it."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which question word asks for a place?",
+          "options": [
+            { "key": "A", "text": "Who" },
+            { "key": "B", "text": "Where" },
+            { "key": "C", "text": "When" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Where* asks for a place, *who* for a person and *when* for a time."
+        }
+      ]
+    }
+  ]
+}
