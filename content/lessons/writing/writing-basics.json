@@ -227,7 +227,7 @@
             { "key": "C", "text": "Children today tend to read fewer books than in the past." }
           ],
           "answer": ["C"],
-          "explanation": "Option C uses a neutral word (*children*), no contraction, no exclamation mark and a hedge (*tend to*)."
+          "explanation": "The correct sentence uses a neutral word (*children*), no contraction, no exclamation mark and a hedge (*tend to*)."
         },
         {
           "type": "mcq",
@@ -267,7 +267,7 @@
             { "key": "C", "text": "Exercise and you sleep better!" }
           ],
           "answer": ["B"],
-          "explanation": "Option B replaces *you* with *people*, has no contraction or exclamation mark, and hedges with *tend to*."
+          "explanation": "The correct version replaces *you* with *people*, has no contraction or exclamation mark, and hedges with *tend to*."
         }
       ]
     },
@@ -370,7 +370,7 @@
             { "key": "C", "text": "Many old people can afford to buy a house." }
           ],
           "answer": ["A"],
-          "explanation": "Option A changes the vocabulary and the structure but keeps the meaning. B repeats the original, and C changes the meaning."
+          "explanation": "The sentence about home ownership changes the vocabulary and the structure but keeps the meaning. The other options repeat the original or change its meaning."
         },
         {
           "type": "mcq",
@@ -492,7 +492,7 @@
             { "key": "C", "text": "My bicycle was quite expensive." }
           ],
           "answer": ["B"],
-          "explanation": "Option B states one clear idea that the paragraph can develop. A is too general, and C is personal and off-topic."
+          "explanation": "*Cycling to work can significantly improve physical fitness* states one clear idea that the paragraph can develop. *A popular hobby* is too general, and the price of a bicycle is personal and off-topic."
         },
         {
           "type": "mcq",
@@ -514,7 +514,7 @@
             { "key": "C", "text": "Everybody knows that games are bad." }
           ],
           "answer": ["B"],
-          "explanation": "Option B is a realistic, specific situation. A invents a precise statistic, and C is an overgeneralisation."
+          "explanation": "The student who spends hours gaming is a realistic, specific situation. The other options invent a precise statistic or overgeneralise."
         },
         {
           "type": "mcq",

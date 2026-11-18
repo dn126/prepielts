@@ -62,7 +62,7 @@
             { "key": "C", "text": "Because the museum is free, it is popular." }
           ],
           "answer": ["C"],
-          "explanation": "C has a dependent clause starting with *because* → complex."
+          "explanation": "*Because the museum is free* is a dependent clause, so the sentence is complex."
         },
         {
           "type": "mcq",
@@ -274,7 +274,7 @@
             { "key": "C", "text": "For example, people who work from home." }
           ],
           "answer": ["B"],
-          "explanation": "Only B has a main clause (*Traffic has decreased*)."
+          "explanation": "Only the sentence with *Traffic has decreased* has a main clause; the other two are fragments."
         },
         {
           "type": "mcq",
@@ -314,7 +314,7 @@
             { "key": "C", "text": "Swimming is good exercise." }
           ],
           "answer": ["A"],
-          "explanation": "A has no subject or verb; *such as* introduces examples inside a sentence."
+          "explanation": "*Such as cycling and swimming* has no subject or verb; *such as* introduces examples inside a sentence."
         }
       ]
     },

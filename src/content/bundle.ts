@@ -60,6 +60,9 @@ export interface ContentRows {
 export const GRAMMAR_RULES = { minExamples: 5, minQuestions: 5, maxQuestions: 8 };
 export const PASSAGE_RULES = { minWords: 700, maxWords: 900, minQuestions: 13, minTypes: 3 };
 export const MOCK_QUESTIONS = 40;
+/** Lesson MCQ options are shuffled and re-lettered in the quiz, so explanations must not name option letters. */
+export const OPTION_LETTER_REF =
+  /\b[Oo]ptions?\s+[A-H]\b|\b[A-H]\s+(?:is|are|has|have|uses|needs|says|gives|answers|reports|repeats|changes|invents|states|summarises|reuses|and|or|also|wrongly|express|announce)\b|\b(?:In|in|Only|only)\s+[A-H]\b|\b[A-H]\s*,\s*[A-H]\b/;
 
 function zodIssues(file: string, err: z.ZodError): ContentIssue[] {
   return err.issues.map((i) => ({ file, path: i.path.join('.'), message: i.message }));
@@ -157,6 +160,8 @@ export function checkBundle(b: ContentBundle): ContentIssue[] {
     }
     const prompts = new Set<string>();
     lesson.questions.forEach((q, i) => {
+      if (q.type === 'mcq' && OPTION_LETTER_REF.test(q.explanation))
+        add(file, p(`questions.${i}`), 'explanation names an option letter, but options are shuffled in the quiz: refer to the option text');
       if (prompts.has(norm(q.prompt))) add(file, p(`questions.${i}`), 'duplicate question prompt');
       prompts.add(norm(q.prompt));
     });

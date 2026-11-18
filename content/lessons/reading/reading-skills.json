@@ -328,7 +328,7 @@
             { "key": "C", "text": "many qualified employees" }
           ],
           "answer": ["A"],
-          "explanation": "*Shortage* = too few; *qualified staff* = trained workers. C has the opposite meaning."
+          "explanation": "*Shortage* = too few; *qualified staff* = trained workers. *Many qualified employees* has the opposite meaning."
         },
         {
           "type": "mcq",

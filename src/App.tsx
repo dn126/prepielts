@@ -19,6 +19,10 @@ const ReadingPage = lazy(() => import('@/pages/ReadingPage'));
 const SearchPage = lazy(() => import('@/pages/SearchPage'));
 const FavoritesPage = lazy(() => import('@/pages/FavoritesPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
+const HistoryPage = lazy(() => import('@/pages/HistoryPage'));
+const LessonQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.LessonQuizPage })));
+const CategoryQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.CategoryQuizPage })));
+const RandomQuizPage = lazy(() => import('@/pages/QuizPage').then((m) => ({ default: m.RandomQuizPage })));
 const EssayWritePage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssayWritePage })));
 const EssayPage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssayPage })));
 const EssaysPage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssaysPage })));
@@ -58,6 +62,10 @@ export const routes: RouteObject[] = [
       { path: 'grammar/:categorySlug', element: lazyEl(<CategoryPage />) },
       { path: 'grammar/:categorySlug/:lessonSlug', element: lazyEl(<LessonPage section="grammar" />) },
       { path: 'profile', element: lazyEl(<ProfilePage />) },
+      { path: 'history', element: lazyEl(<HistoryPage />) },
+      { path: 'quiz/lesson/:lessonId', element: lazyEl(<LessonQuizPage />) },
+      { path: 'quiz/category/:categoryId', element: lazyEl(<CategoryQuizPage />) },
+      { path: 'quiz/random', element: lazyEl(<RandomQuizPage />) },
       { path: 'auth/sign-in', element: lazyEl(<SignInPage />) },
       { path: 'auth/sign-up', element: lazyEl(<SignUpPage />) },
       { path: 'auth/reset', element: lazyEl(<ResetPage />) },

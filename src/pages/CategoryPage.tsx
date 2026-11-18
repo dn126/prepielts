@@ -1,5 +1,7 @@
 import { useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
+import { ListChecks } from 'lucide-react';
+import { ButtonLink } from '@/components/ui/Button';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { LessonList } from '@/components/lesson/LessonList';
 import { useCategories, useCategoryTitle, useLessons } from '@/data/hooks';
@@ -31,6 +33,9 @@ export default function CategoryPage() {
         }
       />
       <LessonList lessons={lessons.data ?? []} category={category} />
+      <ButtonLink to={`/quiz/category/${category.id}`} variant="secondary" size="lg" className="mt-5" leftIcon={<ListChecks aria-hidden className="size-5" />}>
+        {t('quiz.topicTest')}
+      </ButtonLink>
     </>
   );
 }

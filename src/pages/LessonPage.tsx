@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router';
-import { ArrowLeft, ArrowRight, ListChecks } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ListChecks, Play } from 'lucide-react';
+import { ButtonLink } from '@/components/ui/Button';
 import { useTranslation } from 'react-i18next';
 import { blockText } from '@/content/blocks';
 import type { Section } from '@/content/schema';
@@ -83,9 +84,10 @@ export default function LessonPage({ section }: { section: Section }) {
             <h2 id="lesson-check" className="text-lg font-bold">
               {t('common.selfCheck')}
             </h2>
-            <p className="text-text-2">
-              {t('common.questionsCount', { count: nQuestions })} · {t('lesson.quizSoon')}
-            </p>
+            <p className="text-text-2">{t('common.questionsCount', { count: nQuestions })}</p>
+            <ButtonLink to={`/quiz/lesson/${lesson.id}`} className="mt-2 self-start" leftIcon={<Play aria-hidden className="size-5" />}>
+              {t('common.start')}
+            </ButtonLink>
           </div>
         </section>
       )}

@@ -1,4 +1,4 @@
-import { BookOpenText, ClipboardList, PenLine, SpellCheck } from 'lucide-react';
+import { BookOpenText, ClipboardList, PenLine, Shuffle, SpellCheck } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { CardLink, LevelBadge, ListItem, SectionTitle } from '@/components/ui/Display';
 import { useCategories, useCategoryTitle, useLessonsByIds, useMockTest, usePassages, useWritingTasks } from '@/data/hooks';
@@ -53,6 +53,11 @@ export default function HomePage() {
             meta={grammarCount ? t('home.topicsCount', { count: grammarCount }) : undefined}
           />
         </div>
+      </section>
+
+      <section aria-labelledby="home-practice">
+        <SectionTitle id="home-practice">{t('home.practice')}</SectionTitle>
+        <CardLink to="/quiz/random" icon={<Shuffle />} title={t('quiz.randomTitle')} description={t('quiz.randomText', { count: 10 })} />
       </section>
 
       {startLessons.length > 0 && (

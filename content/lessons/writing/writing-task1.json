@@ -95,7 +95,7 @@
             { "key": "C", "text": "Cycling is healthier than driving." }
           ],
           "answer": ["B"],
-          "explanation": "Option B summarises the two main features. A is a single detail, and C is an opinion that the graph does not show."
+          "explanation": "The sentence beginning *Overall* summarises the two main features. The 2000 figure is a single detail, and *healthier than driving* is an opinion that the graph does not show."
         },
         {
           "type": "mcq",
@@ -243,7 +243,7 @@
             { "key": "C", "text": "Cycling was increased gradually." }
           ],
           "answer": ["B"],
-          "explanation": "An adverb (*gradually*) follows the verb. A needs the adjective *gradual*, and C wrongly uses the passive."
+          "explanation": "An adverb (*gradually*) follows the verb. *A gradually increase* needs the adjective *gradual*, and *was increased* wrongly uses the passive."
         },
         {
           "type": "mcq",

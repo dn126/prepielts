@@ -37,6 +37,7 @@ Inline markdown: `**bold**`, `*italic*`, `` `code` ``; blank line = new paragrap
 - `gap` / completion / `short_answer`: `answer` lists **every** acceptable variant (contractions, synonyms); set `word_limit` and make sure each variant fits it. One `___` per prompt.
 - `tfng` → `TRUE|FALSE|NOT GIVEN`; `ynng` → `YES|NO|NOT GIVEN`; no options.
 - `explanation` (≥10 chars) says **why**, referring to the rule.
+- Lesson MCQ options are **shuffled and re-lettered** in the quiz: never write "Option B…" or "A is too general" in an explanation — quote the option text instead (the validator rejects option letters).
 - Avoid questions with two defensible answers (e.g. `data` + singular/plural verb). Checking is case-insensitive.
 
 ## Passages

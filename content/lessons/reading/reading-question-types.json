@@ -196,7 +196,7 @@
             { "key": "C", "text": "Unfortunately, …" }
           ],
           "answer": ["C"],
-          "explanation": "*Unfortunately* is an evaluative word that expresses the writer's attitude; A and B report other people's views."
+          "explanation": "*Unfortunately* is an evaluative word that expresses the writer's attitude; *Critics claim* and *Some experts suggest* report other people's views."
         }
       ]
     },
@@ -477,7 +477,7 @@
             { "key": "C", "text": "A market was built in the town in 1850." }
           ],
           "answer": ["B"],
-          "explanation": "The reason follows *as*: farmers could send produce to city markets by rail. C reuses *market* and *1850* with a different meaning."
+          "explanation": "The reason follows *as*: farmers could send produce to city markets by rail. The option about a market built in 1850 reuses *market* and *1850* with a different meaning."
         },
         {
           "type": "mcq",

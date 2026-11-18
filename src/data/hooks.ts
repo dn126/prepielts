@@ -2,7 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import type { CategoryRow, Section } from '../content/schema';
 import { useData } from './DataProvider';
-import type { EssayInput, ProfilePatch } from './schema';
+import type { EssayInput, NewAttempt, ProfilePatch } from './schema';
 
 /*
  * TanStack Query hooks over useData(). Content keys start with 'content' (cached for the
@@ -168,5 +168,50 @@ export function useDeleteEssay() {
   return useMutation({
     mutationFn: (id: string) => repo.deleteEssay(id),
     onSuccess: () => qc.invalidateQueries({ queryKey: ['user', key, 'essays'] }),
+  });
+}
+
+export function useCategoryQuestions(categoryId: string | undefined) {
+  const { content } = useData();
+  return useQuery({
+    queryKey: ['content', 'questions', 'category', categoryId],
+    queryFn: () => content.questions({ categoryId: categoryId! }),
+    enabled: !!categoryId,
+  });
+}
+
+/** A new random set on every mount (not cached between visits). */
+export function useRandomQuestions(n: number, nonce: string) {
+  const { content } = useData();
+  return useQuery({ queryKey: ['content', 'random', n, nonce], queryFn: () => content.randomQuestions(n), staleTime: Infinity, gcTime: 0 });
+}
+
+export function usePassage(slug: string | undefined) {
+  const { content } = useData();
+  return useQuery({ queryKey: ['content', 'passage', slug], queryFn: () => content.passage(slug!), enabled: !!slug });
+}
+
+export function usePassageQuestions(passageId: string | undefined) {
+  const { content } = useData();
+  return useQuery({
+    queryKey: ['content', 'questions', 'passage', passageId],
+    queryFn: () => content.questions({ passageId: passageId! }),
+    enabled: !!passageId,
+  });
+}
+
+export function useAttempts() {
+  const { repo } = useData();
+  const key = useUserKey();
+  return useQuery({ queryKey: ['user', key, 'attempts'], queryFn: () => repo.attempts() });
+}
+
+export function useAddAttempt() {
+  const { repo } = useData();
+  const key = useUserKey();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (a: NewAttempt) => repo.addAttempt(a),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['user', key, 'attempts'] }),
   });
 }

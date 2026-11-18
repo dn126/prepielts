@@ -93,7 +93,7 @@
             { "key": "C", "text": "The scientist who discovered it was young." }
           ],
           "answer": ["A"],
-          "explanation": "In A, *that* is the object (the team wrote it), so it can be omitted. In B and C it is the subject."
+          "explanation": "In *The report that the team wrote*, *that* is the object (the team wrote it), so it can be omitted. In the other two sentences it is the subject."
         },
         {
           "type": "mcq",

@@ -31,12 +31,13 @@ R&W Prep — mobile-first PWA for IELTS Academic **Reading and Writing only** (n
 - Icon-only buttons use `IconButton` (label required); targets ≥48px; correct/incorrect always icon + text; no `text-align: justify`; nothing gesture-only.
 - Timers: `role="timer"`, announce via aria-live only at 5 minutes left and at 0. Apply `withExtraTime()` (+25 % setting) to every timer.
 - English learning content is wrapped in `lang="en"`. Atkinson Hyperlegible has no Cyrillic (falls back to Manrope) — expected.
-- Planned (stage 6): the quiz must shuffle MCQ options (seeded) and re-letter by position — authored answers are mostly "B".
+- The quiz (`src/lib/quiz.ts`) shuffles lesson MCQ options with a seed and re-letters them by position (authored answers are mostly "B"); passage options keep their order. Attempts store the original option key.
 
 ## Content rules
 
 - Original British English; nothing copied from Cambridge IELTS or websites. Reading passages: 700–900 words, no invented precise statistics or quotes from real people; every answer has `evidence` whose quote must appear verbatim in the cited paragraph. Task 1 chart data must be marked `hypothetical: true`.
 - `summary_kk`: 1–2 Kazakh sentences; the validator counts `.`, so avoid `...`, abbreviations and example sentences ending in a full stop.
+- Lesson MCQ explanations quote the option text, never the letter ("Option B…") — options are shuffled; the validator rejects letters.
 - Details and templates: `.claude/skills/content-authoring/SKILL.md`.
 
 ## Gotchas

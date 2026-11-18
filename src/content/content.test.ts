@@ -148,6 +148,24 @@ describe('grammar lesson template', () => {
     f['content/lessons/grammar/cat.json'] = { category_id: 'nope', lessons: [lesson()] };
     expect(buildContent(f).issues.map((i) => i.message).join()).toMatch(/unknown category/);
   });
+  it('MCQ explanations must not name option letters (options are shuffled)', () => {
+    const mcq = (explanation: string) => ({
+      type: 'mcq',
+      prompt: explanation,
+      options: [
+        { key: 'A', text: 'one' },
+        { key: 'B', text: 'two' },
+        { key: 'C', text: 'three' },
+      ],
+      answer: ['B'],
+      explanation,
+    });
+    const msgs = (e: string) => buildContent(files(lesson({ questions: [...lesson().questions.slice(0, 4), mcq(e)] }))).issues.map((i) => i.message).join();
+    for (const bad of ['Option B is right.', 'A is too general.', 'In C the verb is wrong.', 'A and C are facts.', 'Only B has a verb.'])
+      expect(msgs(bad), bad).toMatch(/option letter/);
+    for (const ok of ['A thesis gives a position.', 'The sentence with *have* is correct.', 'Use a past participle.'])
+      expect(msgs(ok), ok).not.toMatch(/option letter/);
+  });
   it('duplicate lesson ids are reported', () => {
     const f = { ...files(lesson()), 'content/lessons/grammar/cat2.json': { category_id: 'cat', lessons: [lesson()] } };
     expect(buildContent(f).issues.map((i) => i.message).join()).toMatch(/duplicate lesson/);

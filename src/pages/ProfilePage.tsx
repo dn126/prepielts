@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router';
-import { FileText, Heart, LogIn, LogOut, Palette, Trash2, UserPlus, UserRound } from 'lucide-react';
+import { FileText, Heart, History, LogIn, LogOut, Palette, Trash2, UserPlus, UserRound } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Button, ButtonLink } from '@/components/ui/Button';
@@ -9,7 +9,7 @@ import { Alert, Badge, Card, ListItem, SectionTitle, Skeleton } from '@/componen
 import { Dialog } from '@/components/ui/Dialog';
 import { A11ySettingsPanel, DisplaySettings } from '@/components/settings/Settings';
 import { useData } from '@/data/DataProvider';
-import { useEssays, useFavorites, useProfile, useUpdateProfile } from '@/data/hooks';
+import { useAttempts, useEssays, useFavorites, useProfile, useUpdateProfile } from '@/data/hooks';
 import { daysUntil, localIsoDate } from '@/lib/date';
 
 const BANDS = ['5', '5.5', '6', '6.5', '7', '7.5', '8', '8.5', '9'];
@@ -22,6 +22,7 @@ export default function ProfilePage() {
   const update = useUpdateProfile();
   const favs = useFavorites();
   const essays = useEssays();
+  const attempts = useAttempts();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState(false);
@@ -153,6 +154,12 @@ export default function ProfilePage() {
             leading={<FileText />}
             title={t('essay.myEssays')}
             badge={essays.data ? <Badge tone="primary">{essays.data.length}</Badge> : undefined}
+          />
+          <ListItem
+            to="/history"
+            leading={<History />}
+            title={t('history.title')}
+            badge={attempts.data ? <Badge tone="primary">{attempts.data.length}</Badge> : undefined}
           />
           <ListItem to="/ui-kit" leading={<Palette />} title={t('profile.uiKit')} subtitle={t('profile.uiKitText')} />
         </ul>

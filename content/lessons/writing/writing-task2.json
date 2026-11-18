@@ -208,7 +208,7 @@
             { "key": "C", "text": "I believe that university education should be free only for students from low-income families." }
           ],
           "answer": ["C"],
-          "explanation": "Only option C states the writer's own position. A and B announce the topic without answering the question."
+          "explanation": "Only the sentence beginning *I believe* states the writer's own position. The other two announce the topic without answering the question."
         },
         {
           "type": "mcq",
@@ -330,7 +330,7 @@
             { "key": "C", "text": "In my opinion, …" }
           ],
           "answer": ["A"],
-          "explanation": "*Supporters … claim* reports what other people think; B and C express the writer's own view."
+          "explanation": "*Supporters … claim* reports what other people think; *I am convinced* and *In my opinion* express the writer's own view."
         },
         {
           "type": "mcq",
@@ -550,7 +550,7 @@
             { "key": "C", "text": "Supermarkets could be required to donate unsold food to charities." }
           ],
           "answer": ["C"],
-          "explanation": "Option C says who should act (supermarkets) and how (donating unsold food)."
+          "explanation": "The supermarket option says who should act (supermarkets) and how (donating unsold food)."
         },
         {
           "type": "gap",
@@ -656,7 +656,7 @@
             { "key": "C", "text": "There are many reasons why this happens." }
           ],
           "answer": ["B"],
-          "explanation": "Option B gives a direct evaluation. C answers a *why* question, and A is background information."
+          "explanation": "*On balance, I believe …* gives a direct evaluation. *There are many reasons* answers a *why* question, and the invention of smartphones is background information."
         },
         {
           "type": "mcq",
@@ -771,7 +771,7 @@
             { "key": "C", "text": "There are many types of public transport." }
           ],
           "answer": ["B"],
-          "explanation": "A thesis gives the writer's position. A and C are facts that do not answer any question."
+          "explanation": "A thesis gives the writer's position. The other two sentences are facts that do not answer any question."
         },
         {
           "type": "mcq",
