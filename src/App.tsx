@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider, type RouteObject } from 'react-router';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { A11yProvider } from '@/lib/A11yProvider';
+import { DataProvider } from '@/data/DataProvider';
 import { AppShell } from '@/components/layout/AppShell';
 import { Skeleton } from '@/components/ui/Display';
 import { ErrorPage, NotFoundPage, Placeholder } from '@/pages/StatusPages';
@@ -40,9 +41,11 @@ const router = createBrowserRouter(routes);
 export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <A11yProvider>
-        <RouterProvider router={router} />
-      </A11yProvider>
+      <DataProvider>
+        <A11yProvider>
+          <RouterProvider router={router} />
+        </A11yProvider>
+      </DataProvider>
     </QueryClientProvider>
   );
 }

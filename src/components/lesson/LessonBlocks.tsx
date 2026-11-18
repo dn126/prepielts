@@ -32,6 +32,9 @@ export function LessonBlock({ block }: { block: Block }) {
       return <MistakesBlock block={block} />;
     case 'tip':
       return <TipBlock block={block} />;
+    default:
+      // guide blocks (steps, structure, phrases, sample, checklist, chart) are rendered from stage 4
+      return null;
   }
 }
 

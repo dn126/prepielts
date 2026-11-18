@@ -1,0 +1,27 @@
+[
+  { "id": "nouns", "section": "grammar", "slug": "nouns", "title": "Nouns", "title_kk": "Зат есімдер", "title_ru": "Существительные", "icon": "box", "sort_order": 1 },
+  { "id": "articles-determiners", "section": "grammar", "slug": "articles-determiners", "title": "Articles & Determiners", "title_kk": "Артикльдер мен анықтауыштар", "title_ru": "Артикли и детерминативы", "icon": "a-large-small", "sort_order": 2 },
+  { "id": "pronouns", "section": "grammar", "slug": "pronouns", "title": "Pronouns", "title_kk": "Есімдіктер", "title_ru": "Местоимения", "icon": "user-round", "sort_order": 3 },
+  { "id": "present-tenses", "section": "grammar", "slug": "present-tenses", "title": "Present tenses", "title_kk": "Осы шақтар", "title_ru": "Настоящие времена", "icon": "clock-3", "sort_order": 4 },
+  { "id": "past-tenses", "section": "grammar", "slug": "past-tenses", "title": "Past tenses", "title_kk": "Өткен шақтар", "title_ru": "Прошедшие времена", "icon": "history", "sort_order": 5 },
+  { "id": "future-forms", "section": "grammar", "slug": "future-forms", "title": "Future forms", "title_kk": "Келер шақ формалары", "title_ru": "Формы будущего времени", "icon": "calendar-clock", "sort_order": 6 },
+  { "id": "perfect-tenses", "section": "grammar", "slug": "perfect-tenses", "title": "Perfect tenses", "title_kk": "Perfect шақтары", "title_ru": "Времена группы Perfect", "icon": "check-check", "sort_order": 7 },
+  { "id": "modal-verbs", "section": "grammar", "slug": "modal-verbs", "title": "Modal verbs", "title_kk": "Модаль етістіктер", "title_ru": "Модальные глаголы", "icon": "scale", "sort_order": 8 },
+  { "id": "passive-voice", "section": "grammar", "slug": "passive-voice", "title": "Passive voice", "title_kk": "Ырықсыз етіс", "title_ru": "Страдательный залог", "icon": "repeat-2", "sort_order": 9 },
+  { "id": "conditionals", "section": "grammar", "slug": "conditionals", "title": "Conditionals", "title_kk": "Шартты сөйлемдер", "title_ru": "Условные предложения", "icon": "git-branch", "sort_order": 10 },
+  { "id": "relative-clauses", "section": "grammar", "slug": "relative-clauses", "title": "Relative clauses", "title_kk": "Анықтауыш бағыныңқы сөйлемдер", "title_ru": "Определительные придаточные", "icon": "link-2", "sort_order": 11 },
+  { "id": "adjectives-comparisons", "section": "grammar", "slug": "adjectives-comparisons", "title": "Adjectives & Comparisons", "title_kk": "Сын есімдер және салыстыру", "title_ru": "Прилагательные и сравнение", "icon": "bar-chart-3", "sort_order": 12 },
+  { "id": "adverbs", "section": "grammar", "slug": "adverbs", "title": "Adverbs", "title_kk": "Үстеулер", "title_ru": "Наречия", "icon": "gauge", "sort_order": 13 },
+  { "id": "prepositions", "section": "grammar", "slug": "prepositions", "title": "Prepositions", "title_kk": "Предлогтар", "title_ru": "Предлоги", "icon": "move-right", "sort_order": 14 },
+  { "id": "gerund-infinitive", "section": "grammar", "slug": "gerund-infinitive", "title": "Gerund & Infinitive", "title_kk": "Герундий және инфинитив", "title_ru": "Герундий и инфинитив", "icon": "footprints", "sort_order": 15 },
+  { "id": "linking-cohesion", "section": "grammar", "slug": "linking-cohesion", "title": "Linking words & Cohesion", "title_kk": "Байланыстырғыш сөздер және байланыс", "title_ru": "Связки и связность", "icon": "link", "sort_order": 16 },
+  { "id": "sentence-structure", "section": "grammar", "slug": "sentence-structure", "title": "Sentence structure", "title_kk": "Сөйлем құрылымы", "title_ru": "Структура предложения", "icon": "blocks", "sort_order": 17 },
+  { "id": "punctuation", "section": "grammar", "slug": "punctuation", "title": "Punctuation & Capitalisation", "title_kk": "Тыныс белгілері және бас әріп", "title_ru": "Пунктуация и заглавные буквы", "icon": "quote", "sort_order": 18 },
+
+  { "id": "writing-basics", "section": "writing", "slug": "basics", "title": "Writing basics", "title_kk": "Writing негіздері", "title_ru": "Основы Writing", "icon": "notebook-pen", "sort_order": 1 },
+  { "id": "writing-task1", "section": "writing", "slug": "task1", "title": "Task 1: charts and diagrams", "title_kk": "Task 1: графиктер мен диаграммалар", "title_ru": "Task 1: графики и диаграммы", "icon": "chart-line", "sort_order": 2 },
+  { "id": "writing-task2", "section": "writing", "slug": "task2", "title": "Task 2: essays", "title_kk": "Task 2: эссе", "title_ru": "Task 2: эссе", "icon": "file-text", "sort_order": 3 },
+
+  { "id": "reading-skills", "section": "reading", "slug": "skills", "title": "Reading skills", "title_kk": "Reading дағдылары", "title_ru": "Навыки чтения", "icon": "scan-search", "sort_order": 1 },
+  { "id": "reading-question-types", "section": "reading", "slug": "question-types", "title": "Question types", "title_kk": "Сұрақ түрлері", "title_ru": "Типы вопросов", "icon": "list-checks", "sort_order": 2 }
+]

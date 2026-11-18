@@ -5,6 +5,13 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import path from 'node:path';
 
+// The service_role key bypasses RLS: it must never reach the browser bundle.
+for (const [k, v] of Object.entries(process.env)) {
+  if (k.startsWith('VITE_') && (/service_role/i.test(k) || (v && v === process.env.SUPABASE_SERVICE_ROLE_KEY))) {
+    throw new Error(`${k} would expose the Supabase service_role key to the client. Remove it.`);
+  }
+}
+
 export default defineConfig({
   resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src') } },
   plugins: [

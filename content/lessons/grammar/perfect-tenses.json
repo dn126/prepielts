@@ -1,0 +1,140 @@
+{
+  "category_id": "perfect-tenses",
+  "lessons": [
+    {
+      "id": "present-perfect",
+      "title": "Present Perfect",
+      "level": "B1",
+      "summary_kk": "Present Perfect өткендегі әрекеттің қазіргі нәтижесін немесе осы уақытқа дейін жалғасып келе жатқан кезеңді білдіреді. IELTS Writing-те ол жалпы өзгерістер мен трендтерді сипаттауда жиі қолданылады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The present perfect connects the past with the present. It tells us that something happened at some time before now, or that a situation started in the past and continues up to now.\n\nThe exact time is not stated, because it is not important or not known. What matters is the **result now** or the **period up to now**."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "have / has + past participle (V3)",
+          "body": "Use **has** with *he, she, it* and singular nouns (*the population has grown*). Use **have** with *I, you, we, they* and plural nouns (*prices have risen*).\n\nRegular verbs add *-ed* (*increase → increased*). Irregular verbs have their own past participle (*grow → grown, fall → fallen, rise → risen*)."
+        },
+        {
+          "type": "table",
+          "caption": "Present perfect: form",
+          "headers": ["Subject", "Positive", "Negative", "Question"],
+          "rows": [
+            ["I / you / we / they", "have studied", "have not (haven't) studied", "Have they studied?"],
+            ["he / she / it", "has studied", "has not (hasn't) studied", "Has she studied?"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "When to use it",
+          "body": "**1. Result now.** A past action with a result in the present: *The government has introduced a new tax* (the tax exists now).\n\n**2. Unfinished period.** With *since* (a starting point) and *for* (a length of time): *Car ownership has doubled since 1990.*\n\n**3. Experience and progress so far.** With *ever, never, so far, up to now, already, yet*: *Few studies have examined this question so far.*\n\nDo **not** use the present perfect with finished time expressions such as *yesterday, last year, in 2015, two years ago*. Use the past simple with them."
+        },
+        {
+          "type": "table",
+          "caption": "Time expressions",
+          "headers": ["Present perfect", "Past simple"],
+          "rows": [
+            ["since 2010, for ten years", "in 2010, ten years ago"],
+            ["so far, up to now, over the past decade", "last year, yesterday, in the 1990s"],
+            ["ever, never, already, yet", "at that time, then, when it happened"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Average temperatures in many regions **have risen** over the past century.", "note": "*over the past century* — a period up to now" },
+            { "en": "Several researchers **have questioned** the reliability of these results.", "note": "Result now: the doubt still exists" },
+            { "en": "The number of online courses **has grown** rapidly in recent years.", "note": "*the number* is singular → *has*" },
+            { "en": "The city council **has not yet decided** how to fund the new metro line." },
+            { "en": "**Have** governments **done** enough to reduce plastic waste?" },
+            { "en": "Since the factory closed, unemployment in the town **has remained** high.", "note": "*since* + an event that started the period" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The population has increased in 2015.", "right": "The population increased in 2015.", "why": "A finished time (*in 2015*) needs the past simple." },
+            { "wrong": "Prices have rose sharply.", "right": "Prices have risen sharply.", "why": "Use the past participle (V3): *rise – rose – risen*." },
+            { "wrong": "The town has had a library since ten years.", "right": "The town has had a library for ten years.", "why": "*for* + a length of time; *since* + a starting point." },
+            { "wrong": "The number of students have increased.", "right": "The number of students has increased.", "why": "The subject is *the number* (singular), so use *has*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "**Writing Task 1:** if the graph shows only past dates (*from 1990 to 2010*), use the past simple. The present perfect fits only when the data reaches the present.\n\n**Writing Task 2:** the present perfect is useful in the introduction to describe a current trend: *In recent decades, remote work has become increasingly common.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Since 2010, the number of electric cars ___ dramatically.",
+          "options": [
+            { "key": "A", "text": "increased" },
+            { "key": "B", "text": "has increased" },
+            { "key": "C", "text": "is increasing" },
+            { "key": "D", "text": "had increased" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Since 2010* describes a period that continues up to now, and *the number* is singular, so we use *has increased*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The survey ___ in 2019 and included two thousand participants.",
+          "options": [
+            { "key": "A", "text": "has been carried out" },
+            { "key": "B", "text": "was carried out" },
+            { "key": "C", "text": "has carried out" }
+          ],
+          "answer": ["B"],
+          "explanation": "*In 2019* is a finished time, so the past simple passive is needed: *was carried out*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form of the verb in brackets: Researchers ___ (not / find) a cure for the disease yet.",
+          "answer": ["have not found", "haven't found"],
+          "word_limit": 3,
+          "explanation": "*yet* in a negative sentence points to the present perfect. The subject is plural, so: *have not found* (or *haven't found*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The company has opened a new office last month." },
+            { "key": "B", "text": "The company opened a new office last month." },
+            { "key": "C", "text": "The company has open a new office last month." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Last month* is a finished time, so we need the past simple. Option C also uses the wrong verb form (*open* instead of *opened*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *for* or *since*: Air quality in the capital has improved ___ the new law was introduced.",
+          "answer": ["since"],
+          "word_limit": 1,
+          "explanation": "*since* is followed by a starting point (a date or an event); *for* is followed by a length of time."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Prices have ___ steadily over the past decade.",
+          "options": [
+            { "key": "A", "text": "rose" },
+            { "key": "B", "text": "risen" },
+            { "key": "C", "text": "rised" }
+          ],
+          "answer": ["B"],
+          "explanation": "The past participle of *rise* is *risen* (rise – rose – risen). The form *rised* does not exist."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form of the verb in brackets: The number of international students ___ (grow) every year since 2015.",
+          "answer": ["has grown", "has been growing"],
+          "word_limit": 3,
+          "explanation": "The subject *the number* is singular and *since 2015* marks a period up to now, so we use *has grown*. *Has been growing* is also correct, because it stresses that the change is continuous."
+        }
+      ]
+    }
+  ]
+}

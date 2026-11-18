@@ -23,22 +23,198 @@ Without `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` the app runs in **demo mo
 | `npm run icons` | regenerate favicon / PWA icons from `public/logo.svg` |
 | `npm run lint` | ESLint |
 
-## Structure (stage 1)
+## Backend: Supabase or demo mode
+
+| Mode | When | Content | User data & auth |
+| --- | --- | --- | --- |
+| **demo** | `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` empty | `content/**/*.json`, bundled as lazy chunks | `localStorage` (accounts hashed with PBKDF2) |
+| **supabase** | both variables set | Postgres tables (filled by `npm run seed`) | Supabase Auth + tables protected by RLS |
+
+Both modes implement the same interfaces (`src/data/types.ts`: `ContentRepo`, `UserRepo`, `AuthService`),
+so the UI never knows which backend it talks to. A guest's favorites, history and essays are moved into the
+account after sign-up/sign-in (`src/data/migrate.ts`, idempotent).
+
+### Connecting Supabase
+
+1. Create a project at supabase.com → *Project Settings → API*.
+2. Run the migration: SQL editor → paste `supabase/migrations/20261118000001_init.sql`
+   (or `npx supabase link && npx supabase db push`).
+3. Copy `.env.example` to `.env.local` and fill in `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` and
+   `SUPABASE_SERVICE_ROLE_KEY`.
+4. `npm run seed` — validates all content with Zod and upserts it (rows removed from `content/` are deleted).
+
+`SUPABASE_SERVICE_ROLE_KEY` is read only by the Node seed script. The Vite config refuses to build if it is
+exposed through a `VITE_` variable.
+
+| Command | What it does |
+| --- | --- |
+| `npm run content:check` | validate `content/` and print statistics (no network) |
+| `npm run seed` | validate and upload content to Supabase |
+| `npm run seed -- --sql` | validate and write `supabase/seed.sql` (for `supabase db reset`) |
+
+### Content layout
+
+```
+content/categories.json                    sections (grammar / writing / reading)
+content/lessons/<section>/<category>.json  { category_id, lessons: [...] } — blocks + questions
+content/passages/<id>.json                 paragraphs A, B, C… + question groups with evidence
+content/writing-tasks.json                 Task 1 (with hypothetical chart_data) and Task 2 prompts
+content/word-lists.json                    linking / trend / informal→formal / synonyms
+content/mock-tests.json                    full Reading test: 3 passages, 40 questions
+```
+
+Validation (`src/content/schema.ts`, `src/content/bundle.ts`) rejects, among other things: a grammar lesson
+without rule / examples / table / mistakes / tip blocks, fewer than 5 examples, fewer or more than 5–8
+questions, a question without an explanation, an MCQ answer that is not an option, an accepted answer longer
+than its word limit, a passage outside 700–900 words or with fewer than 13 questions or 3 types, and **an
+evidence quote that does not appear in the cited paragraph**.
+
+### Database
+
+RLS: content tables are readable by everyone and writable only with the service role; `profiles`,
+`favorites`, `attempts` and `essays` are visible only to their owner. `scripts/db.test.ts` runs the real
+migration on PGlite (Postgres in WASM) and checks the policies, triggers and constraints.
+
+```mermaid
+erDiagram
+  AUTH_USERS ||--|| PROFILES : "trigger creates"
+  AUTH_USERS ||--o{ FAVORITES : has
+  AUTH_USERS ||--o{ ATTEMPTS : has
+  AUTH_USERS ||--o{ ESSAYS : writes
+  CATEGORIES ||--o{ LESSONS : contains
+  CATEGORIES ||--o{ QUESTIONS : "category test"
+  LESSONS ||--o{ QUESTIONS : "self-check"
+  PASSAGES ||--o{ QUESTIONS : "reading"
+  LESSONS ||--o{ FAVORITES : "♡"
+  LESSONS ||--o{ WRITING_TASKS : "guide for"
+  WRITING_TASKS ||--o{ ESSAYS : "answered by"
+  MOCK_TESTS }o--|{ PASSAGES : "3 passages"
+
+  PROFILES {
+    uuid id PK "= auth.uid()"
+    text display_name
+    numeric target_band
+    date exam_date
+    text ui_lang
+    jsonb a11y
+    timestamptz created_at
+  }
+  CATEGORIES {
+    text id PK
+    text section "grammar|writing|reading"
+    text slug
+    text title
+    text title_kk
+    text title_ru
+    text icon
+    int sort_order
+  }
+  LESSONS {
+    text id PK
+    text category_id FK
+    text slug
+    text title
+    text level "A2-C1"
+    text summary_kk
+    jsonb blocks
+    int read_minutes
+    int sort_order
+  }
+  QUESTIONS {
+    text id PK
+    text lesson_id FK
+    text category_id FK
+    text passage_id FK
+    text type
+    text prompt
+    jsonb options
+    jsonb answer
+    int word_limit
+    text explanation
+    jsonb evidence
+    text group_key
+    text instructions
+    int sort_order
+  }
+  PASSAGES {
+    text id PK
+    text slug
+    text title
+    text topic
+    text level
+    text body_md
+    int word_count
+    int minutes
+    bool is_mock
+  }
+  WRITING_TASKS {
+    text id PK
+    text task
+    text type
+    text topic
+    text prompt
+    jsonb chart_data
+    int min_words
+    text guide_lesson_id FK
+  }
+  WORD_LISTS {
+    text id PK
+    text kind "linking|trend|informal|synonyms"
+    jsonb data
+  }
+  MOCK_TESTS {
+    text id PK
+    text title
+    text_array passage_ids
+    int minutes
+  }
+  FAVORITES {
+    uuid user_id PK
+    text lesson_id PK
+    timestamptz created_at
+  }
+  ATTEMPTS {
+    uuid id PK
+    uuid user_id FK
+    text kind
+    text ref_id
+    int score
+    int total
+    jsonb answers
+    int duration_sec
+    timestamptz created_at
+  }
+  ESSAYS {
+    uuid id PK
+    uuid user_id FK
+    text task_id FK
+    text text
+    int word_count
+    int duration_sec
+    jsonb checks
+    text status
+    timestamptz updated_at
+  }
+```
+
+## Structure
 
 ```
 public/logo.svg, favicon.*, icons/   brand + PWA icons (generated by scripts/gen-icons.mjs)
+content/                              learning content (JSON, validated by Zod)
+supabase/migrations/                  schema, RLS, triggers, functions
+scripts/seed.ts, sql.ts, db.test.ts   seed / SQL generation / database tests
+src/content/                          content schemas, bundle validation, sources → rows
+src/data/                             repositories (demo + Supabase), auth, guest migration, search
 src/styles/tokens.css                 colour tokens: light, dark, high-contrast (+dark), Atkinson font
 src/i18n/{kk,ru}.json                 all UI strings (Kazakh default, Russian)
-src/lib/a11y.ts, A11yProvider.tsx     accessibility settings (text size, line height, font, contrast,
-                                      theme, reduced motion, +25 % time, TTS rate)
+src/lib/a11y.ts, A11yProvider.tsx     accessibility settings
 src/components/ui/*                   UI Kit components
-src/components/lesson/*               lesson blocks (rule / examples / table / mistakes / tip)
+src/components/lesson/*               lesson blocks
 src/components/layout/*               app shell, tab bar, skip link, offline banner, page header
-src/pages/UiKitPage.tsx               /ui-kit — every component and variant
+src/pages/                            screens (/ui-kit lists every component)
 e2e/                                  Playwright + axe
 ```
-
-Full documentation (Supabase, seed, ER diagram, deploy) is added in later stages.
 
 ## Notes
 
