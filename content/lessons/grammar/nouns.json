@@ -1,0 +1,575 @@
+{
+  "category_id": "nouns",
+  "lessons": [
+    {
+      "id": "noun-gender",
+      "title": "Gender in nouns",
+      "level": "A2",
+      "summary_kk": "Ағылшын тілінде зат есімнің грамматикалық тегі жоқ, ер немесе әйел жынысы тек сөздің мағынасынан білінеді. Академиялық жазылымда гендерлік бейтарап сөздер мен they есімдігі жиі қолданылады.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "English nouns have **no grammatical gender**. Articles and adjectives never change: *a young doctor* can be a man or a woman.\n\nGender is only part of the **meaning** of some nouns, such as *man / woman*, *father / mother* or *king / queen*. In modern academic English, writers prefer gender-neutral words."
+        },
+        {
+          "type": "rule",
+          "title": "Pronouns for people, things and organisations",
+          "body": "Use *he* or *she* when you know the person's sex. When the sex is unknown or not important, use singular **they**: *Each student must submit their essay by Friday.*\n\nUse **it** for things, organisations and countries: *The company has increased its profits.*"
+        },
+        {
+          "type": "table",
+          "caption": "Gender-neutral alternatives",
+          "headers": ["Older or gendered word", "Neutral word (preferred in academic writing)"],
+          "rows": [
+            ["chairman", "chair, chairperson"],
+            ["policeman / policewoman", "police officer"],
+            ["fireman", "firefighter"],
+            ["businessman", "business person, executive"],
+            ["mankind", "humanity, people"],
+            ["steward / stewardess", "flight attendant"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Every applicant must provide **their** passport number.", "note": "singular *they*: the sex is not known" },
+            { "en": "The **chair** of the committee opened the meeting." },
+            { "en": "**Police officers** in the city now patrol on bicycles." },
+            { "en": "The university has changed **its** admission policy.", "note": "an organisation → *it / its*" },
+            { "en": "**Humanity** faces several global challenges, such as climate change." },
+            { "en": "My sister is a **doctor**, and my brother is a **nurse**.", "note": "the same nouns are used for men and women" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The government announced her new budget.", "right": "The government announced its new budget.", "why": "Organisations and countries are *it* in academic English." },
+            { "wrong": "A student should check his work carefully.", "right": "A student should check their work carefully.", "why": "For a person in general, use singular *they* or a plural: *Students should check their work.*" },
+            { "wrong": "She is a very good doctress.", "right": "She is a very good doctor.", "why": "*Doctor* is used for both men and women." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, write about people in general with plural nouns (*Students who work part-time…*) or with singular *they*. This sounds natural and avoids the heavy *he or she*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the gender-neutral word: The ___ of the board resigned last week.",
+          "options": [
+            { "key": "A", "text": "chairman" },
+            { "key": "B", "text": "chairperson" },
+            { "key": "C", "text": "chairwoman" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Chairperson* (or *chair*) does not show the person's sex, so it is the neutral choice."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The company has doubled ___ profits.",
+          "options": [
+            { "key": "A", "text": "her" },
+            { "key": "B", "text": "his" },
+            { "key": "C", "text": "its" }
+          ],
+          "answer": ["C"],
+          "explanation": "A company is not a person, and the verb *has* is singular, so we use *its*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the gender-neutral pronoun: Each participant completed ___ questionnaire alone.",
+          "answer": ["their"],
+          "word_limit": 1,
+          "explanation": "When the sex of a person is unknown, modern English uses singular *they / their*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word is gender-neutral?",
+          "options": [
+            { "key": "A", "text": "fireman" },
+            { "key": "B", "text": "firefighter" },
+            { "key": "C", "text": "firewoman" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Firefighter* describes the job without showing whether the person is a man or a woman."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The country has reduced ___ dependence on imported gas.",
+          "options": [
+            { "key": "A", "text": "her" },
+            { "key": "B", "text": "its" },
+            { "key": "C", "text": "it's" }
+          ],
+          "answer": ["B"],
+          "explanation": "In academic English a country is *it*, and the possessive is *its* (no apostrophe). *It's* means *it is*."
+        }
+      ]
+    },
+    {
+      "id": "plural-nouns",
+      "title": "Plural nouns",
+      "level": "A2",
+      "summary_kk": "Ағылшын зат есімдерінің көпше түрі көбіне -s немесе -es жалғауы арқылы жасалады, бірақ ерекше формалар да бар. Академиялық мәтіндерде criterion – criteria, analysis – analyses сияқты латын және грек сөздері жиі кездеседі.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Most English nouns form the plural with **-s**. Some endings change the spelling, and a small group of common nouns are irregular.\n\nAcademic texts also use plurals from Latin and Greek, such as *criteria* and *phenomena*. Examiners notice errors with them quickly."
+        },
+        {
+          "type": "rule",
+          "title": "Spelling rules",
+          "body": "Add **-es** after *-s, -ss, -sh, -ch, -x, -z*: *tax → taxes*. Change consonant + **y** to **-ies**: *city → cities*, but vowel + y just adds -s: *survey → surveys*.\n\nSome nouns ending in *-f / -fe* change to **-ves** (*life → lives*), but not all (*roof → roofs, belief → beliefs*)."
+        },
+        {
+          "type": "table",
+          "caption": "Plural spelling rules",
+          "headers": ["Ending", "Rule", "Examples"],
+          "rows": [
+            ["most nouns", "+ s", "student → students, rate → rates"],
+            ["-s, -ss, -sh, -ch, -x, -z", "+ es", "bus → buses, tax → taxes, branch → branches"],
+            ["consonant + y", "y → ies", "city → cities, study → studies"],
+            ["vowel + y", "+ s", "survey → surveys, day → days"],
+            ["-f / -fe (some nouns)", "f → ves", "life → lives, half → halves (but roof → roofs)"],
+            ["-o (some nouns)", "+ es", "potato → potatoes, hero → heroes (but photo → photos)"]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Irregular and academic plurals",
+          "headers": ["Singular", "Plural"],
+          "rows": [
+            ["person", "people"],
+            ["child", "children"],
+            ["woman", "women"],
+            ["species", "species"],
+            ["phenomenon", "phenomena"],
+            ["criterion", "criteria"],
+            ["analysis", "analyses"],
+            ["hypothesis", "hypotheses"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Many **cities** have introduced charges for driving in the centre." },
+            { "en": "Two **analyses** of the same data produced different results." },
+            { "en": "Several **species** of birds have returned to the area.", "note": "*species* is the same in the singular and the plural" },
+            { "en": "The **criteria** for the scholarship are listed below.", "note": "*criteria* is plural, so the verb is *are*" },
+            { "en": "**Children** in rural areas often travel long distances to school." },
+            { "en": "The study compared the **lives** of workers in three countries." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Many peoples think that exams are stressful.", "right": "Many people think that exams are stressful.", "why": "*People* is already plural. (*Peoples* means nations or ethnic groups.)" },
+            { "wrong": "This criteria is important.", "right": "This criterion is important.", "why": "*Criterion* is singular; *criteria* is plural." },
+            { "wrong": "The number of childs increased.", "right": "The number of children increased.", "why": "*Child* has an irregular plural: *children*." },
+            { "wrong": "Two survies were conducted.", "right": "Two surveys were conducted.", "why": "After a vowel + y, just add -s." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Check plurals after numbers and quantity words in Task 1: *three categories, several countries, both age groups*. A missing -s is one of the most frequent grammar errors examiners see."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gap",
+          "prompt": "Write the plural: one hypothesis → two ___",
+          "answer": ["hypotheses"],
+          "word_limit": 1,
+          "explanation": "Greek nouns ending in *-is* change to *-es* in the plural: *hypothesis → hypotheses*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The ___ for selecting participants were clearly explained.",
+          "options": [
+            { "key": "A", "text": "criterion" },
+            { "key": "B", "text": "criterias" },
+            { "key": "C", "text": "criteria" }
+          ],
+          "answer": ["C"],
+          "explanation": "The verb *were* is plural, so we need the plural *criteria*. *Criterias* does not exist."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the plural: one city → several ___",
+          "answer": ["cities"],
+          "word_limit": 1,
+          "explanation": "Consonant + y changes to *-ies*: *city → cities*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Many womans now work in engineering." },
+            { "key": "B", "text": "Many women now work in engineering." },
+            { "key": "C", "text": "Many woman now work in engineering." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Woman* has an irregular plural: *women*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the plural: one survey → two ___",
+          "answer": ["surveys"],
+          "word_limit": 1,
+          "explanation": "After a vowel + y we only add -s: *survey → surveys*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which plural is correct?",
+          "options": [
+            { "key": "A", "text": "photoes" },
+            { "key": "B", "text": "photos" },
+            { "key": "C", "text": "photo's" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Photo* only adds -s. An apostrophe is never used to make a plural."
+        }
+      ]
+    },
+    {
+      "id": "countable-uncountable",
+      "title": "Countable and uncountable nouns",
+      "level": "B1",
+      "summary_kk": "Саналатын зат есімдердің көпше түрі болады, ал саналмайтын зат есімдер (information, advice, research) көпше түрде қолданылмайды. Олармен бірге қолданылатын сөздер де әртүрлі: many, few – саналатын, much, little – саналмайтын.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Countable** nouns are things we can count: *one student, two students*. **Uncountable** nouns are substances, ideas and groups of things that we see as a whole: *water, information, equipment*.\n\nUncountable nouns have **no plural**, take **no a/an** and use a **singular verb**: *The information is correct.*"
+        },
+        {
+          "type": "rule",
+          "title": "Words that go with each type",
+          "body": "Countable: *a / an, many, a few, few, fewer, a number of*.\n\nUncountable: *much, a little, little, less, an amount of*.\n\nBoth: *some, any, a lot of, most, all, no*."
+        },
+        {
+          "type": "table",
+          "caption": "Countable or uncountable?",
+          "headers": ["Countable", "Uncountable"],
+          "rows": [
+            ["a / an, one, two", "no article, or *some*"],
+            ["many, a few, few", "much, a little, little"],
+            ["a number of", "an amount of"],
+            ["fewer (cars)", "less (traffic)"]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Common uncountable nouns in IELTS",
+          "headers": ["Uncountable noun", "How to talk about one item"],
+          "rows": [
+            ["advice", "a piece of advice, a tip"],
+            ["information", "a piece of information, a fact"],
+            ["research", "a study, a research project"],
+            ["equipment", "a piece of equipment, a device"],
+            ["evidence", "a piece of evidence"],
+            ["accommodation", "a flat, a room, a place to stay"],
+            ["work", "a job, a task"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The report provides useful **information** about energy use." },
+            { "en": "There is little **evidence** that the policy has worked." },
+            { "en": "**Fewer** people use public transport at weekends.", "note": "*fewer* + plural countable noun" },
+            { "en": "The **amount of** waste produced by households has fallen.", "note": "*amount* + uncountable noun" },
+            { "en": "Recent **research** suggests that sleep improves memory." },
+            { "en": "The laboratory bought several new **pieces of equipment**." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The teacher gave us many advices.", "right": "The teacher gave us a lot of advice.", "why": "*Advice* is uncountable: no plural and no *many*." },
+            { "wrong": "There were less cars on the road.", "right": "There were fewer cars on the road.", "why": "Use *fewer* with plural countable nouns." },
+            { "wrong": "The number of pollution increased.", "right": "The level of pollution increased.", "why": "*Pollution* is uncountable, so use *level* or *amount*, not *number*." },
+            { "wrong": "Researches show that exercise helps.", "right": "Research shows that exercise helps.", "why": "*Research* is uncountable; for countable meaning say *studies show*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 1 often needs *the number of* (countable: *the number of tourists*) or *the amount of* (uncountable: *the amount of electricity*). Check the noun before you choose."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The ___ of water used by farms has increased.",
+          "options": [
+            { "key": "A", "text": "number" },
+            { "key": "B", "text": "amount" },
+            { "key": "C", "text": "many" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Water* is uncountable, so we say *the amount of water*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Recent researches show that diet affects mood." },
+            { "key": "B", "text": "Recent research shows that diet affects mood." },
+            { "key": "C", "text": "A recent research show that diet affects mood." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Research* is uncountable: no plural, no *a*, and a singular verb (*shows*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *fewer* or *less*: The new model uses ___ energy than the old one.",
+          "answer": ["less"],
+          "word_limit": 1,
+          "explanation": "*Energy* is uncountable, so we use *less*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *fewer* or *less*: There have been ___ accidents on this road since the speed limit was lowered.",
+          "answer": ["fewer"],
+          "word_limit": 1,
+          "explanation": "*Accidents* is a plural countable noun, so we use *fewer*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which noun is uncountable?",
+          "options": [
+            { "key": "A", "text": "survey" },
+            { "key": "B", "text": "equipment" },
+            { "key": "C", "text": "device" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Equipment* is uncountable (*a piece of equipment*). *Survey* and *device* are countable."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The tutor gave me ___ useful advice before the exam.",
+          "options": [
+            { "key": "A", "text": "a" },
+            { "key": "B", "text": "some" },
+            { "key": "C", "text": "many" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Advice* is uncountable, so we can use *some* but not *a* or *many*."
+        }
+      ]
+    },
+    {
+      "id": "compound-nouns",
+      "title": "Compound nouns",
+      "level": "B1",
+      "summary_kk": "Құрама зат есім екі сөзден тұрады, мұнда негізгі мағына соңғы сөзде болады, ал бірінші сөз оны сипаттайды. Мысалы, life expectancy, unemployment rate сияқты тіркестер Task 1 сөйлемдерін қысқа әрі академиялық етеді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A compound noun joins two (sometimes three) words into one idea: *bus stop, energy consumption, life expectancy*.\n\nCompound nouns are very common in academic and Task 1 writing because they say a lot in few words."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "describing noun + main noun",
+          "body": "The **second** noun is the main noun; the first noun describes it. *A water bottle* is a kind of bottle.\n\nThe first noun is usually **singular**: *a shoe shop*, not *a shoes shop*. Only the second noun becomes plural: *bus stops, car parks*. With numbers, use a hyphen and a singular noun: *a five-year plan*."
+        },
+        {
+          "type": "table",
+          "caption": "Useful compound nouns by topic",
+          "headers": ["Topic", "Compound nouns"],
+          "rows": [
+            ["Environment", "greenhouse gases, carbon emissions, energy consumption, waste disposal"],
+            ["Society", "birth rate, life expectancy, crime rate, living standards"],
+            ["Work", "job security, labour market, working hours, unemployment rate"],
+            ["Cities", "traffic congestion, public transport, housing costs, city centre"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**Life expectancy** has risen in most countries." },
+            { "en": "The city plans to reduce **traffic congestion** by building a ring road." },
+            { "en": "**Energy consumption** in the industrial sector fell slightly." },
+            { "en": "The ministry proposed a **ten-year plan** to improve rural schools.", "note": "number + noun: hyphen and singular noun" },
+            { "en": "**Housing costs** are a major concern for young people." },
+            { "en": "The **unemployment rate** peaked at the end of the period." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "She took a three-months course.", "right": "She took a three-month course.", "why": "When a number + noun describes another noun, the noun stays singular." },
+            { "wrong": "The rate of the birth fell.", "right": "The birth rate fell.", "why": "Use the fixed compound *birth rate*." },
+            { "wrong": "Many cars parks are full.", "right": "Many car parks are full.", "why": "Only the second noun becomes plural." },
+            { "wrong": "The consumption energy rose.", "right": "Energy consumption rose.", "why": "The main noun (*consumption*) comes last." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Compound nouns make Task 1 sentences shorter: *the rate of unemployment among young people* → *the youth unemployment rate*. Do not join more than three nouns, or the phrase becomes hard to read."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The government introduced a ___ programme.",
+          "options": [
+            { "key": "A", "text": "five-years" },
+            { "key": "B", "text": "five-year" },
+            { "key": "C", "text": "five years" }
+          ],
+          "answer": ["B"],
+          "explanation": "Number + noun before another noun: hyphen and singular noun (*a five-year programme*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase is correct?",
+          "options": [
+            { "key": "A", "text": "the rate unemployment" },
+            { "key": "B", "text": "the unemployment rate" },
+            { "key": "C", "text": "the unemployments rate" }
+          ],
+          "answer": ["B"],
+          "explanation": "The main noun *rate* comes last, and the describing noun *unemployment* stays singular."
+        },
+        {
+          "type": "gap",
+          "prompt": "Make a compound noun (two words): the expectancy of life → ___",
+          "answer": ["life expectancy"],
+          "word_limit": 2,
+          "explanation": "The describing noun comes first: *life expectancy*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "There are not enough ___ near the station.",
+          "options": [
+            { "key": "A", "text": "cars parks" },
+            { "key": "B", "text": "car parks" },
+            { "key": "C", "text": "car park" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Are* needs a plural, and only the second noun becomes plural: *car parks*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Make a compound noun (two words): the consumption of energy → ___",
+          "answer": ["energy consumption"],
+          "word_limit": 2,
+          "explanation": "The main noun *consumption* comes last: *energy consumption*."
+        }
+      ]
+    },
+    {
+      "id": "possessive-nouns",
+      "title": "Possessive 's and of",
+      "level": "B1",
+      "summary_kk": "Тәуелдік мағына 's арқылы немесе of предлогы арқылы беріледі. 's көбіне адамдарға, ұйымдарға, елдерге және уақытқа, ал of заттар мен ұзын тіркестерге қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "English shows possession in two ways: with **'s** (*the government's plan*) or with **of** (*the end of the year*).\n\nThe apostrophe moves depending on whether the noun is singular or plural."
+        },
+        {
+          "type": "rule",
+          "title": "Where to put the apostrophe",
+          "body": "Singular noun: add **'s** — *the city's population*.\n\nPlural noun ending in -s: add only **'** — *the students' results*.\n\nIrregular plural: add **'s** — *children's education, women's rights*."
+        },
+        {
+          "type": "table",
+          "caption": "Possessive forms",
+          "headers": ["Noun", "Possessive", "Example"],
+          "rows": [
+            ["singular noun", "+ 's", "the city's population"],
+            ["plural ending in -s", "+ ' only", "the students' results"],
+            ["irregular plural", "+ 's", "children's education, women's rights"],
+            ["time expressions", "'s / s'", "today's economy, two years' experience"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "'s or of?",
+          "body": "Use **'s** with people, groups, organisations, countries and time: *the company's profits, the country's economy*.\n\nUse **of** with things and with long noun phrases: *the end of the century, the population of the largest cities in Asia*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**The government's** new policy aims to cut emissions." },
+            { "en": "**Students'** scores improved after the course.", "note": "plural *students* → apostrophe after the *s*" },
+            { "en": "**The country's** economy grew steadily over the decade." },
+            { "en": "Applicants must have **two years'** experience." },
+            { "en": "**Women's** participation in the workforce has increased." },
+            { "en": "The cost **of** living in the capital is high.", "note": "abstract idea → *of*" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The students's results were good.", "right": "The students' results were good.", "why": "A plural ending in -s takes only an apostrophe." },
+            { "wrong": "The company increased it's profits.", "right": "The company increased its profits.", "why": "*its* is the possessive; *it's* means *it is*." },
+            { "wrong": "The childrens' books were new.", "right": "The children's books were new.", "why": "*Children* is already plural and does not end in -s, so add *'s*." },
+            { "wrong": "This is the car of my father.", "right": "This is my father's car.", "why": "With people, *'s* is more natural than *of*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 1, possessives make comparisons short: *Germany's figure was double France's.* Do not forget the apostrophe — *Germanys figure* is marked as an error."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "All the ___ results were published online.",
+          "options": [
+            { "key": "A", "text": "students's" },
+            { "key": "B", "text": "students'" },
+            { "key": "C", "text": "student's" }
+          ],
+          "answer": ["B"],
+          "explanation": "*All the* shows many students; a plural ending in -s takes only an apostrophe: *students'*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The company has improved ___ customer service.",
+          "options": [
+            { "key": "A", "text": "it's" },
+            { "key": "B", "text": "its" },
+            { "key": "C", "text": "its'" }
+          ],
+          "answer": ["B"],
+          "explanation": "The possessive of *it* is *its*, without an apostrophe."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the possessive: the rights of women → ___ rights",
+          "answer": ["women's"],
+          "word_limit": 1,
+          "explanation": "*Women* is an irregular plural that does not end in -s, so we add *'s*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The job requires ___ experience.",
+          "options": [
+            { "key": "A", "text": "three year's" },
+            { "key": "B", "text": "three years'" },
+            { "key": "C", "text": "three year" }
+          ],
+          "answer": ["B"],
+          "explanation": "Time expressions take a possessive: *three years'* (plural, so the apostrophe comes after -s). *Three years of experience* is also correct."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the possessive: the plan of the government → the ___ plan",
+          "answer": ["government's"],
+          "word_limit": 1,
+          "explanation": "With organisations we usually use *'s*: *the government's plan*."
+        }
+      ]
+    }
+  ]
+}

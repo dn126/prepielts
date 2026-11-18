@@ -1,0 +1,323 @@
+{
+  "category_id": "pronouns",
+  "lessons": [
+    {
+      "id": "personal-possessive-pronouns",
+      "title": "Personal and possessive pronouns",
+      "level": "A2",
+      "summary_kk": "Есімдіктер сөйлемдегі қызметіне қарай өзгереді: бастауыш (I, they), толықтауыш (me, them) және тәуелдік (my, mine) түрлері бар. Its пен it's, their, there және they're сияқты ұқсас формаларды шатастырмау маңызды.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A pronoun replaces a noun so that we do not repeat it. English pronouns change form depending on their job in the sentence: **subject** (*they* study), **object** (help *them*), or **possessive** (*their* books, the books are *theirs*)."
+        },
+        {
+          "type": "table",
+          "caption": "Pronoun forms",
+          "headers": ["Subject", "Object", "Possessive adjective", "Possessive pronoun"],
+          "rows": [
+            ["I", "me", "my", "mine"],
+            ["you", "you", "your", "yours"],
+            ["he", "him", "his", "his"],
+            ["she", "her", "her", "hers"],
+            ["it", "it", "its", "—"],
+            ["we", "us", "our", "ours"],
+            ["they", "them", "their", "theirs"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Subject or object?",
+          "body": "Use the **subject** form before a verb: *My friend and I visited…*. Use the **object** form after a verb or a preposition: *The tutor explained it to Ali and me.*\n\nA possessive **adjective** comes before a noun (*my essay*); a possessive **pronoun** stands alone (*the essay is mine*). Possessive pronouns never have an apostrophe."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The researchers published **their** findings last year." },
+            { "en": "**They** asked **us** to complete the survey." },
+            { "en": "The city has improved **its** public transport." },
+            { "en": "The teacher explained the task to Ali and **me**.", "note": "after the preposition *to* → object form" },
+            { "en": "My essay is shorter than **hers**.", "note": "*hers* = her essay" },
+            { "en": "The final decision is **ours**." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Me and my friend went to the library.", "right": "My friend and I went to the library.", "why": "The subject needs the subject form *I*; it is polite to put yourself last." },
+            { "wrong": "The company and it's employees", "right": "The company and its employees", "why": "*its* = possessive; *it's* = it is." },
+            { "wrong": "Their going to build a bridge.", "right": "They're going to build a bridge.", "why": "*they're* = they are; *their* = possessive; *there* = place or *there is*." },
+            { "wrong": "This book is her's.", "right": "This book is hers.", "why": "Possessive pronouns never take an apostrophe." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, do not use *you* for people in general: write *people* or *individuals*. *I believe* is fine when you give your opinion, but do not start every sentence with *I*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The organisation has changed ___ logo.",
+          "options": [
+            { "key": "A", "text": "it's" },
+            { "key": "B", "text": "its" },
+            { "key": "C", "text": "their's" }
+          ],
+          "answer": ["B"],
+          "explanation": "The possessive of *it* is *its* (no apostrophe). *It's* means *it is*, and *their's* does not exist."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The manager gave the report to Sara and ___.",
+          "options": [
+            { "key": "A", "text": "I" },
+            { "key": "B", "text": "me" },
+            { "key": "C", "text": "my" }
+          ],
+          "answer": ["B"],
+          "explanation": "After the preposition *to* we need the object form: *to Sara and me*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the possessive pronoun: This is not my umbrella; it is ___ (she).",
+          "answer": ["hers"],
+          "word_limit": 1,
+          "explanation": "A possessive pronoun stands alone without a noun: *hers* = her umbrella."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ planning to open a new branch next year.",
+          "options": [
+            { "key": "A", "text": "Their" },
+            { "key": "B", "text": "There" },
+            { "key": "C", "text": "They're" }
+          ],
+          "answer": ["C"],
+          "explanation": "We need *they are* + *planning*, which is shortened to *they're*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "My brother and I visited the museum." },
+            { "key": "B", "text": "Me and my brother visited the museum." },
+            { "key": "C", "text": "My brother and me visited the museum." }
+          ],
+          "answer": ["A"],
+          "explanation": "The pronoun is part of the subject, so it must be *I*."
+        }
+      ]
+    },
+    {
+      "id": "reflexive-pronouns",
+      "title": "Reflexive pronouns and each other",
+      "level": "B1",
+      "summary_kk": "Өздік есімдіктер (myself, themselves) бастауыш пен толықтауыш бір адам болғанда немесе мағынаны күшейту үшін қолданылады. Екі жақтың бір-біріне жасайтын әрекеті үшін each other қолданылады.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Reflexive pronouns end in **-self** (singular) or **-selves** (plural). We use them when the subject and the object are the same person or thing: *The students organised the event themselves.*"
+        },
+        {
+          "type": "table",
+          "caption": "Reflexive pronouns",
+          "headers": ["Subject", "Reflexive"],
+          "rows": [
+            ["I", "myself"],
+            ["you", "yourself / yourselves"],
+            ["he / she / it", "himself / herself / itself"],
+            ["we", "ourselves"],
+            ["they", "themselves"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Three uses",
+          "body": "**1. Same subject and object:** *Many adults teach themselves new skills.*\n\n**2. Emphasis:** *The minister herself opened the hospital* (she did it personally).\n\n**3. by + reflexive = alone:** *Some students prefer to study by themselves.*\n\nFor an action that two people do to **each other**, use *each other*, not a reflexive."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Many adults teach **themselves** new skills online." },
+            { "en": "The system adjusts **itself** to the temperature of the room." },
+            { "en": "The minister **herself** opened the new hospital.", "note": "emphasis" },
+            { "en": "Some students prefer to study **by themselves**.", "note": "*by + reflexive* = alone" },
+            { "en": "The two countries agreed to help **each other**.", "note": "each country helps the other one" },
+            { "en": "Children need to learn how to protect **themselves** online." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "They enjoyed theirselves.", "right": "They enjoyed themselves.", "why": "*Theirselves* does not exist." },
+            { "wrong": "I need to relax myself.", "right": "I need to relax.", "why": "Verbs like *relax, concentrate, feel, meet* normally have no reflexive." },
+            { "wrong": "Please send the form to myself.", "right": "Please send the form to me.", "why": "Do not use a reflexive just to sound formal." },
+            { "wrong": "The two friends helped themselves with the homework.", "right": "The two friends helped each other with the homework.", "why": "When each person helps the other, use *each other*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*By themselves* and *on their own* are useful in Task 2: *Children who study by themselves become more independent.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "gap",
+          "prompt": "Write the reflexive pronoun: The students organised the event ___.",
+          "answer": ["themselves"],
+          "word_limit": 1,
+          "explanation": "The subject *the students* is plural, so the reflexive is *themselves*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The heating switches ___ off at night.",
+          "options": [
+            { "key": "A", "text": "it" },
+            { "key": "B", "text": "itself" },
+            { "key": "C", "text": "its" }
+          ],
+          "answer": ["B"],
+          "explanation": "The heating is both the subject and the object of *switches*, so we use *itself*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The two scientists respect ___: each admires the other's work.",
+          "options": [
+            { "key": "A", "text": "themselves" },
+            { "key": "B", "text": "each other" },
+            { "key": "C", "text": "theirselves" }
+          ],
+          "answer": ["B"],
+          "explanation": "Each person does the action to the other person, so we use *each other*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "I couldn't concentrate myself." },
+            { "key": "B", "text": "I couldn't concentrate." },
+            { "key": "C", "text": "I couldn't concentrate me." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Concentrate* is not used with a reflexive pronoun."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the reflexive pronoun: We built the website ___ without any help.",
+          "answer": ["ourselves"],
+          "word_limit": 1,
+          "explanation": "The subject is *we*, so the reflexive is *ourselves*."
+        }
+      ]
+    },
+    {
+      "id": "reference-words",
+      "title": "Reference words: this, these, that of, the latter",
+      "level": "B2",
+      "summary_kk": "This, these, that of, those of, the former және the latter сияқты сілтеме сөздер бір зат есімді қайталамай, сөйлемдерді өзара байланыстырады. Бұл IELTS Writing-тегі Coherence and Cohesion бағасын жақсартады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Good academic writing avoids repeating the same noun. **Reference words** point back to something already mentioned and link one sentence to the next.\n\nThe most useful pattern is **this / these + noun**: *This decline…, These figures…*."
+        },
+        {
+          "type": "table",
+          "caption": "Reference words",
+          "headers": ["Reference word", "Refers to", "Example"],
+          "rows": [
+            ["this / these + noun", "an idea or data just mentioned", "*This trend* continued until 2015."],
+            ["that of / those of", "a noun already used (to avoid repeating it)", "The population of A is larger than *that of* B."],
+            ["the former / the latter", "the first / the second of two things", "Coal and gas are both used; *the latter* is cleaner."],
+            ["such + noun", "things of the type just mentioned", "*Such policies* are expensive."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "It or this?",
+          "body": "**It** refers back to one noun. To refer to a whole idea or situation, use **this**, ideally with a noun: *Many families own two cars. This trend has increased traffic.*\n\nUse **that** for a singular noun and **those** for a plural noun in comparisons."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Car sales fell sharply in the first year. **This decline** was followed by a slow recovery." },
+            { "en": "The average salary in the north was lower than **that** in the south.", "note": "*that* = the average salary" },
+            { "en": "Prices in 2020 were higher than **those** in 2010.", "note": "*those* = prices (plural)" },
+            { "en": "Students can study online or on campus. **The latter** offers more contact with teachers." },
+            { "en": "Some cities have banned cars from the centre. **Such measures** reduce air pollution." },
+            { "en": "Many people now work from home. **This arrangement** saves time but can cause isolation." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The salary in A was higher than the B.", "right": "The salary in A was higher than that in B.", "why": "Compare salary with salary: *that in B* (or simply *than in B*)." },
+            { "wrong": "Prices in 2020 were higher than that in 2010.", "right": "Prices in 2020 were higher than those in 2010.", "why": "*Prices* is plural, so use *those*." },
+            { "wrong": "This problems are serious.", "right": "These problems are serious.", "why": "Plural nouns need *these*." },
+            { "wrong": "Many people use cars. It causes pollution.", "right": "Many people use cars. This causes pollution.", "why": "*It* cannot refer to a whole idea; use *this* (+ noun)." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Linking sentences with *this + noun* (*this increase, this approach*) improves your Coherence and Cohesion score. Repeating the same noun again and again lowers it."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The population of city A is twice ___ of city B.",
+          "options": [
+            { "key": "A", "text": "this" },
+            { "key": "B", "text": "that" },
+            { "key": "C", "text": "those" }
+          ],
+          "answer": ["B"],
+          "explanation": "*That* replaces the singular noun *the population*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Unemployment rates in 2020 were higher than ___ in 2019.",
+          "options": [
+            { "key": "A", "text": "that" },
+            { "key": "B", "text": "those" },
+            { "key": "C", "text": "these" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Those* replaces the plural noun *rates* in a comparison."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Many families now own two cars. ___ has increased traffic in the suburbs.",
+          "options": [
+            { "key": "A", "text": "It" },
+            { "key": "B", "text": "This trend" },
+            { "key": "C", "text": "These" }
+          ],
+          "answer": ["B"],
+          "explanation": "We refer to the whole situation, not one noun, so *this* + a summarising noun is best."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *this* or *these*: ___ figures show a clear upward trend.",
+          "answer": ["these"],
+          "word_limit": 1,
+          "explanation": "*Figures* is plural, so we need *these*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Trains and buses are both popular, but ___ are cheaper (we mean buses).",
+          "options": [
+            { "key": "A", "text": "the former" },
+            { "key": "B", "text": "the latter" },
+            { "key": "C", "text": "the later" }
+          ],
+          "answer": ["B"],
+          "explanation": "Buses were mentioned second, so they are *the latter*. *Later* is about time."
+        }
+      ]
+    }
+  ]
+}

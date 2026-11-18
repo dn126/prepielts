@@ -1,0 +1,445 @@
+{
+  "category_id": "articles-determiners",
+  "lessons": [
+    {
+      "id": "indefinite-article",
+      "title": "A and an",
+      "level": "A2",
+      "summary_kk": "A және an артикльдері бір затты алғаш атағанда, мамандықты айтқанда және саналатын жекеше зат есіммен қолданылады. A немесе an таңдау әріпке емес, сөздің алғашқы дыбысына байланысты.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The indefinite article **a / an** means *one* or *any one*. We use it with **singular countable** nouns when the reader does not know exactly which one we mean.\n\nWe never use *a / an* with plural or uncountable nouns."
+        },
+        {
+          "type": "rule",
+          "title": "A or an?",
+          "body": "The choice depends on the first **sound**, not the first letter.\n\nUse **a** before a consonant sound: *a survey, a university* (/juː/), *a one-year course* (/w/).\n\nUse **an** before a vowel sound: *an increase, an hour* (silent h), *an MBA* (/em/)."
+        },
+        {
+          "type": "table",
+          "caption": "Sound, not spelling",
+          "headers": ["Word", "Article", "Why"],
+          "rows": [
+            ["university", "a", "starts with the sound /j/"],
+            ["hour", "an", "the *h* is silent"],
+            ["MBA", "an", "starts with the sound /e/ (em)"],
+            ["European", "a", "starts with the sound /j/"],
+            ["honest", "an", "the *h* is silent"],
+            ["one-way ticket", "a", "starts with the sound /w/"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "When to use a / an",
+          "body": "- **First mention:** *The report is based on a survey.*\n\n- **Jobs:** *She is an engineer.*\n\n- **Rates:** *twice a week, 200 items an hour.*\n\n- **Trend nouns in Task 1:** *a sharp rise, an upward trend.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The report is based on **a** survey of five hundred teachers." },
+            { "en": "**An** increase in fuel prices affects everyone." },
+            { "en": "My brother is **an** engineer.", "note": "jobs need *a / an*" },
+            { "en": "She took **a** university course in economics.", "note": "*university* starts with the sound /j/" },
+            { "en": "The machine produces two hundred items **an** hour.", "note": "rates: *an hour, a year, twice a week*" },
+            { "en": "It was **an** honest mistake." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "She studies at an university.", "right": "She studies at a university.", "why": "*University* begins with the consonant sound /j/." },
+            { "wrong": "He is engineer.", "right": "He is an engineer.", "why": "Jobs after *be* need *a / an*." },
+            { "wrong": "Price is a important factor.", "right": "Price is an important factor.", "why": "*Important* begins with a vowel sound." },
+            { "wrong": "The website gives a useful information.", "right": "The website gives useful information.", "why": "No *a / an* with uncountable nouns." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 1 trend nouns need an article: *There was a sharp rise…, There was an upward trend…*. Forgetting *a / an* here is one of the most common errors at Band 5–6."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "There was ___ upward trend in sales.",
+          "options": [
+            { "key": "A", "text": "a" },
+            { "key": "B", "text": "an" },
+            { "key": "C", "text": "— (no article)" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Upward* starts with a vowel sound, and *trend* is a singular countable noun, so we need *an*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "She is studying at ___ university in London.",
+          "options": [
+            { "key": "A", "text": "a" },
+            { "key": "B", "text": "an" },
+            { "key": "C", "text": "— (no article)" }
+          ],
+          "answer": ["A"],
+          "explanation": "*University* starts with the sound /j/, which is a consonant sound, so we use *a*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *a* or *an*: The trip takes ___ hour by train.",
+          "answer": ["an"],
+          "word_limit": 1,
+          "explanation": "The *h* in *hour* is silent, so the word starts with a vowel sound."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "He is a doctor." },
+            { "key": "B", "text": "He is doctor." },
+            { "key": "C", "text": "He is an doctor." }
+          ],
+          "answer": ["A"],
+          "explanation": "Jobs need *a / an*; *doctor* starts with a consonant sound, so *a doctor*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *a* or *an*: The figure showed ___ slight decrease.",
+          "answer": ["a"],
+          "word_limit": 1,
+          "explanation": "*Slight* starts with a consonant sound, so we use *a*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Prices rose by five per cent ___ year.",
+          "options": [
+            { "key": "A", "text": "an" },
+            { "key": "B", "text": "a" },
+            { "key": "C", "text": "the" }
+          ],
+          "answer": ["B"],
+          "explanation": "For rates we use *a / an* meaning *per*: *five per cent a year*."
+        }
+      ]
+    },
+    {
+      "id": "definite-article",
+      "title": "The: specific and general meaning",
+      "level": "B1",
+      "summary_kk": "The артиклі нақты, бұрын аталған немесе жалғыз затты көрсетеді, ал жалпы ұғымдар туралы айтқанда артикль қойылмайды. Task 1-де the number of, the proportion of, the highest сияқты тіркестер міндетті түрде the-мен жазылады.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**The** shows that the reader knows *which one* we mean. With no article, a plural or uncountable noun has a **general** meaning.\n\nCompare: *Students need sleep* (all students in general) and *The students in this study slept six hours* (specific students)."
+        },
+        {
+          "type": "table",
+          "caption": "The or no article?",
+          "headers": ["Use *the*", "No article"],
+          "rows": [
+            ["something already mentioned: *a survey… the survey*", "general plural: *Surveys show that…*"],
+            ["only one exists: *the internet, the environment*", "general uncountable: *technology, education*"],
+            ["superlatives and ordinals: *the highest, the first*", "most countries and cities: *Kazakhstan, Astana*"],
+            ["a group described by an adjective: *the elderly*", "people in general: *older people, young people*"],
+            ["some country names: *the UK, the USA*", "*France, Japan, Brazil*"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The in Task 1",
+          "body": "Use *the* with **the graph / chart / table**, **the number of**, **the proportion of**, **the period**, and with superlatives: *the highest figure, the lowest point*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**The** graph shows **the** number of visitors to three museums." },
+            { "en": "**The** highest figure was recorded in July." },
+            { "en": "**The** elderly often need more medical care.", "note": "*the* + adjective = a group of people" },
+            { "en": "Technology has changed the way people work.", "note": "a general idea → no article before *technology*" },
+            { "en": "Visitors to **the** UK increased, while those to Spain remained stable.", "note": "*the UK*, but no article before *Spain*" },
+            { "en": "**The** population of the capital has grown steadily." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The education is important for everyone.", "right": "Education is important for everyone.", "why": "A general idea with an uncountable noun takes no article." },
+            { "wrong": "Number of tourists increased.", "right": "The number of tourists increased.", "why": "*The number of* is a fixed phrase." },
+            { "wrong": "Highest point was in 2010.", "right": "The highest point was in 2010.", "why": "Superlatives need *the*." },
+            { "wrong": "The most of people own a phone.", "right": "Most people own a phone.", "why": "*Most* + noun has a general meaning and takes no *the*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Start Task 1 with *The graph shows…* and keep *the* in *the number of / the proportion of*. In Task 2 discuss general ideas without *the*: *Technology can improve education.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "___ unemployment is a serious problem in many countries.",
+          "options": [
+            { "key": "A", "text": "The" },
+            { "key": "B", "text": "An" },
+            { "key": "C", "text": "— (no article)" }
+          ],
+          "answer": ["C"],
+          "explanation": "We are talking about unemployment in general, and it is uncountable, so no article is needed."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ chart compares energy use in four countries.",
+          "options": [
+            { "key": "A", "text": "A" },
+            { "key": "B", "text": "The" },
+            { "key": "C", "text": "— (no article)" }
+          ],
+          "answer": ["B"],
+          "explanation": "We mean the specific chart in front of us, so we use *the*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the missing article: ___ highest figure was in 2015.",
+          "answer": ["the"],
+          "word_limit": 1,
+          "explanation": "Superlatives such as *highest* need *the*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Visitors to ___ USA rose by ten per cent.",
+          "options": [
+            { "key": "A", "text": "— (no article)" },
+            { "key": "B", "text": "the" },
+            { "key": "C", "text": "a" }
+          ],
+          "answer": ["B"],
+          "explanation": "Country names with *States, Kingdom* or a plural form take *the*: *the USA, the UK*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The most people own a phone." },
+            { "key": "B", "text": "Most people own a phone." },
+            { "key": "C", "text": "Most of people own a phone." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Most* + plural noun has a general meaning. *Most of* needs *the* or a possessive (*most of the people*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the missing article: Governments should provide more support for ___ elderly.",
+          "answer": ["the"],
+          "word_limit": 1,
+          "explanation": "*The* + adjective describes a group of people: *the elderly, the young, the unemployed*."
+        }
+      ]
+    },
+    {
+      "id": "each-every-both",
+      "title": "Each, every, both, either, neither, all",
+      "level": "B1",
+      "summary_kk": "Each, every, either, neither жекеше зат есіммен және жекеше етістікпен, ал both көпше зат есіммен қолданылады. Бұл сөздер Task 1-де екі немесе бірнеше нысанды салыстыруға көмектеседі.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "These determiners tell us **how many** members of a group we mean: all of them, each one separately, the two together, or neither of the two.\n\nThe main difficulty is **agreement**: some take a singular noun and verb, others a plural."
+        },
+        {
+          "type": "table",
+          "caption": "Noun and verb after each determiner",
+          "headers": ["Determiner", "Noun", "Verb", "Example"],
+          "rows": [
+            ["each / every", "singular", "singular", "Every student **has** a laptop."],
+            ["both", "plural", "plural", "Both countries **show** an increase."],
+            ["either / neither", "singular", "singular", "Neither option **is** ideal."],
+            ["all", "plural or uncountable", "plural / singular", "All schools **were** closed. All the money **was** spent."],
+            ["each of / neither of + the", "plural noun", "singular (formal)", "Each of the cities **has** a park."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Of + the",
+          "body": "Before *the, these, my* etc. we add **of**: *each of the students, both of the graphs, all of the money*. Without *the* there is no *of*: *each student, both graphs, all money*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**Each** participant **was** given a questionnaire." },
+            { "en": "**Both** charts **show** a steady decline." },
+            { "en": "**Neither** proposal **solves** the problem completely." },
+            { "en": "**Every** household in the survey **owns** a television." },
+            { "en": "**All** the figures **are** given in millions." },
+            { "en": "**Either** approach **could** work, depending on the budget." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Every students have a card.", "right": "Every student has a card.", "why": "*Every* takes a singular noun and a singular verb." },
+            { "wrong": "Both of country increased.", "right": "Both countries increased.", "why": "*Both* needs a plural noun; *both of* needs *the*: *both of the countries*." },
+            { "wrong": "Neither of the options are perfect.", "right": "Neither of the options is perfect.", "why": "In formal writing *neither of* takes a singular verb." },
+            { "wrong": "All of students passed.", "right": "All (of the) students passed.", "why": "*All of* must be followed by *the* or a possessive." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 1, *both* and *neither* compare two lines or countries in one sentence: *Both regions grew, but neither reached fifty per cent.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Every country in the table ___ an increase.",
+          "options": [
+            { "key": "A", "text": "show" },
+            { "key": "B", "text": "shows" },
+            { "key": "C", "text": "showing" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Every* + singular noun takes a singular verb: *shows*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ graphs illustrate changes in water use.",
+          "options": [
+            { "key": "A", "text": "Both" },
+            { "key": "B", "text": "Each" },
+            { "key": "C", "text": "Every" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Graphs* is plural, and only *both* is followed by a plural noun."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *is* or *are*: Neither of the solutions ___ cheap.",
+          "answer": ["is"],
+          "word_limit": 1,
+          "explanation": "In formal writing *neither of* + plural noun takes a singular verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Each of the schools has a library." },
+            { "key": "B", "text": "Each of the school has a library." },
+            { "key": "C", "text": "Each schools have a library." }
+          ],
+          "answer": ["A"],
+          "explanation": "*Each of* + *the* + plural noun, followed by a singular verb (*has*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *both* or *either*: You can travel by ___ bus or train.",
+          "answer": ["either"],
+          "word_limit": 1,
+          "explanation": "*Either … or* presents two choices; *both … and* means the two together."
+        }
+      ]
+    },
+    {
+      "id": "quantifiers",
+      "title": "Quantifiers: many, much, few, little",
+      "level": "B1",
+      "summary_kk": "Many, a few, a number of саналатын, ал much, a little, an amount of саналмайтын зат есіммен қолданылады. Few мен little болымсыз мағына берсе, a few мен a little «біраз» деген оң мағынаны білдіреді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quantifiers tell us *how many* or *how much*. In IELTS they are useful for describing data without exact numbers: *the majority of, a small number of, little change*."
+        },
+        {
+          "type": "table",
+          "caption": "Which quantifier with which noun?",
+          "headers": ["With plural countable nouns", "With uncountable nouns", "With both"],
+          "rows": [
+            ["many, a few, few, several, a number of", "much, a little, little, a great deal of, an amount of", "some, any, a lot of, plenty of, most, all, no"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Few or a few?",
+          "body": "**a few / a little** = some, enough (positive): *A few students agreed.*\n\n**few / little** = not many, not much (negative): *Few students agreed* — almost nobody did."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**A large number of** students choose to study abroad." },
+            { "en": "Only **a few** respondents disagreed with the statement.", "note": "positive: there were some" },
+            { "en": "**Few** people use the old railway line now.", "note": "negative: almost nobody" },
+            { "en": "The project received **a great deal of** attention." },
+            { "en": "There is **little** evidence that the scheme reduced crime." },
+            { "en": "**The majority of** participants were under thirty." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Much people live in cities.", "right": "Many people live in cities.", "why": "*People* is countable, so use *many*." },
+            { "wrong": "A large amount of students applied.", "right": "A large number of students applied.", "why": "*Amount* is for uncountable nouns; *students* are countable." },
+            { "wrong": "There is few information.", "right": "There is little information.", "why": "*Information* is uncountable, so use *little*." },
+            { "wrong": "Majority of people agree.", "right": "The majority of people agree.", "why": "*The majority of* always has *the*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In a Task 1 overview, quantifiers round the numbers: *the majority of* = more than half, *a small minority* = only a few per cent, *nearly all* = close to one hundred per cent."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "There were ___ cars on the roads during the strike, so traffic moved easily.",
+          "options": [
+            { "key": "A", "text": "few" },
+            { "key": "B", "text": "little" },
+            { "key": "C", "text": "much" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Cars* is plural countable, and the meaning is negative (not many), so *few*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A large ___ of tourists visited the museum.",
+          "options": [
+            { "key": "A", "text": "amount" },
+            { "key": "B", "text": "number" },
+            { "key": "C", "text": "deal" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Tourists* is countable: *a large number of*. *Amount* and *a great deal of* go with uncountable nouns."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *a little* or *a few*: The company hired ___ new employees last month.",
+          "answer": ["a few"],
+          "word_limit": 2,
+          "explanation": "*Employees* is plural countable, so *a few*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "There is ___ evidence for this claim, so most scientists reject it.",
+          "options": [
+            { "key": "A", "text": "a little" },
+            { "key": "B", "text": "little" },
+            { "key": "C", "text": "few" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Evidence* is uncountable, and the meaning is negative (not enough), so *little*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ respondents (68%) preferred online shopping.",
+          "options": [
+            { "key": "A", "text": "The majority of" },
+            { "key": "B", "text": "Majority of" },
+            { "key": "C", "text": "The most of" }
+          ],
+          "answer": ["A"],
+          "explanation": "68% is more than half: *the majority of*, always with *the*."
+        }
+      ]
+    }
+  ]
+}
