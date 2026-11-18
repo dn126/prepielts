@@ -1,0 +1,632 @@
+{
+  "category_id": "adverbs",
+  "lessons": [
+    {
+      "id": "adjective-or-adverb",
+      "title": "Adjective or adverb: a sharp rise / rose sharply",
+      "level": "B1",
+      "summary_kk": "Сын есім зат есімді сипаттайды (a sharp rise), ал үстеу етістікті сипаттайды (rose sharply). Task 1-де трендтерді сипаттау үшін осы екі құрылымды ауыстырып қолдану маңызды.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Adjectives describe **nouns**: *a **sharp** rise*. Adverbs describe **verbs**: *prices **rose sharply***.\n\nTask 1 reports become more varied when you switch between the two patterns."
+        },
+        {
+          "type": "table",
+          "caption": "Two ways to describe a trend",
+          "headers": [
+            "There was + a / an + adjective + noun",
+            "Subject + verb + adverb"
+          ],
+          "rows": [
+            [
+              "There was a **sharp** rise in prices.",
+              "Prices rose **sharply**."
+            ],
+            [
+              "There was a **gradual** decline in sales.",
+              "Sales declined **gradually**."
+            ],
+            [
+              "There was a **slight** fall in unemployment.",
+              "Unemployment fell **slightly**."
+            ],
+            [
+              "There was a **steady** increase in demand.",
+              "Demand increased **steadily**."
+            ],
+            [
+              "There was a **dramatic** drop in exports.",
+              "Exports dropped **dramatically**."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Spelling and exceptions",
+          "body": "Most adverbs add **-ly**: *slight → slightly*. Consonant + y → **-ily**: *steady → steadily*. Adjectives ending in **-ic** → **-ically**: *dramatic → dramatically*.\n\nIrregular: *good → well, fast → fast, hard → hard*.\n\nAfter **linking verbs** (*be, remain, stay, seem, become*) use an **adjective**: *Prices remained **stable**.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The number of visitors grew **steadily** throughout the decade."
+            },
+            {
+              "en": "There was a **significant** drop in car sales in 2009."
+            },
+            {
+              "en": "Oil prices fluctuated **wildly** between 2014 and 2016."
+            },
+            {
+              "en": "Unemployment remained **stable** at around five per cent.",
+              "note": "*remain* + adjective"
+            },
+            {
+              "en": "The project was **well** organised."
+            },
+            {
+              "en": "Exports increased **dramatically** after the trade agreement."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Prices rose sharp.",
+              "right": "Prices rose sharply.",
+              "why": "A verb (*rose*) needs an adverb."
+            },
+            {
+              "wrong": "There was a sharply rise.",
+              "right": "There was a sharp rise.",
+              "why": "A noun (*rise*) needs an adjective."
+            },
+            {
+              "wrong": "The figure remained stably.",
+              "right": "The figure remained stable.",
+              "why": "After *remain* use an adjective."
+            },
+            {
+              "wrong": "Sales increased dramaticly.",
+              "right": "Sales increased dramatically.",
+              "why": "*-ic* adjectives take *-ally*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In one Task 1 report, use both patterns: *Sales rose steadily until 2010. This was followed by a sharp fall.* This variety helps your Grammatical Range score."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The population grew ___ between 1990 and 2000.",
+          "options": [
+            {
+              "key": "A",
+              "text": "steady"
+            },
+            {
+              "key": "B",
+              "text": "steadily"
+            },
+            {
+              "key": "C",
+              "text": "steadyly"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The adverb describes the verb *grew*; *steady* → *steadily*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "There was a ___ decrease in the number of smokers.",
+          "options": [
+            {
+              "key": "A",
+              "text": "gradual"
+            },
+            {
+              "key": "B",
+              "text": "gradually"
+            },
+            {
+              "key": "C",
+              "text": "graduate"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "An adjective describes the noun *decrease*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the adverb: dramatic → ___",
+          "answer": [
+            "dramatically"
+          ],
+          "word_limit": 1,
+          "explanation": "Adjectives ending in *-ic* form adverbs with *-ally*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The unemployment rate remained ___ for three years.",
+          "options": [
+            {
+              "key": "A",
+              "text": "constant"
+            },
+            {
+              "key": "B",
+              "text": "constantly"
+            },
+            {
+              "key": "C",
+              "text": "constance"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "*Remain* is a linking verb, so it is followed by an adjective."
+        },
+        {
+          "type": "gap",
+          "prompt": "Rewrite with an adverb (one word): There was a slight fall in sales. → Sales fell ___.",
+          "answer": [
+            "slightly"
+          ],
+          "word_limit": 1,
+          "explanation": "*Slight* (adjective) → *slightly* (adverb) after the verb *fell*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The team performed ___ in the final.",
+          "options": [
+            {
+              "key": "A",
+              "text": "good"
+            },
+            {
+              "key": "B",
+              "text": "well"
+            },
+            {
+              "key": "C",
+              "text": "goodly"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The adverb of *good* is irregular: *well*."
+        }
+      ]
+    },
+    {
+      "id": "adverb-position",
+      "title": "Position of adverbs",
+      "level": "B1",
+      "summary_kk": "Жиілік үстеулері (always, often) негізгі етістіктің алдында, бірақ be етістігінен кейін тұрады. Үстеу етістік пен толықтауыштың арасына қойылмайды.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Adverbs can go in different places in a sentence, but some positions are wrong. The most common error is putting an adverb **between a verb and its object**."
+        },
+        {
+          "type": "table",
+          "caption": "Where adverbs usually go",
+          "headers": [
+            "Type",
+            "Position",
+            "Example"
+          ],
+          "rows": [
+            [
+              "frequency (always, often, rarely)",
+              "before the main verb, after *be* and auxiliaries",
+              "People **often** use… / They are **rarely** late. / It has **never** happened."
+            ],
+            [
+              "manner (carefully, quickly)",
+              "after the verb or after the object",
+              "She read the text **carefully**."
+            ],
+            [
+              "time (recently, now, today)",
+              "end, or beginning for emphasis",
+              "**Recently**, prices have risen."
+            ],
+            [
+              "degree (very, quite, extremely)",
+              "before the adjective or adverb",
+              "**extremely** high, **quite** slowly"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never between verb and object",
+          "body": "*She speaks English **fluently*** — not *She speaks fluently English*.\n\n*Governments should **seriously** consider this* or *should consider this **seriously*** — not *should consider seriously this*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Students **usually** submit their essays online."
+            },
+            {
+              "en": "Public transport is **often** cheaper than driving."
+            },
+            {
+              "en": "The government has **recently** introduced a new tax."
+            },
+            {
+              "en": "Researchers analysed the results **carefully**."
+            },
+            {
+              "en": "Older people **rarely** use social media for news."
+            },
+            {
+              "en": "Prices rose **extremely** quickly in the first quarter."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "He speaks very well English.",
+              "right": "He speaks English very well.",
+              "why": "Do not put an adverb between the verb and the object."
+            },
+            {
+              "wrong": "People use often their phones.",
+              "right": "People often use their phones.",
+              "why": "Frequency adverbs go before the main verb."
+            },
+            {
+              "wrong": "They always are late.",
+              "right": "They are always late.",
+              "why": "After the verb *be*."
+            },
+            {
+              "wrong": "I have visited never Astana.",
+              "right": "I have never visited Astana.",
+              "why": "After the auxiliary, before the main verb."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Frequency adverbs are useful hedges in Task 2: *Young people often prefer…*, *This rarely happens…*. Place them correctly to keep sentences natural."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "She reads carefully the instructions."
+            },
+            {
+              "key": "B",
+              "text": "She reads the instructions carefully."
+            },
+            {
+              "key": "C",
+              "text": "She carefully the instructions reads."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A manner adverb goes after the object, never between the verb and the object."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct position: Commuters ___ complain about delays.",
+          "options": [
+            {
+              "key": "A",
+              "text": "often"
+            },
+            {
+              "key": "B",
+              "text": "often are"
+            },
+            {
+              "key": "C",
+              "text": "are often to"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Frequency adverbs go before the main verb: *often complain*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct position of *usually*.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trains are usually on time."
+            },
+            {
+              "key": "B",
+              "text": "Trains usually are on time."
+            },
+            {
+              "key": "C",
+              "text": "Usually trains on time are."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "With *be*, the frequency adverb goes after it: *are usually*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where does *never* go? The company ___ a loss.",
+          "options": [
+            {
+              "key": "A",
+              "text": "never has made"
+            },
+            {
+              "key": "B",
+              "text": "has never made"
+            },
+            {
+              "key": "C",
+              "text": "has made never"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A frequency adverb goes after the auxiliary (*has*) and before the main verb (*made*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is NOT correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Recently, the city has built a new park."
+            },
+            {
+              "key": "B",
+              "text": "The city has recently built a new park."
+            },
+            {
+              "key": "C",
+              "text": "The city has built recently a new park."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In C the adverb is between the verb *built* and the object *a new park*."
+        }
+      ]
+    },
+    {
+      "id": "sentence-adverbs",
+      "title": "Sentence adverbs: overall, clearly, interestingly",
+      "level": "B2",
+      "summary_kk": "Overall, clearly, interestingly, admittedly сияқты сөйлем үстеулері бүкіл сөйлемге қатысты автордың көзқарасын білдіреді. Олар әдетте сөйлемнің басында тұрып, үтірмен бөлінеді.",
+      "read_minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A sentence adverb comments on the **whole sentence**, not one verb. It shows the writer's attitude or the role of the sentence in the text: summary, contrast, surprise, concession."
+        },
+        {
+          "type": "table",
+          "caption": "Useful sentence adverbs",
+          "headers": [
+            "Function",
+            "Adverbs",
+            "Where to use"
+          ],
+          "rows": [
+            [
+              "summary",
+              "Overall, In general",
+              "Task 1 overview"
+            ],
+            [
+              "highlighting",
+              "Notably, Significantly, Interestingly",
+              "Task 1 key features"
+            ],
+            [
+              "certainty",
+              "Clearly, Undoubtedly, Evidently",
+              "Task 2 arguments"
+            ],
+            [
+              "concession",
+              "Admittedly, Of course",
+              "Task 2 opposing view"
+            ],
+            [
+              "attitude",
+              "Unfortunately, Surprisingly, Fortunately",
+              "Task 2 examples"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Punctuation",
+          "body": "At the beginning of a sentence, put a **comma** after the adverb: *Overall, the figures rose.*\n\nDo not use attitude adverbs in Task 1: the report should be neutral. *Unfortunately, sales fell* gives an opinion."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Overall**, the number of tourists increased in all four countries."
+            },
+            {
+              "en": "**Notably**, spending on technology tripled over the period."
+            },
+            {
+              "en": "**Interestingly**, the youngest group used the internet least."
+            },
+            {
+              "en": "**Admittedly**, online learning has some disadvantages."
+            },
+            {
+              "en": "**Clearly**, governments cannot solve this problem alone."
+            },
+            {
+              "en": "**Surprisingly**, many students prefer printed textbooks."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Overall the figures increased.",
+              "right": "Overall, the figures increased.",
+              "why": "Use a comma after a sentence adverb."
+            },
+            {
+              "wrong": "In overall, sales rose.",
+              "right": "Overall, sales rose.",
+              "why": "*In overall* does not exist. Use *Overall* or *In general*."
+            },
+            {
+              "wrong": "Unfortunately, coal use fell in 2010.",
+              "right": "Coal use fell in 2010.",
+              "why": "Task 1 is neutral: do not add your feelings."
+            },
+            {
+              "wrong": "Admittedly that, it is expensive.",
+              "right": "Admittedly, it is expensive.",
+              "why": "A sentence adverb is not followed by *that*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Start your Task 1 overview with *Overall,* — examiners look for a clear overview, and this word signals it immediately."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which word best starts a Task 1 overview?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Unfortunately,"
+            },
+            {
+              "key": "B",
+              "text": "Overall,"
+            },
+            {
+              "key": "C",
+              "text": "In overall,"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*Overall,* introduces a summary and is neutral. *In overall* does not exist."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correctly punctuated sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Interestingly, the oldest group spent the most."
+            },
+            {
+              "key": "B",
+              "text": "Interestingly the oldest group spent the most."
+            },
+            {
+              "key": "C",
+              "text": "Interestingly; the oldest group spent the most."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A sentence adverb at the start is followed by a comma."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word (concession): ___, online courses can feel isolating, but they are flexible.",
+          "answer": [
+            "admittedly"
+          ],
+          "word_limit": 1,
+          "explanation": "*Admittedly* accepts a point against your view before you answer it."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is *Sadly, exports dropped* a problem in Task 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is grammatically wrong."
+            },
+            {
+              "key": "B",
+              "text": "It adds a personal feeling to a neutral report."
+            },
+            {
+              "key": "C",
+              "text": "*Sadly* cannot start a sentence."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Task 1 reports must be objective; attitude adverbs add opinion."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which adverb highlights an important feature of the data?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Notably"
+            },
+            {
+              "key": "B",
+              "text": "Admittedly"
+            },
+            {
+              "key": "C",
+              "text": "Fortunately"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "*Notably* draws attention to a significant detail."
+        }
+      ]
+    }
+  ]
+}

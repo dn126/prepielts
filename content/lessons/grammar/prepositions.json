@@ -1,0 +1,653 @@
+{
+  "category_id": "prepositions",
+  "lessons": [
+    {
+      "id": "prepositions-of-time",
+      "title": "Prepositions of time: in, on, at, by, until",
+      "level": "A2",
+      "summary_kk": "In жылдар мен айларға, on күндер мен күнтізбелік күндерге, at уақыт сәттеріне қолданылады. Task 1-де from…to, between…and, over the period, by сияқты тіркестер кезеңдерді дәл сипаттайды.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Time prepositions are small words, but Task 1 reports use them in almost every sentence. A wrong preposition with a date is easy for the examiner to notice."
+        },
+        {
+          "type": "table",
+          "caption": "In, on, at",
+          "headers": [
+            "Preposition",
+            "Used with",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "in",
+              "years, decades, centuries, months, seasons",
+              "in 2015, in the 1990s, in May, in winter"
+            ],
+            [
+              "on",
+              "days and dates",
+              "on Monday, on 5 May, on New Year's Day"
+            ],
+            [
+              "at",
+              "clock times, short periods, *the weekend* (British English)",
+              "at 6 p.m., at night, at the end of the year"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "By or until?",
+          "body": "**by** = at or before a time; the action is completed: *By 2030, the figure will have doubled.*\n\n**until** = the situation continues up to that time and then stops: *Prices rose until 2008.*\n\nWith a length of time use **for** or **over** (*for ten years, over the decade*), not *during*."
+        },
+        {
+          "type": "table",
+          "caption": "Periods and limits",
+          "headers": [
+            "Phrase",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "from … to / between … and",
+              "start and end of a period",
+              "from 2000 to 2010, between 2000 and 2010"
+            ],
+            [
+              "over / throughout + period",
+              "during the whole period",
+              "over the period, throughout the decade"
+            ],
+            [
+              "during + noun",
+              "at some time within",
+              "during the crisis"
+            ],
+            [
+              "for + length of time",
+              "how long",
+              "for ten years"
+            ],
+            [
+              "by + time",
+              "not later than",
+              "by 2030 the figure will double"
+            ],
+            [
+              "until + time",
+              "up to that time, then it stops",
+              "prices rose until 2008"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Sales peaked **in** 2012 and then declined."
+            },
+            {
+              "en": "The figure doubled **between** 1990 **and** 2000."
+            },
+            {
+              "en": "Car use rose steadily **over** the period shown."
+            },
+            {
+              "en": "**By** 2020, more than half of homes had solar panels."
+            },
+            {
+              "en": "The number stayed the same **until** 2005, when it began to rise."
+            },
+            {
+              "en": "Many shops close **on** Sundays."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Between 2000 to 2010, sales doubled.",
+              "right": "Between 2000 and 2010, sales doubled. / From 2000 to 2010, …",
+              "why": "*between … and*, *from … to*."
+            },
+            {
+              "wrong": "The meeting is in Monday.",
+              "right": "The meeting is on Monday.",
+              "why": "Days take *on*."
+            },
+            {
+              "wrong": "During ten years, prices rose.",
+              "right": "For ten years, prices rose. / Over ten years, …",
+              "why": "A length of time takes *for* or *over*, not *during*."
+            },
+            {
+              "wrong": "I will finish the essay until Friday.",
+              "right": "I will finish the essay by Friday.",
+              "why": "*By* = not later than; *until* = continuing up to."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Vary time expressions in Task 1: *in 2005*, *over the next five years*, *by the end of the period*, *between 2010 and 2015*. Repeating *in* + year in every sentence sounds mechanical."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The number of users rose sharply ___ 2015.",
+          "options": [
+            {
+              "key": "A",
+              "text": "on"
+            },
+            {
+              "key": "B",
+              "text": "in"
+            },
+            {
+              "key": "C",
+              "text": "at"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Years take *in*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Prices remained stable ___ 2000 and 2005.",
+          "options": [
+            {
+              "key": "A",
+              "text": "from"
+            },
+            {
+              "key": "B",
+              "text": "between"
+            },
+            {
+              "key": "C",
+              "text": "during"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*Between … and* marks the start and end of a period."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *by* or *until*: The figure is expected to double ___ 2040.",
+          "answer": [
+            "by"
+          ],
+          "word_limit": 1,
+          "explanation": "*By* = at or before that time."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write *by* or *until*: Sales kept rising ___ 2008, when the crisis began.",
+          "answer": [
+            "until"
+          ],
+          "word_limit": 1,
+          "explanation": "*Until* = the action continued up to that time and then stopped."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The museum was closed ___ ten months for repairs.",
+          "options": [
+            {
+              "key": "A",
+              "text": "during"
+            },
+            {
+              "key": "B",
+              "text": "for"
+            },
+            {
+              "key": "C",
+              "text": "since"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A length of time takes *for*."
+        }
+      ]
+    },
+    {
+      "id": "prepositions-trends",
+      "title": "Prepositions for trends: rise by, rise to, from…to",
+      "level": "B1",
+      "summary_kk": "Rise by айырмашылықтың мөлшерін, ал rise to соңғы деңгейді білдіреді. Stand at, peak at, a rise of, an increase in сияқты тіркестер Task 1 сандарын дәл сипаттауға қажет.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In Task 1, prepositions tell the reader exactly **what a number means**: the starting level, the final level, or the size of the change. Using the wrong one changes the facts."
+        },
+        {
+          "type": "rule",
+          "title": "By or to?",
+          "body": "**by** = the size of the change (the difference): *Sales rose **by** 20 units* (from 50 to 70).\n\n**to** = the new level: *Sales rose **to** 70 units*.\n\n**from … to** = both levels: *Sales rose **from** 50 **to** 70 units.*"
+        },
+        {
+          "type": "table",
+          "caption": "Prepositions with trend verbs and nouns",
+          "headers": [
+            "Phrase",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "rise / fall by X",
+              "size of the change",
+              "Unemployment fell **by** 2%."
+            ],
+            [
+              "rise / fall to X",
+              "new level",
+              "Unemployment fell **to** 5%."
+            ],
+            [
+              "stand at / start at X",
+              "level at one point",
+              "The figure **stood at** 40% in 1990."
+            ],
+            [
+              "peak at / level off at X",
+              "highest point / stops changing",
+              "Sales **peaked at** 900 units."
+            ],
+            [
+              "a rise / fall of X",
+              "noun + size of change",
+              "There was **a rise of** 10%."
+            ],
+            [
+              "an increase / decrease in + thing",
+              "noun + what changed",
+              "**an increase in** car sales"
+            ],
+            [
+              "account for / make up X",
+              "share of a total",
+              "Gas **accounted for** 30% of energy."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The number of visitors increased **by** half a million **to** 3.5 million."
+            },
+            {
+              "en": "Coal use dropped **from** 60% **to** 25% over the period."
+            },
+            {
+              "en": "There was a significant increase **in** the use of public transport."
+            },
+            {
+              "en": "Oil prices peaked **at** around 140 dollars a barrel."
+            },
+            {
+              "en": "Renewables accounted **for** almost a third of electricity production."
+            },
+            {
+              "en": "Sales levelled off **at** about 2,000 units a month."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The price rose to 10% (meaning: it went up 10 per cent).",
+              "right": "The price rose by 10%.",
+              "why": "*By* = the size of the change; *to* = the final level."
+            },
+            {
+              "wrong": "There was an increase of sales.",
+              "right": "There was an increase in sales.",
+              "why": "*An increase in* + the thing that changed; *an increase of* + the amount."
+            },
+            {
+              "wrong": "The figure stood on 30%.",
+              "right": "The figure stood at 30%.",
+              "why": "*Stand at* a level."
+            },
+            {
+              "wrong": "Gas accounted 40% of the total.",
+              "right": "Gas accounted for 40% of the total.",
+              "why": "*Account for* always has *for*."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Before you write a trend sentence, ask: is my number the **difference** (*by*) or the **new level** (*to*)? This one check removes the most common factual error in Task 1."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Sales went from 200 to 260. Sales rose ___ 60.",
+          "options": [
+            {
+              "key": "A",
+              "text": "to"
+            },
+            {
+              "key": "B",
+              "text": "by"
+            },
+            {
+              "key": "C",
+              "text": "at"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "60 is the difference, so we use *by*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Sales went from 200 to 260. Sales rose ___ 260.",
+          "options": [
+            {
+              "key": "A",
+              "text": "to"
+            },
+            {
+              "key": "B",
+              "text": "by"
+            },
+            {
+              "key": "C",
+              "text": "of"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "260 is the new level, so we use *to*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: There was a sharp increase ___ the number of tourists.",
+          "answer": [
+            "in"
+          ],
+          "word_limit": 1,
+          "explanation": "*An increase in* + the thing that changes."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: In 1990, the unemployment rate stood ___ 8%.",
+          "answer": [
+            "at"
+          ],
+          "word_limit": 1,
+          "explanation": "*Stand at* + a level."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Nuclear power ___ 15% of the total.",
+          "options": [
+            {
+              "key": "A",
+              "text": "accounted for"
+            },
+            {
+              "key": "B",
+              "text": "accounted"
+            },
+            {
+              "key": "C",
+              "text": "accounted to"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The verb is *account for*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "There was a fall ___ 5% in exports.",
+          "options": [
+            {
+              "key": "A",
+              "text": "in"
+            },
+            {
+              "key": "B",
+              "text": "of"
+            },
+            {
+              "key": "C",
+              "text": "by"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "With the noun, the amount takes *of*: *a fall of 5% in exports*."
+        }
+      ]
+    },
+    {
+      "id": "dependent-prepositions",
+      "title": "Dependent prepositions",
+      "level": "B2",
+      "summary_kk": "Кейбір етістіктер, сын есімдер және зат есімдер белгілі бір предлогпен ғана қолданылады: depend on, responsible for, impact on. Оларды тіркес ретінде жаттап алу керек.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Many words are always followed by a particular preposition. There is no simple rule, so learn them as **chunks**: *depend on*, not *depend from*.\n\nA preposition is followed by a **noun** or an **-ing** form: *responsible for reducing*."
+        },
+        {
+          "type": "table",
+          "caption": "Common in IELTS essays",
+          "headers": [
+            "Type",
+            "Word + preposition"
+          ],
+          "rows": [
+            [
+              "verb",
+              "depend on, focus on, rely on, contribute to, lead to, benefit from, suffer from, invest in, result in, result from"
+            ],
+            [
+              "adjective",
+              "responsible for, aware of, dependent on, similar to, different from, interested in, capable of, harmful to"
+            ],
+            [
+              "noun",
+              "impact on, effect on, influence on, reason for, demand for, solution to, access to, increase in, cause of"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Result in or result from?",
+          "body": "**cause → result in → effect**: *Pollution results in health problems.*\n\n**effect → result from → cause**: *Health problems result from pollution.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Many students **rely on** part-time jobs to pay their fees."
+            },
+            {
+              "en": "Technology has had a huge **impact on** the way we work."
+            },
+            {
+              "en": "Governments are **responsible for** protecting citizens."
+            },
+            {
+              "en": "Air pollution **contributes to** respiratory diseases."
+            },
+            {
+              "en": "Rural areas often lack **access to** fast internet."
+            },
+            {
+              "en": "Higher taxes may **result in** lower consumption.",
+              "note": "cause → effect"
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "It depends from the weather.",
+              "right": "It depends on the weather.",
+              "why": "*Depend on*."
+            },
+            {
+              "wrong": "Smoking has a negative effect to health.",
+              "right": "Smoking has a negative effect on health.",
+              "why": "*Effect on*, *impact on*."
+            },
+            {
+              "wrong": "Parents are responsible of their children.",
+              "right": "Parents are responsible for their children.",
+              "why": "*Responsible for*."
+            },
+            {
+              "wrong": "This can lead to reduce costs.",
+              "right": "This can lead to reduced costs. / This can reduce costs.",
+              "why": "*To* here is a preposition, so it is followed by a noun or *-ing*, not a base verb."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 2 uses the same chunks again and again: *have an impact on, contribute to, lead to, benefit from, access to*. Learn ten of them perfectly — they appear in almost every essay."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gap",
+          "prompt": "Write one word: Success often depends ___ hard work.",
+          "answer": [
+            "on"
+          ],
+          "word_limit": 1,
+          "explanation": "The verb is *depend on*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Social media has a strong influence ___ young people.",
+          "options": [
+            {
+              "key": "A",
+              "text": "to"
+            },
+            {
+              "key": "B",
+              "text": "on"
+            },
+            {
+              "key": "C",
+              "text": "for"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*Influence on*, like *impact on* and *effect on*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Unemployment can ___ poverty (unemployment is the cause).",
+          "options": [
+            {
+              "key": "A",
+              "text": "result from"
+            },
+            {
+              "key": "B",
+              "text": "result in"
+            },
+            {
+              "key": "C",
+              "text": "result to"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Cause → *result in* → effect."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Who is responsible ___ cleaning the streets?",
+          "answer": [
+            "for"
+          ],
+          "word_limit": 1,
+          "explanation": "The adjective is *responsible for*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Many villages still lack access ___ clean water.",
+          "options": [
+            {
+              "key": "A",
+              "text": "to"
+            },
+            {
+              "key": "B",
+              "text": "for"
+            },
+            {
+              "key": "C",
+              "text": "of"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The noun is *access to*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exercise contributes to reduce stress."
+            },
+            {
+              "key": "B",
+              "text": "Exercise contributes to reducing stress."
+            },
+            {
+              "key": "C",
+              "text": "Exercise contributes for reducing stress."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "*To* in *contribute to* is a preposition, so it is followed by *-ing*."
+        }
+      ]
+    }
+  ]
+}

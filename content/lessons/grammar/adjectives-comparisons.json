@@ -1,0 +1,317 @@
+{
+  "category_id": "adjectives-comparisons",
+  "lessons": [
+    {
+      "id": "comparatives-superlatives",
+      "title": "Comparatives and superlatives",
+      "level": "A2",
+      "summary_kk": "Салыстырмалы шырай -er немесе more арқылы, ал күшейтпелі шырай the -est немесе the most арқылы жасалады. Good – better – best сияқты ерекше формаларды жаттап алу қажет.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Comparatives compare **two** things: *Rail travel is cheaper than air travel.* Superlatives compare one thing with **all** the others in a group: *Gas was the most important source.*"
+        },
+        {
+          "type": "table",
+          "caption": "How to form them",
+          "headers": ["Adjective", "Comparative", "Superlative"],
+          "rows": [
+            ["one syllable: cheap", "cheaper", "the cheapest"],
+            ["one syllable, vowel + consonant: big", "bigger", "the biggest"],
+            ["ending in -y: easy", "easier", "the easiest"],
+            ["two or more syllables: expensive", "more expensive", "the most expensive"],
+            ["irregular: good / bad", "better / worse", "the best / the worst"],
+            ["irregular: far / little / many", "further / less / more", "the furthest / the least / the most"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Than and the",
+          "body": "Comparatives are followed by **than**: *higher than*. Superlatives need **the** and are often followed by *in / of*: *the highest in the region, the lowest of the four countries*.\n\nNever combine both forms: *more cheaper* is wrong."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Train tickets were **cheaper than** plane tickets." },
+            { "en": "Japan had **the highest** proportion of older people." },
+            { "en": "Living in the capital is **more expensive than** living in small towns." },
+            { "en": "The situation in 2020 was **worse than** in 2019." },
+            { "en": "Coal was **the least popular** source of energy by the end of the period." },
+            { "en": "Online courses are becoming **easier** to access." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Buses are more cheaper than taxis.", "right": "Buses are cheaper than taxis.", "why": "Use *-er* or *more*, never both." },
+            { "wrong": "This was the most high figure.", "right": "This was the highest figure.", "why": "One-syllable adjectives take *-est*." },
+            { "wrong": "Prices were higher then last year.", "right": "Prices were higher than last year.", "why": "Comparison uses *than*, not *then*." },
+            { "wrong": "The results were more bad than expected.", "right": "The results were worse than expected.", "why": "*Bad* is irregular: *worse, the worst*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Every Task 1 report needs comparisons. Do not only list numbers — show the relationship: *Spain received the largest number of visitors, while Greece had the smallest.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Public transport is ___ than driving.",
+          "options": [
+            { "key": "A", "text": "more cheaper" },
+            { "key": "B", "text": "cheaper" },
+            { "key": "C", "text": "cheapest" }
+          ],
+          "answer": ["B"],
+          "explanation": "*Cheap* has one syllable: comparative *cheaper*, without *more*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the superlative (two words): Canada had ___ (large) area of forest.",
+          "answer": ["the largest"],
+          "word_limit": 2,
+          "explanation": "Superlative of *large*: *the largest*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The economic situation in 2009 was ___ than in 2008.",
+          "options": [
+            { "key": "A", "text": "badder" },
+            { "key": "B", "text": "more bad" },
+            { "key": "C", "text": "worse" }
+          ],
+          "answer": ["C"],
+          "explanation": "*Bad* is irregular: *bad – worse – the worst*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the comparative: Studying abroad is ___ (expensive) than studying at home.",
+          "answer": ["more expensive"],
+          "word_limit": 2,
+          "explanation": "Long adjectives use *more*: *more expensive*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Wind was the cheaper source of all." },
+            { "key": "B", "text": "Wind was the cheapest source of all." },
+            { "key": "C", "text": "Wind was most cheap source of all." }
+          ],
+          "answer": ["B"],
+          "explanation": "Comparing one thing with all the others → superlative: *the cheapest*."
+        }
+      ]
+    },
+    {
+      "id": "comparison-structures",
+      "title": "As…as, twice as…, the more…the more",
+      "level": "B1",
+      "summary_kk": "As…as теңдікті, not as…as кемдікті, ал twice as…as және three times higher than еселік айырмашылықты білдіреді. Бұл құрылымдар Task 1-де сандарды дәл салыстыруға көмектеседі.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Besides *-er than*, English has several structures for comparing. They are especially useful in Task 1 for showing **how big** a difference is."
+        },
+        {
+          "type": "table",
+          "caption": "Comparison structures",
+          "headers": ["Structure", "Meaning", "Example"],
+          "rows": [
+            ["as + adjective + as", "equal", "Rail is **as popular as** bus travel."],
+            ["not as / not so + adjective + as", "less", "Coal is **not as common as** gas."],
+            ["twice / three times as + adjective + as", "multiplied", "Sales were **twice as high as** in 2000."],
+            ["three times + comparative + than", "multiplied", "Costs were **three times higher than** before."],
+            ["the same as / similar to / different from", "similarity, difference", "The figure was **similar to** that of France."],
+            ["the + comparative, the + comparative", "two things change together", "**The higher** the price, **the lower** the demand."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Half and double",
+          "body": "Use **half / double / twice** with *as … as*: *half as many visitors as*, *twice as much money as*.\n\nRemember *many* for countable and *much* for uncountable nouns: *twice as many cars*, *twice as much traffic*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "In 2020, women earned **almost as much as** men." },
+            { "en": "Tram use was **not as high as** bus use in any year." },
+            { "en": "The USA produced **twice as much** waste **as** Germany." },
+            { "en": "**The more** people use cars, **the worse** air quality becomes." },
+            { "en": "Spending on health was **similar to** spending on education." },
+            { "en": "There were **half as many** students in 1990 **as** in 2010." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Gas is as cheap than coal.", "right": "Gas is as cheap as coal.", "why": "*As … as*, not *as … than*." },
+            { "wrong": "The figure was two times higher as before.", "right": "The figure was twice as high as before. / two times higher than before.", "why": "Do not mix *as … as* and *-er than*." },
+            { "wrong": "It was similar with last year.", "right": "It was similar to last year.", "why": "*Similar to*, *different from*." },
+            { "wrong": "More you practise, better you write.", "right": "The more you practise, the better you write.", "why": "This structure needs *the* twice." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*Twice as high as* and *roughly half as many as* make your Task 1 description precise without listing every number."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In 2015, solar power was ___ wind power.",
+          "options": [
+            { "key": "A", "text": "as popular than" },
+            { "key": "B", "text": "as popular as" },
+            { "key": "C", "text": "as more popular as" }
+          ],
+          "answer": ["B"],
+          "explanation": "Equality → *as + adjective + as*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Country A used ___ water as country B (A = 200 litres, B = 100 litres).",
+          "options": [
+            { "key": "A", "text": "twice as much" },
+            { "key": "B", "text": "twice as many" },
+            { "key": "C", "text": "two times more as" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Water* is uncountable → *twice as much … as*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: The more you read, ___ better your vocabulary becomes.",
+          "answer": ["the"],
+          "word_limit": 1,
+          "explanation": "*The + comparative, the + comparative*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: The results were similar ___ those of the previous study.",
+          "answer": ["to"],
+          "word_limit": 1,
+          "explanation": "The fixed phrase is *similar to*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Bus use (40%) was ___ car use (80%).",
+          "options": [
+            { "key": "A", "text": "half as high as" },
+            { "key": "B", "text": "twice as high as" },
+            { "key": "C", "text": "as high as" }
+          ],
+          "answer": ["A"],
+          "explanation": "40 is half of 80 → *half as high as*."
+        }
+      ]
+    },
+    {
+      "id": "modifying-comparisons",
+      "title": "Slightly higher, by far the largest",
+      "level": "B2",
+      "summary_kk": "Салыстырудың дәрежесін slightly, considerably, significantly, much, far сияқты сөздер көрсетеді. By far the және nearly as сияқты тіркестер Task 1-де айырмашылықтың көлемін нақты жеткізеді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In Task 1 it is not enough to say that one number is *higher*. Examiners want to know **how much** higher. We do this with modifying words before the comparative or superlative."
+        },
+        {
+          "type": "table",
+          "caption": "Size of the difference",
+          "headers": ["Small difference", "Large difference", "With superlatives"],
+          "rows": [
+            ["slightly, marginally, a little + comparative", "much, far, considerably, significantly, substantially + comparative", "by far the + superlative"],
+            ["nearly / almost as … as", "nowhere near as … as", "one of the + superlative + plural noun"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Very does not go with comparatives",
+          "body": "Say *much higher*, *far higher*, *significantly higher* — not *very higher*.\n\n*A bit* and *a lot* are informal; prefer *slightly* and *considerably* in IELTS."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The figure for 2010 was **slightly higher than** that for 2005." },
+            { "en": "China was **by far the largest** producer." },
+            { "en": "Rents in the capital were **considerably more expensive** than in other cities." },
+            { "en": "Wind energy was **nowhere near as** important **as** coal in 1990." },
+            { "en": "Women's salaries were **marginally lower** than men's." },
+            { "en": "Tokyo is **one of the most crowded** cities in the world." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The price was very higher in 2020.", "right": "The price was much higher in 2020.", "why": "*Very* cannot modify a comparative." },
+            { "wrong": "It was by far largest country.", "right": "It was by far the largest country.", "why": "*By far the* + superlative." },
+            { "wrong": "One of the biggest problem is traffic.", "right": "One of the biggest problems is traffic.", "why": "*One of the* + plural noun (verb stays singular)." },
+            { "wrong": "Sales were a lot more higher.", "right": "Sales were considerably higher.", "why": "Do not combine *more* with *-er*; avoid informal *a lot*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Choose the modifier from the numbers: 51 vs 50 → *marginally*; 60 vs 50 → *considerably*; 90 vs 30 → *far / significantly*. Accurate modifiers improve both accuracy and vocabulary scores."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Sales in July (101,000) were ___ higher than in June (100,000).",
+          "options": [
+            { "key": "A", "text": "significantly" },
+            { "key": "B", "text": "marginally" },
+            { "key": "C", "text": "very" }
+          ],
+          "answer": ["B"],
+          "explanation": "The difference is tiny → *marginally* (or *slightly*). *Very* cannot modify a comparative."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Russia is ___ largest country in the world by area.",
+          "options": [
+            { "key": "A", "text": "by far the" },
+            { "key": "B", "text": "far the" },
+            { "key": "C", "text": "much the" }
+          ],
+          "answer": ["A"],
+          "explanation": "To strengthen a superlative we use *by far the*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Costs in 2020 were ___ higher than in 2000 (a big difference; not *very*).",
+          "answer": ["much", "far", "considerably", "significantly", "substantially"],
+          "word_limit": 1,
+          "explanation": "Large differences: *much / far / considerably / significantly / substantially* + comparative."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Traffic is one of the biggest problem in cities." },
+            { "key": "B", "text": "Traffic is one of the biggest problems in cities." },
+            { "key": "C", "text": "Traffic is one of biggest problems in cities." }
+          ],
+          "answer": ["B"],
+          "explanation": "*One of the* + superlative + plural noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Rail (5%) was ___ as popular as cars (70%).",
+          "options": [
+            { "key": "A", "text": "nearly" },
+            { "key": "B", "text": "nowhere near" },
+            { "key": "C", "text": "slightly" }
+          ],
+          "answer": ["B"],
+          "explanation": "The difference is very large → *nowhere near as … as*."
+        }
+      ]
+    }
+  ]
+}
