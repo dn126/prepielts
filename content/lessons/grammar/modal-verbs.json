@@ -1,0 +1,421 @@
+{
+  "category_id": "modal-verbs",
+  "lessons": [
+    {
+      "id": "modals-ability-possibility",
+      "title": "Can, could, may, might",
+      "level": "B1",
+      "summary_kk": "Can және be able to қабілетті, ал may, might, could мүмкіндікті білдіреді. Модаль етістіктен кейін етістік әрқашан to-сыз бастапқы формада тұрады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Modal verbs add meaning to the main verb: ability, possibility, permission, obligation. They have **one form** for all persons (no -s) and are followed by the **base verb without to**: *It may rain*, not *It mays to rain*."
+        },
+        {
+          "type": "table",
+          "caption": "Ability and possibility",
+          "headers": ["Meaning", "Modal", "Example"],
+          "rows": [
+            ["present ability", "can / be able to", "Most adults **can** use a smartphone."],
+            ["past ability", "could / was able to", "Few people **could** read in the 1800s."],
+            ["general possibility", "can", "Stress **can** cause health problems."],
+            ["specific possibility (about 50%)", "may / might / could", "The new tax **may** reduce traffic."],
+            ["future ability", "will be able to", "Soon patients **will be able to** see doctors online."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Could or was able to?",
+          "body": "For a **general** past ability use *could*: *She could swim when she was five.*\n\nFor **one successful action** in the past use *was able to* (or *managed to*): *After a long search, they were able to find the cause.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Technology **can** make education more accessible.", "note": "general possibility" },
+            { "en": "Higher prices **may** encourage people to save energy." },
+            { "en": "This approach **might not** work in rural areas." },
+            { "en": "In the future, cars **will be able to** drive themselves." },
+            { "en": "Rescue teams **were able to** reach the village after two days.", "note": "one successful action" },
+            { "en": "A four-day working week **could** improve productivity." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Technology can to help students.", "right": "Technology can help students.", "why": "No *to* after modal verbs." },
+            { "wrong": "She cans speak three languages.", "right": "She can speak three languages.", "why": "Modals never take -s." },
+            { "wrong": "In the future people will can work from anywhere.", "right": "In the future people will be able to work from anywhere.", "why": "Two modals cannot go together; use *be able to*." },
+            { "wrong": "It may causes problems.", "right": "It may cause problems.", "why": "Base form after a modal." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*Can, may, might, could* help you avoid overgeneralising in Task 2: *Social media can harm teenagers* is safer and more academic than *Social media harms teenagers*."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Regular exercise ___ reduce the risk of illness.",
+          "options": [
+            { "key": "A", "text": "can" },
+            { "key": "B", "text": "cans" },
+            { "key": "C", "text": "can to" }
+          ],
+          "answer": ["A"],
+          "explanation": "General possibility → *can* + base verb, with no -s and no *to*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In ten years, students ___ attend lectures in virtual reality.",
+          "options": [
+            { "key": "A", "text": "will can" },
+            { "key": "B", "text": "will be able to" },
+            { "key": "C", "text": "can will" }
+          ],
+          "answer": ["B"],
+          "explanation": "Two modals cannot go together, so we use *will be able to* for future ability."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the base form: The new law may ___ (lead) to higher prices.",
+          "answer": ["lead"],
+          "word_limit": 1,
+          "explanation": "After *may* we use the base form: *lead*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "After hours of work, the engineers ___ repair the system.",
+          "options": [
+            { "key": "A", "text": "could" },
+            { "key": "B", "text": "were able to" },
+            { "key": "C", "text": "can" }
+          ],
+          "answer": ["B"],
+          "explanation": "One specific successful action in the past → *were able to* (or *managed to*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence expresses a possibility, not a certainty?",
+          "options": [
+            { "key": "A", "text": "The plan will reduce costs." },
+            { "key": "B", "text": "The plan might reduce costs." },
+            { "key": "C", "text": "The plan reduces costs." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Might* shows that the result is possible but not certain."
+        }
+      ]
+    },
+    {
+      "id": "modals-obligation-advice",
+      "title": "Must, have to, should",
+      "level": "B1",
+      "summary_kk": "Must және have to міндеттілікті, should және ought to кеңес пен ұсынысты білдіреді. Mustn't – тыйым, ал don't have to – қажеті жоқ деген мағына береді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "These modals express **necessity** and **advice**. In Task 2 they are essential for recommendations: *Governments should invest more in public transport.*"
+        },
+        {
+          "type": "table",
+          "caption": "Obligation, prohibition and advice",
+          "headers": ["Meaning", "Form", "Example"],
+          "rows": [
+            ["strong obligation (rule, the speaker's view)", "must", "All visitors **must** show ID."],
+            ["obligation (external, rules, laws)", "have to / has to", "Drivers **have to** pay a fee."],
+            ["prohibition", "must not (mustn't)", "Students **must not** use phones in the exam."],
+            ["no obligation", "do not have to / need not", "You **don't have to** bring a laptop."],
+            ["advice, recommendation", "should / ought to", "Schools **should** teach financial skills."],
+            ["past obligation", "had to", "Workers **had to** wear uniforms."]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Mustn't is not don't have to",
+          "body": "*You mustn't park here* = it is forbidden.\n\n*You don't have to park here* = it is not necessary; you can choose.\n\n*Must* has no past form: use **had to**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Governments **should** invest more in renewable energy." },
+            { "en": "Companies **have to** follow strict safety rules." },
+            { "en": "Patients **must not** eat for six hours before the operation." },
+            { "en": "Students **do not have to** live on campus.", "note": "it is their choice" },
+            { "en": "Parents **ought to** limit the time children spend online." },
+            { "en": "In the past, many children **had to** work on farms." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The government should to ban plastic bags.", "right": "The government should ban plastic bags.", "why": "No *to* after *should*." },
+            { "wrong": "Yesterday I must work late.", "right": "Yesterday I had to work late.", "why": "*Must* has no past form." },
+            { "wrong": "You mustn't pay; the museum is free.", "right": "You don't have to pay; the museum is free.", "why": "No obligation → *don't have to*." },
+            { "wrong": "He have to wear a uniform.", "right": "He has to wear a uniform.", "why": "*Have to* changes for *he / she / it*: *has to*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Vary recommendations in Task 2: *should, ought to, it is essential that, it would be wise to*. Use *must* only for very strong points, or the essay sounds too forceful."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Entry is free, so visitors ___ buy a ticket.",
+          "options": [
+            { "key": "A", "text": "mustn't" },
+            { "key": "B", "text": "don't have to" },
+            { "key": "C", "text": "should" }
+          ],
+          "answer": ["B"],
+          "explanation": "It is not necessary (but not forbidden) → *don't have to*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In my opinion, cities ___ provide more cycle lanes.",
+          "options": [
+            { "key": "A", "text": "should" },
+            { "key": "B", "text": "should to" },
+            { "key": "C", "text": "musted" }
+          ],
+          "answer": ["A"],
+          "explanation": "A recommendation → *should* + base verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write two words (past obligation): Last year, employees ___ work on Saturdays.",
+          "answer": ["had to"],
+          "word_limit": 2,
+          "explanation": "*Must* has no past form, so we use *had to*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Passengers ___ smoke on the plane. It is against the law.",
+          "options": [
+            { "key": "A", "text": "must not" },
+            { "key": "B", "text": "don't have to" },
+            { "key": "C", "text": "ought" }
+          ],
+          "answer": ["A"],
+          "explanation": "Something forbidden → *must not*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form of *have to*: A nurse ___ work night shifts.",
+          "answer": ["has to"],
+          "word_limit": 2,
+          "explanation": "With a singular subject we use *has to*."
+        }
+      ]
+    },
+    {
+      "id": "modals-deduction",
+      "title": "Deduction: must be, can't be, might have",
+      "level": "B2",
+      "summary_kk": "Must, can't, might және could модальдары дәлелдерге сүйенген қорытынды жасау үшін қолданылады. Өткен шақ туралы қорытындыда modal + have + етістіктің үшінші формасы қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "We use modals to show **how sure** we are about something, based on evidence. The same modals work for the present and, with **have + past participle**, for the past."
+        },
+        {
+          "type": "table",
+          "caption": "How sure are we?",
+          "headers": ["Certainty", "Present", "Past"],
+          "rows": [
+            ["almost certainly true", "must be", "must have + V3"],
+            ["possibly true", "may / might / could be", "may / might / could have + V3"],
+            ["almost certainly not true", "can't / couldn't be", "can't / couldn't have + V3"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The opposite of must is can't",
+          "body": "The opposite of *must be* (I'm sure it is) is **can't be** (I'm sure it isn't), not *mustn't be*.\n\n*The figures must be wrong* → *The figures can't be right.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The data **must be** out of date; it comes from 1998." },
+            { "en": "The sudden fall **might have been** caused by the strike." },
+            { "en": "This result **can't be** correct — the total is more than one hundred per cent." },
+            { "en": "The ancient builders **must have used** simple tools." },
+            { "en": "The survey **may not have included** older people." },
+            { "en": "The figures **could have changed** since the report was published." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "He mustn't be at home; the lights are off.", "right": "He can't be at home; the lights are off.", "why": "Negative deduction uses *can't*." },
+            { "wrong": "The prices must have rise.", "right": "The prices must have risen.", "why": "*Have* + past participle." },
+            { "wrong": "They might have went home.", "right": "They might have gone home.", "why": "Past participle of *go* is *gone*." },
+            { "wrong": "The lights are off, so they must leave an hour ago.", "right": "The lights are off, so they must have left an hour ago.", "why": "A deduction about the past needs *modal + have + V3*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 1 do not guess reasons for the data — describe only what you see. Deduction modals are more useful in Task 2 and in Reading, where you must decide what the writer *must* or *can't* mean."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The shop is closed and dark. It ___ open today.",
+          "options": [
+            { "key": "A", "text": "mustn't be" },
+            { "key": "B", "text": "can't be" },
+            { "key": "C", "text": "must be" }
+          ],
+          "answer": ["B"],
+          "explanation": "We are sure it is not open → *can't be*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The road is wet. It ___ during the night.",
+          "options": [
+            { "key": "A", "text": "must have rained" },
+            { "key": "B", "text": "must rain" },
+            { "key": "C", "text": "can't have rained" }
+          ],
+          "answer": ["A"],
+          "explanation": "A confident deduction about the past → *must have* + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past participle: The letter might have ___ (go) to the wrong address.",
+          "answer": ["gone"],
+          "word_limit": 1,
+          "explanation": "*Go – went – gone*; after *might have* we need the past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence shows the speaker is only partly sure?",
+          "options": [
+            { "key": "A", "text": "The results must be wrong." },
+            { "key": "B", "text": "The results might be wrong." },
+            { "key": "C", "text": "The results can't be wrong." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Might* expresses possibility, not certainty."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: The total is 120%, so these figures ___ be correct.",
+          "answer": ["can't", "cannot"],
+          "word_limit": 1,
+          "explanation": "We are sure the figures are not correct → *can't / cannot*."
+        }
+      ]
+    },
+    {
+      "id": "hedging",
+      "title": "Hedging: cautious academic language",
+      "level": "B2",
+      "summary_kk": "Hedging – пікірді абайлап, асыра сілтемей жеткізу тәсілі: may, tend to, it appears that, is likely to сияқты құрылымдар қолданылады. Бұл Task 2 эссесін академиялық әрі сенімді етеді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Academic writers avoid claims that are **too absolute**, such as *All young people are addicted to phones*. Instead, they **hedge**: they show the right level of certainty.\n\nHedging makes an argument more accurate and harder to attack."
+        },
+        {
+          "type": "table",
+          "caption": "Ways to hedge",
+          "headers": ["Tool", "Examples"],
+          "rows": [
+            ["modal verbs", "may, might, could, can"],
+            ["verbs", "tend to, appear to, seem to, suggest"],
+            ["adverbs", "possibly, probably, generally, often, usually"],
+            ["adjectives", "likely, possible, probable"],
+            ["quantity words", "many, most, some, a majority of (instead of *all*)"],
+            ["introductory phrases", "It appears that…, There is some evidence that…"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Do not over-hedge",
+          "body": "One hedge per claim is enough. *It might possibly perhaps be true* sounds unsure and weak.\n\nKeep your **main opinion** clear: *I firmly believe that…* — hedge the **supporting** claims."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Young people **tend to** spend more time online than older adults." },
+            { "en": "**It appears that** remote work improves job satisfaction for many employees." },
+            { "en": "A ban on cars **is likely to** reduce pollution in city centres." },
+            { "en": "**Most** parents want their children to go to university.", "note": "*most*, not *all*" },
+            { "en": "There is **some evidence that** reading on paper improves memory." },
+            { "en": "Strict rules **may** discourage creativity." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Everyone knows that technology makes people lazy.", "right": "Some people argue that technology can make people less active.", "why": "Avoid absolute claims (*everyone, always, never*)." },
+            { "wrong": "Video games always cause violence.", "right": "Violent video games may increase aggression in some children.", "why": "Hedge strong cause-and-effect claims." },
+            { "wrong": "It might possibly perhaps help.", "right": "It might help.", "why": "One hedge is enough." },
+            { "wrong": "Young people tend spend more.", "right": "Young people tend to spend more.", "why": "*Tend* is followed by *to* + verb." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Examiners reward precise, careful claims under Task Response and Lexical Resource. Replace *all / always / never* with *most / often / rarely* in your supporting points."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is the most appropriate for an academic essay?",
+          "options": [
+            { "key": "A", "text": "All teenagers waste their time on social media." },
+            { "key": "B", "text": "Many teenagers tend to spend a lot of time on social media." },
+            { "key": "C", "text": "Teenagers always waste time online." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Many* and *tend to* hedge the claim, so it is accurate and academic."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Older people ___ to prefer traditional media.",
+          "answer": ["tend"],
+          "word_limit": 1,
+          "explanation": "*Tend to* + verb is a common hedging structure."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A congestion charge ___ reduce the number of cars in the centre.",
+          "options": [
+            { "key": "A", "text": "is likely to" },
+            { "key": "B", "text": "is likely" },
+            { "key": "C", "text": "likely to" }
+          ],
+          "answer": ["A"],
+          "explanation": "The full structure is *be likely to* + verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is over-hedged?",
+          "options": [
+            { "key": "A", "text": "This policy may reduce crime." },
+            { "key": "B", "text": "This policy might perhaps possibly reduce crime." },
+            { "key": "C", "text": "This policy is likely to reduce crime." }
+          ],
+          "answer": ["B"],
+          "explanation": "Using three hedges in one claim makes the writer sound unsure."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: It ___ that the new rules have reduced accidents (cautious introductory phrase).",
+          "answer": ["appears", "seems"],
+          "word_limit": 1,
+          "explanation": "*It appears that / It seems that* introduces a claim cautiously."
+        }
+      ]
+    }
+  ]
+}

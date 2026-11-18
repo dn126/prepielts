@@ -1,0 +1,319 @@
+{
+  "category_id": "relative-clauses",
+  "lessons": [
+    {
+      "id": "defining-relative-clauses",
+      "title": "Defining relative clauses",
+      "level": "B1",
+      "summary_kk": "Defining relative clause зат есімнің қайсысы туралы айтылып тұрғанын нақтылайды және үтірсіз жазылады. Адамдар үшін who немесе that, заттар үшін which немесе that, тәуелдік үшін whose қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A defining relative clause tells us **which** person or thing we mean. Without it, the sentence loses its main meaning: *Students **who work part-time** often sleep less.*\n\nDefining clauses have **no commas**."
+        },
+        {
+          "type": "table",
+          "caption": "Relative pronouns",
+          "headers": ["Pronoun", "Used for", "Example"],
+          "rows": [
+            ["who / that", "people", "People **who** exercise live longer."],
+            ["which / that", "things, animals, ideas", "The policy **which** was introduced in 2010…"],
+            ["whose", "possession", "Countries **whose** economies depend on oil…"],
+            ["where", "places", "Cities **where** cars are banned…"],
+            ["when", "times", "The year **when** the law changed…"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Leaving out the pronoun",
+          "body": "If the relative pronoun is the **object** of the clause, you can leave it out: *The book (that) I borrowed is excellent* (I borrowed it).\n\nIf it is the **subject**, you must keep it: *The man **who** lives next door…* — not *The man lives next door…*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Employees **who** work from home save time on commuting." },
+            { "en": "The chart shows countries **whose** populations are ageing." },
+            { "en": "Cities **where** public transport is cheap have less traffic." },
+            { "en": "This is the method **that** most researchers use.", "note": "*that* could be omitted: *the method most researchers use*" },
+            { "en": "1990 was the year **when** the decline began." },
+            { "en": "Products **which** can be recycled should be labelled clearly." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "People which live in cities…", "right": "People who live in cities…", "why": "Use *who* (or *that*) for people." },
+            { "wrong": "The students who they passed the test…", "right": "The students who passed the test…", "why": "Do not repeat the subject after the relative pronoun." },
+            { "wrong": "The country that its economy is growing…", "right": "The country whose economy is growing…", "why": "Possession → *whose*." },
+            { "wrong": "The town where I was born in is small.", "right": "The town where I was born is small.", "why": "*Where* already includes the preposition *in*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Relative clauses turn two short sentences into one complex sentence, which raises your grammar score: *Many students work part-time. They often have less time to study.* → *Students who work part-time often have less time to study.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Workers ___ live far from the city spend hours commuting.",
+          "options": [
+            { "key": "A", "text": "which" },
+            { "key": "B", "text": "who" },
+            { "key": "C", "text": "whose" }
+          ],
+          "answer": ["B"],
+          "explanation": "The clause describes people and *who* is the subject of *live* → *who*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "These are regions ___ rainfall has decreased.",
+          "options": [
+            { "key": "A", "text": "whose" },
+            { "key": "B", "text": "which" },
+            { "key": "C", "text": "who" }
+          ],
+          "answer": ["A"],
+          "explanation": "The rainfall belongs to the regions → possession → *whose*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: The factory ___ my father worked has closed.",
+          "answer": ["where"],
+          "word_limit": 1,
+          "explanation": "A place in which something happens → *where* (= in which)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In which sentence can the relative pronoun be left out?",
+          "options": [
+            { "key": "A", "text": "The report that the team wrote was excellent." },
+            { "key": "B", "text": "The report that won the prize was excellent." },
+            { "key": "C", "text": "The scientist who discovered it was young." }
+          ],
+          "answer": ["A"],
+          "explanation": "In A, *that* is the object (the team wrote it), so it can be omitted. In B and C it is the subject."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The students who they failed can retake the test." },
+            { "key": "B", "text": "The students who failed can retake the test." },
+            { "key": "C", "text": "The students which failed can retake the test." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Who* is the subject; do not add *they*, and use *who* for people."
+        }
+      ]
+    },
+    {
+      "id": "non-defining-relative-clauses",
+      "title": "Non-defining relative clauses",
+      "level": "B2",
+      "summary_kk": "Non-defining relative clause зат есім туралы қосымша ақпарат береді және үтірмен бөлінеді. Мұнда that қолданылмайды, ал which бүкіл алдыңғы ойға сілтеме жасай алады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A non-defining relative clause adds **extra information** about a noun that is already clear. If you remove it, the sentence still makes sense.\n\n*Almaty, **which is the largest city in Kazakhstan**, attracts many tourists.*"
+        },
+        {
+          "type": "rule",
+          "title": "Rules",
+          "body": "- Put **commas** around the clause.\n\n- Use *who, which, whose, where, when* — **never that**.\n\n- The pronoun **cannot be left out**.\n\n- **Which** can refer to the whole previous idea: *Prices rose sharply, **which** reduced demand.*"
+        },
+        {
+          "type": "table",
+          "caption": "Defining or non-defining?",
+          "headers": ["Defining (no commas)", "Non-defining (commas)"],
+          "rows": [
+            ["My brother **who lives in Astana** is a doctor. (I have more than one brother)", "My brother, **who lives in Astana**, is a doctor. (I have one brother)"],
+            ["The cars **that use electricity** are quieter.", "Electric cars, **which are quiet**, are popular in cities."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The Amazon, **which** is the largest rainforest, is shrinking." },
+            { "en": "The survey, **which** was carried out online, had two thousand respondents." },
+            { "en": "Coal use fell by half, **which** helped reduce emissions.", "note": "*which* refers to the whole idea" },
+            { "en": "The professor, **whose** book is on the reading list, will give the lecture." },
+            { "en": "In 2008, **when** the crisis started, many firms closed." },
+            { "en": "Our tutor, **who** has taught for twenty years, gives excellent feedback." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "London, that is the capital, is expensive.", "right": "London, which is the capital, is expensive.", "why": "*That* is not used in non-defining clauses." },
+            { "wrong": "My mother who is a nurse works nights.", "right": "My mother, who is a nurse, works nights.", "why": "You have only one mother, so the clause is extra information → commas." },
+            { "wrong": "Sales fell, what was a surprise.", "right": "Sales fell, which was a surprise.", "why": "To refer to a whole idea use *which*." },
+            { "wrong": "The museum, I visited last year, is free.", "right": "The museum, which I visited last year, is free.", "why": "The pronoun cannot be left out in a non-defining clause." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "*…, which + verb* is an elegant way to add a consequence in Task 1: *Exports doubled, which made the country the largest producer in the region.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The new library, ___ opened last month, has a large study area.",
+          "options": [
+            { "key": "A", "text": "that" },
+            { "key": "B", "text": "which" },
+            { "key": "C", "text": "what" }
+          ],
+          "answer": ["B"],
+          "explanation": "Extra information between commas → non-defining clause → *which* (never *that*)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Unemployment fell to three per cent, ___ was the lowest level in decades.",
+          "options": [
+            { "key": "A", "text": "that" },
+            { "key": "B", "text": "what" },
+            { "key": "C", "text": "which" }
+          ],
+          "answer": ["C"],
+          "explanation": "*Which* can refer to the whole previous clause."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is punctuated correctly?",
+          "options": [
+            { "key": "A", "text": "Mount Everest which is in Nepal is very high." },
+            { "key": "B", "text": "Mount Everest, which is on the border of Nepal and China, is very high." },
+            { "key": "C", "text": "Mount Everest, that is in Nepal, is very high." }
+          ],
+          "answer": ["B"],
+          "explanation": "There is only one Mount Everest, so the clause is extra information → commas and *which*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: The author, ___ novels have been translated into many languages, lives in Almaty.",
+          "answer": ["whose"],
+          "word_limit": 1,
+          "explanation": "The novels belong to the author → possession → *whose*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In a non-defining clause, can the relative pronoun be left out?",
+          "options": [
+            { "key": "A", "text": "Yes, always." },
+            { "key": "B", "text": "Only when it is the object." },
+            { "key": "C", "text": "No, never." }
+          ],
+          "answer": ["C"],
+          "explanation": "The pronoun is always needed in non-defining clauses."
+        }
+      ]
+    },
+    {
+      "id": "reduced-relative-clauses",
+      "title": "Reduced relative clauses (participle clauses)",
+      "level": "B2",
+      "summary_kk": "Relative clause-ты қысқарту үшін -ing (белсенді мағына) немесе үшінші форма (ырықсыз мағына) қолданылады: people living in cities, the data shown in the graph. Бұл академиялық сөйлемдерді қысқа әрі тығыз етеді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Academic writers often shorten relative clauses by removing the pronoun and *be*, or by changing the verb to a participle.\n\n*People **who live** in cities* → *People **living** in cities*\n\n*The data **which is shown** in the graph* → *The data **shown** in the graph*"
+        },
+        {
+          "type": "rule",
+          "title": "Active or passive participle?",
+          "formula": "noun + verb-ing (active) · noun + V3 (passive)",
+          "body": "Use **-ing** when the noun **does** the action: *students taking the exam* (they take it).\n\nUse the **past participle** when the noun **receives** the action: *the products made in China* (they are made)."
+        },
+        {
+          "type": "table",
+          "caption": "From full clause to reduced clause",
+          "headers": ["Full relative clause", "Reduced"],
+          "rows": [
+            ["the people who work in tourism", "the people working in tourism"],
+            ["the goods which are exported to Europe", "the goods exported to Europe"],
+            ["the money that was spent on health", "the money spent on health"],
+            ["the line which represents Japan", "the line representing Japan"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "The table shows the number of students **studying** abroad." },
+            { "en": "The amount of waste **produced** by households has fallen." },
+            { "en": "Companies **offering** flexible hours attract more applicants." },
+            { "en": "Most of the electricity **generated** in 2020 came from gas." },
+            { "en": "The line **representing** car use rises steadily." },
+            { "en": "Children **born** after 2010 have grown up with smartphones." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The money spending on health increased.", "right": "The money spent on health increased.", "why": "Money is spent (passive) → past participle." },
+            { "wrong": "People lived in rural areas have fewer services.", "right": "People living in rural areas have fewer services.", "why": "People live there (active) → *-ing*." },
+            { "wrong": "The data showing in the graph…", "right": "The data shown in the graph…", "why": "The data is shown (passive) → *shown*." },
+            { "wrong": "The number of visitors came from Asia rose.", "right": "The number of visitors coming from Asia rose.", "why": "Use a participle, not a finite verb, in a reduced clause." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Reduced clauses are perfect for Task 1: *the proportion of energy produced from coal*, *the number of people using the internet*. They make descriptions compact and precise."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The proportion of energy ___ from wind rose to twenty per cent.",
+          "options": [
+            { "key": "A", "text": "producing" },
+            { "key": "B", "text": "produced" },
+            { "key": "C", "text": "produces" }
+          ],
+          "answer": ["B"],
+          "explanation": "Energy is produced (passive meaning) → past participle *produced*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The number of people ___ from home has doubled.",
+          "options": [
+            { "key": "A", "text": "worked" },
+            { "key": "B", "text": "working" },
+            { "key": "C", "text": "work" }
+          ],
+          "answer": ["B"],
+          "explanation": "People work (active meaning) → *working*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Reduce the clause (one word): the goods which are imported from China → the goods ___ from China",
+          "answer": ["imported"],
+          "word_limit": 1,
+          "explanation": "Passive meaning → past participle: *imported*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Reduce the clause (one word): the line which represents Germany → the line ___ Germany",
+          "answer": ["representing"],
+          "word_limit": 1,
+          "explanation": "The line represents (active) → *representing*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Most of the waste collecting in the city is recycled." },
+            { "key": "B", "text": "Most of the waste collected in the city is recycled." },
+            { "key": "C", "text": "Most of the waste collects in the city is recycled." }
+          ],
+          "answer": ["B"],
+          "explanation": "Waste is collected (passive) → *collected*."
+        }
+      ]
+    }
+  ]
+}

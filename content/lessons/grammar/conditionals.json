@@ -1,0 +1,308 @@
+{
+  "category_id": "conditionals",
+  "lessons": [
+    {
+      "id": "first-conditional",
+      "title": "Zero and first conditional, unless",
+      "level": "B1",
+      "summary_kk": "Zero conditional әрдайым шындық болатын нәтижені, ал first conditional болашақтағы шынайы мүмкіндікті білдіреді. If бөлігінде will қолданылмайды, ал unless сөзі if not мағынасын береді.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Conditional sentences have two parts: the **if clause** (the condition) and the **main clause** (the result). The clauses can come in either order; when the *if* clause comes first, put a **comma** after it."
+        },
+        {
+          "type": "table",
+          "caption": "Zero and first conditional",
+          "headers": ["Type", "If clause", "Main clause", "Meaning"],
+          "rows": [
+            ["zero", "present simple", "present simple", "always true: *If water reaches 100 °C, it boils.*"],
+            ["first", "present simple", "will / may / can + verb", "real future possibility: *If prices rise, people will buy less.*"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Unless, as long as, provided that",
+          "body": "**unless** = *if … not*: *Traffic will get worse unless the city invests in buses* (= if the city does not invest).\n\n**as long as / provided that** = only if: *Online exams are fair as long as they are well supervised.*\n\nNever use *will* in the condition clause after *if, unless, as long as, provided that*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "If you heat ice, it **melts**.", "note": "zero conditional: a fact" },
+            { "en": "If the government **reduces** taxes, consumers **will spend** more." },
+            { "en": "Students **will not improve** unless they **get** regular feedback." },
+            { "en": "Remote work **can** be productive as long as employees **have** clear goals." },
+            { "en": "If cities **plant** more trees, summer temperatures **may fall**." },
+            { "en": "Provided that funding **is** available, the project **will start** next year." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "If the government will ban cars, the air will be cleaner.", "right": "If the government bans cars, the air will be cleaner.", "why": "No *will* in the *if* clause." },
+            { "wrong": "Unless people don't recycle, waste will grow.", "right": "Unless people recycle, waste will grow.", "why": "*Unless* already means *if not*; do not add another negative." },
+            { "wrong": "If it rains we will cancel the trip.", "right": "If it rains, we will cancel the trip.", "why": "Use a comma when the *if* clause comes first." },
+            { "wrong": "If prices rise, people buy less next year.", "right": "If prices rise, people will buy less next year.", "why": "A specific future result needs *will* (first conditional)." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 2 solution paragraphs love the first conditional: *If governments invest in public transport, fewer people will drive.* It links a cause and an effect clearly."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "If the city ___ more bike lanes, more people will cycle.",
+          "options": [
+            { "key": "A", "text": "will build" },
+            { "key": "B", "text": "builds" },
+            { "key": "C", "text": "built" }
+          ],
+          "answer": ["B"],
+          "explanation": "First conditional: present simple in the *if* clause, *will* in the main clause."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Prices will keep rising ___ supply increases.",
+          "options": [
+            { "key": "A", "text": "unless" },
+            { "key": "B", "text": "if" },
+            { "key": "C", "text": "provided" }
+          ],
+          "answer": ["A"],
+          "explanation": "Meaning: prices will rise *if supply does not increase* → *unless*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: If you mix blue and yellow, you ___ (get) green.",
+          "answer": ["get"],
+          "word_limit": 1,
+          "explanation": "A general fact → zero conditional: present simple in both clauses."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "Unless students don't study, they will fail." },
+            { "key": "B", "text": "Unless students study, they will fail." },
+            { "key": "C", "text": "Unless students will study, they will fail." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Unless* = *if not*, followed by a positive present verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: If the factory closes, many workers ___ (lose) their jobs.",
+          "answer": ["will lose"],
+          "word_limit": 2,
+          "explanation": "A likely future result → *will* + base verb."
+        }
+      ]
+    },
+    {
+      "id": "second-conditional",
+      "title": "Second conditional",
+      "level": "B1",
+      "summary_kk": "Second conditional қазіргі немесе болашақтағы шындыққа жанаспайтын, ойдан шығарылған жағдайды білдіреді: if + Past Simple, would + етістік. Ресми мәтінде барлық жақта were формасы қолданылады.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The second conditional is for **imaginary** or **unlikely** situations in the present or future. The past form does **not** mean past time — it shows distance from reality."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "If + past simple, would / could / might + base verb",
+          "body": "*If public transport **were** free, more people **would use** it.*\n\nIn formal English use **were** for all persons: *If I were the minister…*. *Could* = would be able to; *might* = would possibly."
+        },
+        {
+          "type": "table",
+          "caption": "First or second conditional?",
+          "headers": ["First (real possibility)", "Second (imaginary / unlikely)"],
+          "rows": [
+            ["If I **pass** the exam, I **will study** abroad.", "If I **won** the lottery, I **would travel** the world."],
+            ["If the city **builds** a metro, traffic **will fall**.", "If cars **did not exist**, cities **would look** very different."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "If university education **were** free, more students **would apply**." },
+            { "en": "If people **worked** four days a week, they **might be** more productive." },
+            { "en": "Fewer accidents **would happen** if drivers **respected** speed limits." },
+            { "en": "If I **were** a teacher, I **would set** less homework." },
+            { "en": "If everyone **recycled**, landfill sites **could close**." },
+            { "en": "What **would** you **do** if you **lost** your phone?" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "If I would have more time, I would read more.", "right": "If I had more time, I would read more.", "why": "No *would* in the *if* clause." },
+            { "wrong": "If education was free, more people would study.", "right": "If education were free, more people would study.", "why": "In formal writing use *were* for all persons." },
+            { "wrong": "If people used less plastic, the oceans will be cleaner.", "right": "If people used less plastic, the oceans would be cleaner.", "why": "Second conditional: *would* in the main clause." },
+            { "wrong": "If I won the lottery, I would to buy a house.", "right": "If I won the lottery, I would buy a house.", "why": "No *to* after *would*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "In Task 2, the second conditional is good for hypothetical arguments: *If smartphones were banned in schools, students would concentrate better.* It shows a range of complex structures."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "If housing ___ cheaper, young people would leave home earlier.",
+          "options": [
+            { "key": "A", "text": "is" },
+            { "key": "B", "text": "were" },
+            { "key": "C", "text": "would be" }
+          ],
+          "answer": ["B"],
+          "explanation": "An imaginary present situation → second conditional: *if* + past (*were* in formal English)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: If governments banned cars in city centres, air quality ___ (improve).",
+          "answer": ["would improve"],
+          "word_limit": 2,
+          "explanation": "Second conditional main clause: *would* + base verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "If I would know the answer, I would tell you." },
+            { "key": "B", "text": "If I knew the answer, I would tell you." },
+            { "key": "C", "text": "If I knew the answer, I will tell you." }
+          ],
+          "answer": ["B"],
+          "explanation": "*If* + past simple, *would* + base verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes an imaginary situation?",
+          "options": [
+            { "key": "A", "text": "If it rains, the match will be cancelled." },
+            { "key": "B", "text": "If humans could fly, cars would not be necessary." },
+            { "key": "C", "text": "If you heat water, it boils." }
+          ],
+          "answer": ["B"],
+          "explanation": "Humans cannot fly, so this is imaginary → second conditional."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past form: If more people ___ (cycle) to work, traffic would decrease.",
+          "answer": ["cycled"],
+          "word_limit": 1,
+          "explanation": "Second conditional *if* clause → past simple: *cycled*."
+        }
+      ]
+    },
+    {
+      "id": "third-mixed-conditional",
+      "title": "Third and mixed conditionals",
+      "level": "B2",
+      "summary_kk": "Third conditional өткенде болмаған жағдай мен оның ойдағы нәтижесін білдіреді: if + Past Perfect, would have + үшінші форма. Mixed conditional өткендегі шарттың қазіргі нәтижесін көрсетеді.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The third conditional imagines a **different past**: something that did not happen and its imaginary result. It is often used to talk about regrets or missed opportunities."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "If + past perfect, would / could / might have + V3",
+          "body": "*If the city **had built** flood defences, the damage **would have been** smaller.* (It did not build them; the damage was large.)\n\n**Mixed conditional** (past condition → present result): *If I **had studied** medicine, I **would be** a doctor now.*"
+        },
+        {
+          "type": "table",
+          "caption": "Conditionals and time",
+          "headers": ["Type", "Condition", "Result", "Example"],
+          "rows": [
+            ["third", "past (unreal)", "past (unreal)", "If she had left earlier, she would have caught the train."],
+            ["mixed", "past (unreal)", "present (unreal)", "If he had saved money, he would own a house now."],
+            ["second", "present (unreal)", "present / future (unreal)", "If he saved money, he would buy a house."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "If the warning **had come** earlier, more people **would have escaped**." },
+            { "en": "The project **might have succeeded** if it **had received** more funding." },
+            { "en": "If the company **had invested** in training, it **would not have lost** so many staff." },
+            { "en": "If the railway **had been built**, the town **would be** more prosperous today.", "note": "mixed: past cause, present result" },
+            { "en": "We **could have avoided** the delay if we **had checked** the timetable." },
+            { "en": "If I **had known** about the scholarship, I **would have applied**." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "If I would have known, I would have helped.", "right": "If I had known, I would have helped.", "why": "No *would* in the *if* clause; use the past perfect." },
+            { "wrong": "If they had trained more, they would won.", "right": "If they had trained more, they would have won.", "why": "Main clause: *would have* + V3." },
+            { "wrong": "If he had studied, he would have pass the exam.", "right": "If he had studied, he would have passed the exam.", "why": "Use the past participle after *have*." },
+            { "wrong": "If I had taken the job, I would have lived in London now.", "right": "If I had taken the job, I would live in London now.", "why": "A present result (*now*) → mixed conditional: *would* + base verb." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "One accurate third or mixed conditional in a Task 2 essay shows a high grammatical range: *If governments had acted earlier, the crisis would have been less severe.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "If the bridge ___ properly, it would not have collapsed.",
+          "options": [
+            { "key": "A", "text": "was maintained" },
+            { "key": "B", "text": "had been maintained" },
+            { "key": "C", "text": "would have been maintained" }
+          ],
+          "answer": ["B"],
+          "explanation": "Unreal past condition → past perfect (here passive: *had been maintained*)."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the correct form: If we had left on time, we ___ (not / miss) the flight.",
+          "answer": ["would not have missed", "wouldn't have missed"],
+          "word_limit": 4,
+          "explanation": "Third conditional main clause: *would not have* + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "If she had accepted the offer, she ___ in Canada now.",
+          "options": [
+            { "key": "A", "text": "would live" },
+            { "key": "B", "text": "would have lived" },
+            { "key": "C", "text": "will live" }
+          ],
+          "answer": ["A"],
+          "explanation": "Past condition with a present result (*now*) → mixed conditional: *would* + base verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past perfect: If the government ___ (invest) in railways, journeys would have been faster.",
+          "answer": ["had invested"],
+          "word_limit": 2,
+          "explanation": "Third conditional *if* clause → past perfect: *had invested*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "If I had known, I would have told you." },
+            { "key": "B", "text": "If I would have known, I had told you." },
+            { "key": "C", "text": "If I knew, I would have told you." }
+          ],
+          "answer": ["A"],
+          "explanation": "Third conditional: *if* + past perfect, *would have* + past participle."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "category_id": "passive-voice",
+  "lessons": [
+    {
+      "id": "passive-forms",
+      "title": "Passive voice: form and use",
+      "level": "B1",
+      "summary_kk": "Ырықсыз етіс be етістігі мен үшінші форма арқылы жасалады және әрекетті кім жасағаны емес, әрекеттің өзі маңызды болғанда қолданылады. Академиялық мәтіндерде ол өте жиі кездеседі.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In an active sentence the subject **does** the action: *Researchers collected the data.* In a passive sentence the subject **receives** the action: *The data was collected.*\n\nWe use the passive when the doer is unknown, unimportant or obvious, and in formal and scientific writing."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "be (in the right tense) + past participle (V3)",
+          "body": "Only the verb **be** changes tense; the past participle stays the same.\n\nTo say who did the action, add **by**: *The bridge was designed by a local engineer.* Do this only when the doer is important."
+        },
+        {
+          "type": "table",
+          "caption": "Passive in different tenses",
+          "headers": ["Tense", "Passive form", "Example"],
+          "rows": [
+            ["present simple", "am / is / are + V3", "English **is spoken** worldwide."],
+            ["present continuous", "is / are being + V3", "A new hospital **is being built**."],
+            ["past simple", "was / were + V3", "The survey **was conducted** in 2020."],
+            ["present perfect", "has / have been + V3", "Many trees **have been planted**."],
+            ["future", "will be + V3", "Results **will be published** in May."],
+            ["modal", "modal + be + V3", "Waste **should be recycled**."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "Over two thousand people **were interviewed** for the study." },
+            { "en": "Plastic bags **have been banned** in several countries." },
+            { "en": "The new stadium **is being built** near the river." },
+            { "en": "The museum **was opened** by the mayor in 1995.", "note": "*by* + the doer, because it adds information" },
+            { "en": "Further research **will be needed**." },
+            { "en": "Old phones **can be recycled** to recover valuable metals." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The report was publish last year.", "right": "The report was published last year.", "why": "The passive needs the past participle." },
+            { "wrong": "A new road is building now.", "right": "A new road is being built now.", "why": "Present continuous passive: *is being* + V3." },
+            { "wrong": "The problem has solved.", "right": "The problem has been solved.", "why": "Present perfect passive: *has been* + V3." },
+            { "wrong": "The accident was happened at night.", "right": "The accident happened at night.", "why": "Verbs with no object (*happen, arrive, die, rise*) have no passive." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Use the passive in Task 1 when the chart is about things, not people: *Most electricity was generated from gas.* In Task 2, it helps to focus on the issue: *More money should be spent on education.*"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "The data ___ from five hundred households in 2022.",
+          "options": [
+            { "key": "A", "text": "collected" },
+            { "key": "B", "text": "was collected" },
+            { "key": "C", "text": "was collect" }
+          ],
+          "answer": ["B"],
+          "explanation": "The data did not collect anything; it received the action → past simple passive: *was collected*."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the passive (present perfect): Several new schools ___ (build) since 2015.",
+          "answer": ["have been built"],
+          "word_limit": 3,
+          "explanation": "Present perfect passive: *have been* + past participle *built*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "The earthquake was happened in 2005." },
+            { "key": "B", "text": "The earthquake happened in 2005." },
+            { "key": "C", "text": "The earthquake has happened in 2005." }
+          ],
+          "answer": ["B"],
+          "explanation": "*Happen* has no object, so it cannot be passive; *in 2005* needs the past simple."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the passive with a modal: Plastic ___ (should / reduce).",
+          "answer": ["should be reduced"],
+          "word_limit": 3,
+          "explanation": "Modal passive: modal + *be* + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A new metro line ___ at the moment.",
+          "options": [
+            { "key": "A", "text": "is being built" },
+            { "key": "B", "text": "is building" },
+            { "key": "C", "text": "is been built" }
+          ],
+          "answer": ["A"],
+          "explanation": "*At the moment* → present continuous passive: *is being built*."
+        }
+      ]
+    },
+    {
+      "id": "passive-process",
+      "title": "Describing a process with the passive",
+      "level": "B1",
+      "summary_kk": "Task 1 процесс диаграммасы көбіне Present Simple ырықсыз етісі мен first, next, after that сияқты реттік сөздер арқылы сипатталады. Әр кезең нақты, қысқа әрі логикалық тәртіппен жазылуы керек.",
+      "read_minutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In a Task 1 **process diagram** (how bricks are made, how water is cleaned), people are rarely important. The focus is on what **happens to** the material, so most verbs are in the **present simple passive**."
+        },
+        {
+          "type": "rule",
+          "title": "Form",
+          "formula": "is / are + V3 (+ sequencer)",
+          "body": "*First, the clay **is dug** from the ground. Next, it **is mixed** with water.*\n\nSome steps are natural processes with no object, so they stay **active**: *The water **evaporates**. The mixture **cools**.*"
+        },
+        {
+          "type": "table",
+          "caption": "Sequencers for processes",
+          "headers": ["Stage", "Words and phrases"],
+          "rows": [
+            ["beginning", "First, To begin with, The process begins when…"],
+            ["middle", "Next, Then, After that, Subsequently, Once / After + clause"],
+            ["at the same time", "Meanwhile, At the same time, While…"],
+            ["end", "Finally, Eventually, In the final stage"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "First, the tea leaves **are picked** by hand." },
+            { "en": "After that, they **are dried** in the sun for several hours." },
+            { "en": "Once the leaves **have been dried**, they **are crushed** into small pieces.", "note": "*once* + present perfect passive" },
+            { "en": "The water **is heated** until it **boils**.", "note": "*boils* is active: it happens by itself" },
+            { "en": "Finally, the product **is packed** and **delivered** to shops." },
+            { "en": "The process **consists of** seven stages, from collection to delivery." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "First, the farmers is collecting the fruit.", "right": "First, the fruit is collected.", "why": "Focus on the material and use the present simple passive." },
+            { "wrong": "The glass are melted.", "right": "The glass is melted.", "why": "*Glass* is uncountable → singular *is*." },
+            { "wrong": "Then the water is evaporated by itself.", "right": "Then the water evaporates.", "why": "Natural processes with no agent stay active." },
+            { "wrong": "Next, it put into a machine.", "right": "Next, it is put into a machine.", "why": "Do not forget *is / are*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "A good process report has an overview: *The process consists of six stages, beginning with… and ending with…*. Then describe every stage in order, without skipping any."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "First, the raw materials ___ to the factory.",
+          "options": [
+            { "key": "A", "text": "are transported" },
+            { "key": "B", "text": "transport" },
+            { "key": "C", "text": "are transport" }
+          ],
+          "answer": ["A"],
+          "explanation": "The materials receive the action → present simple passive with *are* + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the passive: Next, the mixture ___ (pour) into moulds.",
+          "answer": ["is poured"],
+          "word_limit": 2,
+          "explanation": "Present simple passive, singular subject: *is poured*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which step should stay in the ACTIVE voice?",
+          "options": [
+            { "key": "A", "text": "The bottles (wash) with hot water." },
+            { "key": "B", "text": "The liquid (cool) naturally overnight." },
+            { "key": "C", "text": "The labels (print) by machine." }
+          ],
+          "answer": ["B"],
+          "explanation": "Cooling happens by itself, with no agent: *The liquid cools naturally overnight.*"
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word (a sequencer for the last stage): ___, the boxes are loaded onto lorries.",
+          "answer": ["finally", "eventually"],
+          "word_limit": 1,
+          "explanation": "*Finally* (or *eventually*) introduces the last stage."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Once the bricks ___, they are stored for two days.",
+          "options": [
+            { "key": "A", "text": "have been cooled" },
+            { "key": "B", "text": "has cooled" },
+            { "key": "C", "text": "are cooling" }
+          ],
+          "answer": ["A"],
+          "explanation": "*Once* + a completed step → present perfect passive: *have been cooled* (plural *bricks*)."
+        }
+      ]
+    },
+    {
+      "id": "impersonal-passive",
+      "title": "It is said that… / is believed to…",
+      "level": "B2",
+      "summary_kk": "Impersonal passive құрылымдары (It is said that, X is believed to) пікірді нақты адамға сілтемей, ресми түрде жеткізеді. Олар Task 2 эссесінде жалпы көзқарастарды таныстыруға ыңғайлы.",
+      "read_minutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "When we report what **people in general** think or say, academic English uses impersonal passive structures. They sound more objective than *People say that…*."
+        },
+        {
+          "type": "rule",
+          "title": "Two patterns",
+          "formula": "It is + V3 + that… · Subject + is + V3 + to + verb",
+          "body": "Verbs: *say, believe, think, know, expect, report, consider, estimate*.\n\n*It is believed that the city was founded in the tenth century.*\n\n*The city is believed to have been founded in the tenth century.* (use **to have + V3** for an earlier time)"
+        },
+        {
+          "type": "table",
+          "caption": "From active to impersonal passive",
+          "headers": ["Active", "It is… that", "Subject + to…"],
+          "rows": [
+            ["People say that sugar is harmful.", "It is said that sugar is harmful.", "Sugar is said to be harmful."],
+            ["Experts expect that prices will rise.", "It is expected that prices will rise.", "Prices are expected to rise."],
+            ["People think that the fire started at night.", "It is thought that the fire started at night.", "The fire is thought to have started at night."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "en": "**It is widely believed that** education reduces inequality." },
+            { "en": "Regular exercise **is known to** improve mood." },
+            { "en": "**It is often argued that** tourism damages local culture." },
+            { "en": "The bridge **is thought to have been** built by Roman engineers.", "note": "*to have been* + V3: an earlier action" },
+            { "en": "**It is estimated that** a third of food is wasted.", "note": "a general estimate, often heard in public debate" },
+            { "en": "Electric cars **are expected to** become cheaper." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "It is believed sugar to be harmful.", "right": "It is believed that sugar is harmful.", "why": "After *It is believed* use *that* + clause." },
+            { "wrong": "Prices are expected rise.", "right": "Prices are expected to rise.", "why": "Subject pattern: *are expected to* + verb." },
+            { "wrong": "The castle is said to be built in 1200.", "right": "The castle is said to have been built in 1200.", "why": "For a past action use *to have been* + V3." },
+            { "wrong": "It says that exercise is useful.", "right": "It is said that exercise is useful.", "why": "The impersonal structure is passive: *It is said*." }
+          ]
+        },
+        {
+          "type": "tip",
+          "body": "Task 2 discussion essays often start a paragraph with *It is often argued that…* to present one view, then *However, it could also be argued that…* for the other."
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "___ that the new policy will create jobs.",
+          "options": [
+            { "key": "A", "text": "It is expected" },
+            { "key": "B", "text": "It expects" },
+            { "key": "C", "text": "It is expect" }
+          ],
+          "answer": ["A"],
+          "explanation": "Impersonal passive: *It is* + past participle + *that*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The disease is thought ___ from animals many years ago.",
+          "options": [
+            { "key": "A", "text": "to come" },
+            { "key": "B", "text": "to have come" },
+            { "key": "C", "text": "that it came" }
+          ],
+          "answer": ["B"],
+          "explanation": "The action happened earlier (*many years ago*) → *to have* + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write one word: Green tea is known ___ contain antioxidants.",
+          "answer": ["to"],
+          "word_limit": 1,
+          "explanation": "Subject pattern: *is known to* + verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            { "key": "A", "text": "It is widely said that reading improves vocabulary." },
+            { "key": "B", "text": "It widely says that reading improves vocabulary." },
+            { "key": "C", "text": "It is widely said reading to improve vocabulary." }
+          ],
+          "answer": ["A"],
+          "explanation": "*It is (widely) said that* + full clause."
+        },
+        {
+          "type": "gap",
+          "prompt": "Write the past participle: It is ___ (estimate) that half of the forest has disappeared.",
+          "answer": ["estimated"],
+          "word_limit": 1,
+          "explanation": "*It is estimated that…* uses the past participle *estimated*."
+        }
+      ]
+    }
+  ]
+}
