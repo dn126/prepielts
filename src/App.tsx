@@ -19,6 +19,9 @@ const ReadingPage = lazy(() => import('@/pages/ReadingPage'));
 const SearchPage = lazy(() => import('@/pages/SearchPage'));
 const FavoritesPage = lazy(() => import('@/pages/FavoritesPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
+const EssayWritePage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssayWritePage })));
+const EssayPage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssayPage })));
+const EssaysPage = lazy(() => import('@/pages/EssayPages').then((m) => ({ default: m.EssaysPage })));
 const SignInPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.SignInPage })));
 const SignUpPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.SignUpPage })));
 const ResetPage = lazy(() => import('@/pages/AuthPages').then((m) => ({ default: m.ResetPage })));
@@ -48,7 +51,9 @@ export const routes: RouteObject[] = [
       { path: 'writing', element: lazyEl(<WritingPage />) },
       { path: 'writing/guides/:lessonSlug', element: lazyEl(<LessonPage section="writing" />) },
       { path: 'writing/tasks/:taskId', element: lazyEl(<WritingTaskPage />) },
-      { path: 'writing/tasks/:taskId/write', element: <Placeholder titleKey="task.write" back /> },
+      { path: 'writing/tasks/:taskId/write', element: lazyEl(<EssayWritePage />) },
+      { path: 'writing/essays', element: lazyEl(<EssaysPage />) },
+      { path: 'writing/essays/:id', element: lazyEl(<EssayPage />) },
       { path: 'grammar', element: lazyEl(<GrammarPage />) },
       { path: 'grammar/:categorySlug', element: lazyEl(<CategoryPage />) },
       { path: 'grammar/:categorySlug/:lessonSlug', element: lazyEl(<LessonPage section="grammar" />) },

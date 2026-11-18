@@ -2,7 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import type { CategoryRow, Section } from '../content/schema';
 import { useData } from './DataProvider';
-import type { ProfilePatch } from './schema';
+import type { EssayInput, ProfilePatch } from './schema';
 
 /*
  * TanStack Query hooks over useData(). Content keys start with 'content' (cached for the
@@ -133,4 +133,40 @@ export function useSearch(query: string) {
   const { content } = useData();
   const q = query.trim();
   return useQuery({ queryKey: ['content', 'search', q], queryFn: () => content.search(q), enabled: q.length >= 2 });
+}
+
+export function useEssays() {
+  const { repo } = useData();
+  const key = useUserKey();
+  return useQuery({ queryKey: ['user', key, 'essays'], queryFn: () => repo.essays() });
+}
+
+export function useEssay(id: string | undefined) {
+  const { repo } = useData();
+  const key = useUserKey();
+  return useQuery({ queryKey: ['user', key, 'essay', id], queryFn: () => repo.essay(id!), enabled: !!id });
+}
+
+/** Saves an essay and refreshes the essay list / item caches. */
+export function useSaveEssay() {
+  const { repo } = useData();
+  const key = useUserKey();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (e: EssayInput) => repo.saveEssay(e),
+    onSuccess: (saved) => {
+      qc.setQueryData(['user', key, 'essay', saved.id], saved);
+      void qc.invalidateQueries({ queryKey: ['user', key, 'essays'] });
+    },
+  });
+}
+
+export function useDeleteEssay() {
+  const { repo } = useData();
+  const key = useUserKey();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => repo.deleteEssay(id),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['user', key, 'essays'] }),
+  });
 }

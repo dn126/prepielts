@@ -1,10 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/layout/PageHeader';
-import { SectionTitle } from '@/components/ui/Display';
+import { FileText } from 'lucide-react';
+import { CardLink, SectionTitle } from '@/components/ui/Display';
 import { CategoryIcon } from '@/components/CategoryIcon';
 import { LessonList } from '@/components/lesson/LessonList';
 import { TaskList } from '@/components/writing/TaskList';
-import { useCategoryTitle, useSectionLessons, useWritingTasks } from '@/data/hooks';
+import { useCategoryTitle, useEssays, useSectionLessons, useWritingTasks } from '@/data/hooks';
 import { LoadError, PageLoading } from './states';
 
 /** Writing hub: guides (by category) and practice tasks. */
@@ -12,6 +13,7 @@ export default function WritingPage() {
   const { t } = useTranslation();
   const guides = useSectionLessons('writing');
   const tasks = useWritingTasks();
+  const essays = useEssays();
   const catTitle = useCategoryTitle();
 
   const body = () => {
@@ -21,6 +23,13 @@ export default function WritingPage() {
     const task2 = tasks.data.filter((x) => x.task === 'task2');
     return (
       <div className="flex flex-col gap-8">
+        <CardLink
+          to="/writing/essays"
+          icon={<FileText />}
+          title={t('essay.myEssays')}
+          description={t('essay.myEssaysText')}
+          meta={essays.data ? t('essay.count', { count: essays.data.length }) : undefined}
+        />
         <section aria-labelledby="writing-guides">
           <SectionTitle id="writing-guides">{t('writing.guides')}</SectionTitle>
           <div className="flex flex-col gap-5">

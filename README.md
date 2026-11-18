@@ -212,6 +212,8 @@ src/data/hooks.ts                     TanStack Query hooks used by the screens (
 src/styles/tokens.css                 colour tokens: light, dark, high-contrast (+dark), Atkinson font
 src/i18n/{kk,ru}.json                 all UI strings (Kazakh default, Russian)
 src/lib/a11y.ts, A11yProvider.tsx     accessibility settings
+src/lib/essay-check.ts                rule-based feedback on essays (form only, not a band score); samples must pass it
+src/components/writing/*              essay editor (timer, word count, autosave), results, task list
 src/components/ui/*                   UI Kit components
 src/components/lesson/*               lesson blocks, lesson list, text-to-speech button
 src/components/charts/TaskChart.tsx   Task 1 visuals (line, bar, pie, table, process, map, mixed) with text alternatives
