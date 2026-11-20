@@ -50,31 +50,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Writing 130 words for Task 1 to save time for Task 2.",
-              "right": "Write at least 150 words for Task 1.",
-              "why": "An answer below the minimum length loses marks for Task Achievement."
-            },
-            {
-              "wrong": "Using bullet points or notes in Task 2.",
-              "right": "Write full sentences organised into paragraphs.",
-              "why": "Note form is penalised in both tasks."
-            },
-            {
-              "wrong": "Copying whole sentences from the question.",
-              "right": "Paraphrase the question in your own words.",
-              "why": "Copied words do not show your own language ability."
-            },
-            {
-              "wrong": "Writing 450 words in Task 2 to impress the examiner.",
-              "right": "Aim for roughly 260–300 words and use the spare time to check.",
-              "why": "There is no extra credit for length, and longer answers usually contain more mistakes."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Task 2 is worth **twice as much** as Task 1. Many candidates therefore start with Task 2, so that it never gets rushed. Try both orders in practice and keep the one that works for you."
         }
@@ -174,31 +149,6 @@
             { "en": "**It is likely that** remote work will remain popular." },
             { "en": "Longer school days **could** reduce the time children spend on sport." },
             { "en": "**In many cases**, public transport is cheaper than driving." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "You can't learn a language without practice.",
-              "right": "It is difficult to learn a language without regular practice.",
-              "why": "Avoid *you* and contractions, and soften the claim."
-            },
-            {
-              "wrong": "Everyone knows that fast food is bad.",
-              "right": "Fast food is widely considered to be unhealthy.",
-              "why": "*Everyone knows* is an overgeneralisation, and *bad* is vague."
-            },
-            {
-              "wrong": "Prices went up a lot.",
-              "right": "Prices rose considerably.",
-              "why": "Phrasal verbs such as *go up* and the phrase *a lot* are conversational."
-            },
-            {
-              "wrong": "Why do people still drive to work? Because buses are slow!",
-              "right": "Many people still drive to work, possibly because buses are slow.",
-              "why": "Rhetorical questions and exclamation marks are informal."
-            }
           ]
         },
         {
@@ -336,26 +286,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Some people think zoos should be closed. → Some individuals reckon zoos should be closed.",
-              "right": "It is sometimes argued that zoos no longer serve a useful purpose and should be shut down.",
-              "why": "Changing one or two words is not enough, and *reckon* is informal."
-            },
-            {
-              "wrong": "Governments should ban junk food adverts. → Governments should allow junk food adverts.",
-              "right": "Advertising for unhealthy food should be prohibited by the authorities.",
-              "why": "A paraphrase must keep the original meaning."
-            },
-            {
-              "wrong": "old people → aged persons of senior years",
-              "right": "older people / the elderly",
-              "why": "Over-complicated synonyms sound unnatural."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "You do not need to change **every** word. Topic words such as *public transport* or *the environment* can stay; change the words around them."
         }
@@ -455,26 +385,6 @@
             "Note two main ideas, one for each body paragraph.",
             "Add one explanation and one example to each idea.",
             "Write a one-line thesis for the introduction."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "One paragraph containing three unrelated ideas.",
-              "right": "Separate paragraphs, each with one main idea.",
-              "why": "Mixed ideas weaken coherence."
-            },
-            {
-              "wrong": "A single sentence used as a body paragraph.",
-              "right": "A paragraph of four to six sentences that develops the idea.",
-              "why": "Ideas must be explained and supported, not just stated."
-            },
-            {
-              "wrong": "Research shows that 87% of students prefer online classes.",
-              "right": "Many students appear to prefer the flexibility of online classes.",
-              "why": "Invented statistics are not convincing; realistic, general examples are better."
-            }
           ]
         },
         {

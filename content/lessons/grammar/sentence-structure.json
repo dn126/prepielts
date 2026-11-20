@@ -39,15 +39,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Prices rose. Demand fell. People bought less. Shops closed.", "right": "As prices rose, demand fell, so many shops closed.", "why": "Join related simple sentences to show the relationship." },
-            { "wrong": "Although the city is rich but many people are poor.", "right": "Although the city is rich, many people are poor.", "why": "Use one connector between two clauses, not two." },
-            { "wrong": "Because the price was high many people didn't buy it.", "right": "Because the price was high, many people didn't buy it.", "why": "Comma after a dependent clause that comes first." },
-            { "wrong": "Car use increased but bus use decreased and train use stayed stable and cycling rose.", "right": "Car use increased, while bus use decreased. Meanwhile, train use stayed stable and cycling rose.", "why": "Very long chains of *and* are hard to read; split them." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Aim for a mix in every paragraph: one short simple sentence for a key point, and two or three complex sentences that explain and support it."
         }
@@ -142,15 +133,6 @@
             { "en": "Although car sales fell in 2009, they recovered the following year." },
             { "en": "The city is growing quickly; consequently, housing is scarce." },
             { "en": "Many students work part-time, so they have less time to study." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Technology is useful, it saves time.", "right": "Technology is useful because it saves time.", "why": "A comma alone cannot join two independent clauses." },
-            { "wrong": "The graph shows two trends the first is a rise.", "right": "The graph shows two trends. The first is a rise.", "why": "Run-on: separate the clauses." },
-            { "wrong": "Exports rose, therefore the economy grew.", "right": "Exports rose; therefore, the economy grew.", "why": "*Therefore* needs a semicolon or a full stop before it." },
-            { "wrong": "I agree with this view, there are three reasons.", "right": "I agree with this view for three reasons.", "why": "Comma splice; rewrite as one clause or two sentences." }
           ]
         },
         {
@@ -251,15 +233,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Many people prefer cars. Because they are comfortable.", "right": "Many people prefer cars because they are comfortable.", "why": "*Because…* cannot stand alone." },
-            { "wrong": "Such as Japan and Korea.", "right": "Some countries, such as Japan and Korea, have ageing populations.", "why": "*Such as* phrases are not sentences." },
-            { "wrong": "The percentage of women in 2000 twenty per cent.", "right": "The percentage of women in 2000 was twenty per cent.", "why": "The verb is missing." },
-            { "wrong": "Prices rose sharply. Which caused problems.", "right": "Prices rose sharply, which caused problems.", "why": "A *which* clause must be attached to the previous sentence." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "When you proofread, read each sentence alone, from the end of the essay to the start. Fragments are easier to notice out of context."
         }
@@ -357,15 +330,6 @@
             { "en": "Each of the countries **shows** a similar pattern." },
             { "en": "There **is** little evidence for this claim." },
             { "en": "Public transport and cycling **are** cheaper than driving." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The number of tourists have increased.", "right": "The number of tourists has increased.", "why": "The subject is *the number* (singular)." },
-            { "wrong": "One of the biggest problem are pollution.", "right": "One of the biggest problems is pollution.", "why": "*One of the* + plural noun + singular verb." },
-            { "wrong": "There is many reasons for this.", "right": "There are many reasons for this.", "why": "*Reasons* is plural." },
-            { "wrong": "The price of houses in big cities are high.", "right": "The price of houses in big cities is high.", "why": "The subject is *the price*." }
           ]
         },
         {

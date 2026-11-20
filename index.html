@@ -8,16 +8,12 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png" />
-    <meta name="theme-color" content="#1D4ED8" />
+    <meta name="theme-color" content="#FFCC00" />
     <script>
-      // Apply saved accessibility settings before first paint (no flash of wrong theme/size).
       (function () {
         try {
           var s = JSON.parse(localStorage.getItem('rw.a11y') || '{}');
           var d = document.documentElement;
-          var dark = s.theme === 'dark' || ((!s.theme || s.theme === 'system') && matchMedia('(prefers-color-scheme: dark)').matches);
-          d.dataset.theme = dark ? 'dark' : 'light';
-          if (s.highContrast) d.dataset.contrast = 'high';
           if (s.dyslexiaFont) d.dataset.font = 'atkinson';
           if (s.reduceMotion) d.dataset.motion = 'reduce';
           if (s.textScale) d.style.setProperty('--font-scale', String(s.textScale / 100));

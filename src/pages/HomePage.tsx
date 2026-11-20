@@ -4,8 +4,8 @@ import { CardLink, LevelBadge, ListItem, SectionTitle } from '@/components/ui/Di
 import { useCategories, useCategoryTitle, useLessonsByIds, useMockTest, usePassages, useWritingTasks } from '@/data/hooks';
 import { links } from '@/data/links';
 import { MOCK_QUESTIONS } from '@/content/bundle';
+import { PixelIcon, RetroBadge } from '@/components/retro/RetroBits';
 
-/** Lessons recommended to new users, in order. */
 const START_HERE = ['writing-test-overview', 'reading-test-overview', 'task2-overview', 'task1-overview'];
 
 export default function HomePage() {
@@ -23,18 +23,29 @@ export default function HomePage() {
 
   return (
     <div className="flex flex-col gap-8">
-      <section className="flex flex-col gap-2 rounded-2xl bg-primary-soft p-5 sm:p-7">
-        <h1 className="text-2xl font-extrabold sm:text-3xl">{t('home.title')}</h1>
-        <p className="max-w-xl text-text">{t('home.subtitle')}</p>
+      <section className="flex flex-col items-center gap-2 text-center">
+        <div className="flex items-end gap-2">
+          <PixelIcon name="star" size={28} motion="twinkle" />
+          <h1 className="text-2xl font-bold sm:text-3xl">{t('home.title')}</h1>
+          <PixelIcon name="star" size={20} motion="twinkle" />
+        </div>
+        <p className="max-w-xl text-base">
+          {t('home.subtitle')} <RetroBadge kind="free" />
+        </p>
+        <hr className="mt-2 w-2/3" />
       </section>
 
       <section aria-labelledby="home-sections">
         <SectionTitle id="home-sections">{t('home.sections')}</SectionTitle>
-        <div className="grid gap-3 md:grid-cols-3">
+        <div className="grid gap-3">
           <CardLink
             to="/reading"
             icon={<BookOpenText />}
-            title="Reading"
+            title={
+              <>
+                Reading <RetroBadge kind="hot" />
+              </>
+            }
             description={t('home.readingText')}
             meta={passages.data ? t('home.passagesCount', { count: passages.data.length }) : undefined}
           />
@@ -57,7 +68,16 @@ export default function HomePage() {
 
       <section aria-labelledby="home-practice">
         <SectionTitle id="home-practice">{t('home.practice')}</SectionTitle>
-        <CardLink to="/quiz/random" icon={<Shuffle />} title={t('quiz.randomTitle')} description={t('quiz.randomText', { count: 10 })} />
+        <CardLink
+          to="/quiz/random"
+          icon={<Shuffle />}
+          title={
+            <>
+              {t('quiz.randomTitle')} <RetroBadge kind="free" />
+            </>
+          }
+          description={t('quiz.randomText', { count: 10 })}
+        />
       </section>
 
       {startLessons.length > 0 && (
@@ -88,7 +108,11 @@ export default function HomePage() {
           <CardLink
             to="/reading/mock"
             icon={<ClipboardList />}
-            title={<span lang="en">{mock.data.title}</span>}
+            title={
+              <>
+                <span lang="en">{mock.data.title}</span> <RetroBadge kind="new" />
+              </>
+            }
             description={t('home.mockText')}
             meta={`${t('common.questionsCount', { count: MOCK_QUESTIONS })} · ${t('common.minutes', { count: mock.data.minutes })}`}
           />

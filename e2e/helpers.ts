@@ -10,10 +10,3 @@ export async function expectNoA11yViolations(page: Page, label = page.url()) {
     .join('\n');
   expect(bad, `axe violations on ${label}:\n${report}`).toEqual([]);
 }
-
-export async function setTheme(page: Page, theme: 'light' | 'dark', highContrast = false) {
-  await page.addInitScript(
-    ([t, hc]) => localStorage.setItem('rw.a11y', JSON.stringify({ theme: t, highContrast: hc })),
-    [theme, highContrast] as const,
-  );
-}

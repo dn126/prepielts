@@ -43,15 +43,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Me and my friend went to the library.", "right": "My friend and I went to the library.", "why": "The subject needs the subject form *I*; it is polite to put yourself last." },
-            { "wrong": "The company and it's employees", "right": "The company and its employees", "why": "*its* = possessive; *it's* = it is." },
-            { "wrong": "Their going to build a bridge.", "right": "They're going to build a bridge.", "why": "*they're* = they are; *their* = possessive; *there* = place or *there is*." },
-            { "wrong": "This book is her's.", "right": "This book is hers.", "why": "Possessive pronouns never take an apostrophe." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 2, do not use *you* for people in general: write *people* or *individuals*. *I believe* is fine when you give your opinion, but do not start every sentence with *I*."
         }
@@ -150,15 +141,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "They enjoyed theirselves.", "right": "They enjoyed themselves.", "why": "*Theirselves* does not exist." },
-            { "wrong": "I need to relax myself.", "right": "I need to relax.", "why": "Verbs like *relax, concentrate, feel, meet* normally have no reflexive." },
-            { "wrong": "Please send the form to myself.", "right": "Please send the form to me.", "why": "Do not use a reflexive just to sound formal." },
-            { "wrong": "The two friends helped themselves with the homework.", "right": "The two friends helped each other with the homework.", "why": "When each person helps the other, use *each other*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "*By themselves* and *on their own* are useful in Task 2: *Children who study by themselves become more independent.*"
         }
@@ -249,15 +231,6 @@
             { "en": "Students can study online or on campus. **The latter** offers more contact with teachers." },
             { "en": "Some cities have banned cars from the centre. **Such measures** reduce air pollution." },
             { "en": "Many people now work from home. **This arrangement** saves time but can cause isolation." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The salary in A was higher than the B.", "right": "The salary in A was higher than that in B.", "why": "Compare salary with salary: *that in B* (or simply *than in B*)." },
-            { "wrong": "Prices in 2020 were higher than that in 2010.", "right": "Prices in 2020 were higher than those in 2010.", "why": "*Prices* is plural, so use *those*." },
-            { "wrong": "This problems are serious.", "right": "These problems are serious.", "why": "Plural nouns need *these*." },
-            { "wrong": "Many people use cars. It causes pollution.", "right": "Many people use cars. This causes pollution.", "why": "*It* cannot refer to a whole idea; use *this* (+ noun)." }
           ]
         },
         {

@@ -43,14 +43,14 @@ export function Switch({
         <span
           aria-hidden
           className={cn(
-            'absolute inset-x-1 h-8 rounded-full border-2 transition-colors',
-            checked ? 'border-primary bg-primary' : 'border-border-strong bg-surface-2',
+            'absolute inset-x-1 h-8 border-2 border-frame',
+            checked ? 'bg-primary' : 'bg-btn-face',
           )}
         />
         <span
           aria-hidden
           className={cn(
-            'absolute flex size-6 items-center justify-center rounded-full bg-surface shadow transition-transform',
+            'retro-btn absolute flex size-6 items-center justify-center transition-transform',
             checked ? 'translate-x-8' : 'translate-x-2',
           )}
         >
@@ -92,16 +92,16 @@ export function Segmented<T extends string | number>({
   return (
     <fieldset className="flex flex-col gap-2">
       <legend className={cn('mb-2 font-semibold', hideLegend && 'sr-only')}>{legend}</legend>
-      <div className="flex flex-wrap gap-1 rounded-2xl border border-border bg-surface-2 p-1">
+      <div className="flex flex-wrap gap-1 border-2 border-frame bg-btn-face p-1">
         {options.map((o) => {
           const checked = o.value === value;
           return (
             <label
               key={String(o.value)}
               className={cn(
-                'flex min-h-12 min-w-[5.5rem] flex-1 cursor-pointer items-center justify-center rounded-xl px-3 text-center font-semibold',
+                'retro-btn flex min-h-12 min-w-[5.5rem] flex-1 cursor-pointer items-center justify-center px-3 text-center',
                 'has-[:focus-visible]:outline-[length:var(--focus-width)] has-[:focus-visible]:outline-solid has-[:focus-visible]:outline-focus',
-                checked ? 'bg-surface text-link shadow-card ring-2 ring-primary' : 'text-text-2 hover:text-text',
+                checked ? 'border-t-[var(--btn-dark)] border-l-[var(--btn-dark)] border-r-[var(--btn-light)] border-b-[var(--btn-light)] bg-surface font-bold' : 'font-normal',
               )}
             >
               <input
@@ -183,9 +183,9 @@ export function FavoriteToggle({
       aria-label={label}
       onClick={onToggle}
       className={cn(
-        'inline-flex shrink-0 items-center justify-center rounded-xl transition-colors cursor-pointer hover:bg-surface-2',
+        'retro-btn inline-flex shrink-0 items-center justify-center cursor-pointer',
         size === 'lg' ? 'size-14' : 'size-12',
-        pressed ? 'text-error' : 'text-text-2',
+        pressed ? 'text-error' : 'text-text',
       )}
     >
       <Heart aria-hidden className={cn('size-6', pressed && 'fill-current')} />
@@ -193,7 +193,6 @@ export function FavoriteToggle({
   );
 }
 
-/** Toggleable filter chip (e.g. essay topics). */
 export function Chip({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: ReactNode }) {
   return (
     <button
@@ -201,8 +200,8 @@ export function Chip({ pressed, onClick, children }: { pressed: boolean; onClick
       aria-pressed={pressed}
       onClick={onClick}
       className={cn(
-        'inline-flex min-h-12 items-center gap-1.5 rounded-full border px-4 font-semibold cursor-pointer transition-colors',
-        pressed ? 'border-primary bg-primary-soft text-link' : 'border-border-strong bg-surface text-text hover:bg-surface-2',
+        'retro-btn inline-flex min-h-12 items-center gap-1.5 px-3 cursor-pointer',
+        pressed ? 'bg-surface font-bold' : 'font-normal',
       )}
     >
       {pressed && <Check aria-hidden className="size-4" strokeWidth={3} />}

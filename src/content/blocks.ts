@@ -23,10 +23,6 @@ export const tableBlock = z
   .refine((t) => t.rows.every((r) => r.length === t.headers.length), {
     message: 'every table row must have as many cells as headers',
   });
-export const mistakesBlock = z.object({
-  type: z.literal('mistakes'),
-  items: z.array(z.object({ wrong: str, right: str, why: str.optional() })).min(1),
-});
 export const tipBlock = z.object({ type: z.literal('tip'), title: str.optional(), body: str });
 
 // Writing / Reading guides
@@ -53,7 +49,6 @@ export const blockSchema = z.discriminatedUnion('type', [
   ruleBlock,
   examplesBlock,
   tableBlock,
-  mistakesBlock,
   tipBlock,
   stepsBlock,
   structureBlock,
@@ -80,9 +75,6 @@ export function blockText(b: Block): string {
       break;
     case 'table':
       parts.push(b.caption, b.headers.join(', '), ...b.rows.map((r) => r.join(', ')));
-      break;
-    case 'mistakes':
-      parts.push(...b.items.flatMap((i) => [i.wrong, i.right, i.why ?? '']));
       break;
     case 'tip':
     case 'sample':

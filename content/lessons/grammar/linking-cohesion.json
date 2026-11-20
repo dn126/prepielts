@@ -41,15 +41,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Despite the price is high, people buy it.", "right": "Despite the high price, people buy it. / Although the price is high, …", "why": "*Despite* + noun; *although* + clause." },
-            { "wrong": "Although it is cheap, but it is slow.", "right": "Although it is cheap, it is slow.", "why": "Do not use *although* and *but* together." },
-            { "wrong": "Cars are useful, however they pollute.", "right": "Cars are useful. However, they pollute.", "why": "*However* starts a new sentence (or follows a semicolon) and needs a comma." },
-            { "wrong": "Moreover, it is cheap. Moreover, it is fast. Moreover, it is safe.", "right": "It is cheap and fast. Moreover, it is safe.", "why": "Overusing one linker sounds mechanical." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Examiners reward linkers that are **accurate and varied**, not frequent. Two or three well-chosen linkers per paragraph are enough."
         }
@@ -155,15 +146,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Because of the price is high, sales fell.", "right": "Because the price is high, sales fell. / Because of the high price, …", "why": "*Because* + clause; *because of* + noun." },
-            { "wrong": "Due to people work longer, they are stressed.", "right": "Because people work longer, they are stressed.", "why": "*Due to* is not followed by a clause." },
-            { "wrong": "The weather was bad. Therefore the flight was cancelled.", "right": "The weather was bad. Therefore, the flight was cancelled.", "why": "Put a comma after *Therefore* at the start of a sentence." },
-            { "wrong": "This leads to increase pollution.", "right": "This leads to increased pollution.", "why": "*Lead to* + noun or *-ing*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "A strong body paragraph often follows this chain: idea → *because* (reason) → *as a result* (consequence) → *for example* (support)."
         }
@@ -255,15 +237,6 @@
             { "en": "The plan has two weaknesses, **namely** its cost and its timing." },
             { "en": "**A good example of this is** the bicycle-sharing scheme in Paris." },
             { "en": "**In conclusion**, the benefits of the policy outweigh its drawbacks." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Many countries, such as Japan has a high life expectancy.", "right": "Many countries, such as Japan, have a high life expectancy.", "why": "Close the *such as* phrase with a comma; the subject is *many countries*." },
-            { "wrong": "Some subjects are difficult, such as students find maths hard.", "right": "Some subjects are difficult; for example, many students find maths hard.", "why": "*Such as* + noun; a clause needs *for example*." },
-            { "wrong": "Firstly of all, I will discuss costs.", "right": "First of all, I will discuss costs.", "why": "The phrase is *First of all* (or simply *Firstly*)." },
-            { "wrong": "At last, I believe the benefits are greater.", "right": "In conclusion, I believe the benefits are greater.", "why": "*At last* means *after a long wait*." }
           ]
         },
         {
@@ -362,15 +335,6 @@
             { "en": "**Cars** remain popular. However, these **vehicles** produce most urban emissions.", "note": "synonym instead of repeating *cars*" },
             { "en": "Unemployment rose sharply. **The increase** was largest among young workers." },
             { "en": "**One major advantage of remote work is flexibility.**", "note": "a clear topic sentence" }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Moreover, cars are expensive. Furthermore, they pollute. In addition, they are noisy.", "right": "Cars are expensive and noisy. More importantly, they pollute the air.", "why": "Too many linkers sound mechanical." },
-            { "wrong": "Students like online classes because online classes are flexible and online classes are cheap.", "right": "Students like online classes because they are flexible and cheap.", "why": "Use pronouns to avoid repetition." },
-            { "wrong": "I prefer the new information to the old one.", "right": "I prefer the new information to the old.", "why": "*One / ones* cannot replace uncountable nouns." },
-            { "wrong": "Some people exercise, but others don't do it so.", "right": "Some people exercise, but others do not do so.", "why": "The correct substitute is *do so*." }
           ]
         },
         {

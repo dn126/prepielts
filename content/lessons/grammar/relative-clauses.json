@@ -41,15 +41,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "People which live in cities…", "right": "People who live in cities…", "why": "Use *who* (or *that*) for people." },
-            { "wrong": "The students who they passed the test…", "right": "The students who passed the test…", "why": "Do not repeat the subject after the relative pronoun." },
-            { "wrong": "The country that its economy is growing…", "right": "The country whose economy is growing…", "why": "Possession → *whose*." },
-            { "wrong": "The town where I was born in is small.", "right": "The town where I was born is small.", "why": "*Where* already includes the preposition *in*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Relative clauses turn two short sentences into one complex sentence, which raises your grammar score: *Many students work part-time. They often have less time to study.* → *Students who work part-time often have less time to study.*"
         }
@@ -142,15 +133,6 @@
             { "en": "The professor, **whose** book is on the reading list, will give the lecture." },
             { "en": "In 2008, **when** the crisis started, many firms closed." },
             { "en": "Our tutor, **who** has taught for twenty years, gives excellent feedback." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "London, that is the capital, is expensive.", "right": "London, which is the capital, is expensive.", "why": "*That* is not used in non-defining clauses." },
-            { "wrong": "My mother who is a nurse works nights.", "right": "My mother, who is a nurse, works nights.", "why": "You have only one mother, so the clause is extra information → commas." },
-            { "wrong": "Sales fell, what was a surprise.", "right": "Sales fell, which was a surprise.", "why": "To refer to a whole idea use *which*." },
-            { "wrong": "The museum, I visited last year, is free.", "right": "The museum, which I visited last year, is free.", "why": "The pronoun cannot be left out in a non-defining clause." }
           ]
         },
         {
@@ -249,15 +231,6 @@
             { "en": "Most of the electricity **generated** in 2020 came from gas." },
             { "en": "The line **representing** car use rises steadily." },
             { "en": "Children **born** after 2010 have grown up with smartphones." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The money spending on health increased.", "right": "The money spent on health increased.", "why": "Money is spent (passive) → past participle." },
-            { "wrong": "People lived in rural areas have fewer services.", "right": "People living in rural areas have fewer services.", "why": "People live there (active) → *-ing*." },
-            { "wrong": "The data showing in the graph…", "right": "The data shown in the graph…", "why": "The data is shown (passive) → *shown*." },
-            { "wrong": "The number of visitors came from Asia rose.", "right": "The number of visitors coming from Asia rose.", "why": "Use a participle, not a finite verb, in a reduced clause." }
           ]
         },
         {

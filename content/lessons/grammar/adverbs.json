@@ -72,31 +72,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Prices rose sharp.",
-              "right": "Prices rose sharply.",
-              "why": "A verb (*rose*) needs an adverb."
-            },
-            {
-              "wrong": "There was a sharply rise.",
-              "right": "There was a sharp rise.",
-              "why": "A noun (*rise*) needs an adjective."
-            },
-            {
-              "wrong": "The figure remained stably.",
-              "right": "The figure remained stable.",
-              "why": "After *remain* use an adjective."
-            },
-            {
-              "wrong": "Sales increased dramaticly.",
-              "right": "Sales increased dramatically.",
-              "why": "*-ic* adjectives take *-ally*."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In one Task 1 report, use both patterns: *Sales rose steadily until 2010. This was followed by a sharp fall.* This variety helps your Grammatical Range score."
         }
@@ -277,31 +252,6 @@
             },
             {
               "en": "Prices rose **extremely** quickly in the first quarter."
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "He speaks very well English.",
-              "right": "He speaks English very well.",
-              "why": "Do not put an adverb between the verb and the object."
-            },
-            {
-              "wrong": "People use often their phones.",
-              "right": "People often use their phones.",
-              "why": "Frequency adverbs go before the main verb."
-            },
-            {
-              "wrong": "They always are late.",
-              "right": "They are always late.",
-              "why": "After the verb *be*."
-            },
-            {
-              "wrong": "I have visited never Astana.",
-              "right": "I have never visited Astana.",
-              "why": "After the auxiliary, before the main verb."
             }
           ]
         },
@@ -495,31 +445,6 @@
             },
             {
               "en": "**Surprisingly**, many students prefer printed textbooks."
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Overall the figures increased.",
-              "right": "Overall, the figures increased.",
-              "why": "Use a comma after a sentence adverb."
-            },
-            {
-              "wrong": "In overall, sales rose.",
-              "right": "Overall, sales rose.",
-              "why": "*In overall* does not exist. Use *Overall* or *In general*."
-            },
-            {
-              "wrong": "Unfortunately, coal use fell in 2010.",
-              "right": "Coal use fell in 2010.",
-              "why": "Task 1 is neutral: do not add your feelings."
-            },
-            {
-              "wrong": "Admittedly that, it is expensive.",
-              "right": "Admittedly, it is expensive.",
-              "why": "A sentence adverb is not followed by *that*."
             }
           ]
         },

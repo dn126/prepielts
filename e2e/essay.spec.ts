@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 const WEAK = "Nowadays people use phones a lot.\nI think it's bad because kids don't sleep.\nIn conclusion, phones are bad.";
 
@@ -45,7 +45,7 @@ test.describe('essay editor', () => {
     await page.reload();
     await page.getByRole('button', { name: 'Жаңа эссе бастау' }).click();
     await expect(page.getByLabel('Сіздің жауабыңыз')).toHaveValue('');
-    await expect(page.getByRole('figure')).toContainText('Average daily journeys');
+    await expect(page.locator('main').getByRole('figure')).toContainText('Average daily journeys');
   });
 
   test('timer counts real time and stops while paused', async ({ page }) => {
@@ -104,25 +104,20 @@ test.describe('essay editor', () => {
 });
 
 test.describe('axe on essay screens: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        test.slow();
-        await setTheme(page, theme, hc);
-        await page.goto('/writing/essays');
-        await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-        await expectNoA11yViolations(page, `/writing/essays empty (${theme})`);
+  test('retro theme', async ({ page }) => {
+    test.slow();
+    await page.goto('/writing/essays');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await expectNoA11yViolations(page, `/writing/essays empty (retro)`);
 
-        await page.goto('/writing/tasks/t1-mixed-water/write');
-        await page.getByLabel('Сіздің жауабыңыз').fill(WEAK);
-        await page.getByRole('button', { name: 'Тексеру', exact: true }).click();
-        await expect(page.getByRole('heading', { name: 'Тексеру нәтижесі' })).toBeFocused();
-        await expectNoA11yViolations(page, `editor with results (${theme}${hc ? ', hc' : ''})`);
+    await page.goto('/writing/tasks/t1-mixed-water/write');
+    await page.getByLabel('Сіздің жауабыңыз').fill(WEAK);
+    await page.getByRole('button', { name: 'Тексеру', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Тексеру нәтижесі' })).toBeFocused();
+    await expectNoA11yViolations(page, `editor with results (retro)`);
 
-        await page.goto('/writing/essays');
-        await expect(page.getByRole('link', { name: /Екі диаграмма/ })).toBeVisible();
-        await expectNoA11yViolations(page, `/writing/essays (${theme}${hc ? ', hc' : ''})`);
-      });
-    }
-  }
+    await page.goto('/writing/essays');
+    await expect(page.getByRole('link', { name: /Екі диаграмма/ })).toBeVisible();
+    await expectNoA11yViolations(page, `/writing/essays (retro)`);
+  });
 });

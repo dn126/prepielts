@@ -3,10 +3,8 @@ import { Segmented, Slider, Switch } from '@/components/ui/Choice';
 import { useA11y } from '@/lib/A11yProvider';
 import { setLang, type Lang } from '@/i18n';
 
-/** Interface language and colour theme. */
 export function DisplaySettings() {
   const { t, i18n } = useTranslation();
-  const { settings, update } = useA11y();
   return (
     <div className="flex flex-col gap-5">
       <Segmented
@@ -19,22 +17,10 @@ export function DisplaySettings() {
           { value: 'ru', label: t('lang.ru') },
         ]}
       />
-      <Segmented
-        legend={t('theme.label')}
-        name="settings-theme"
-        value={settings.theme}
-        onChange={(v) => update({ theme: v })}
-        options={[
-          { value: 'light', label: t('theme.light') },
-          { value: 'dark', label: t('theme.dark') },
-          { value: 'system', label: t('theme.system') },
-        ]}
-      />
     </div>
   );
 }
 
-/** Accessibility settings (applied immediately, stored locally and in the account). */
 export function A11ySettingsPanel() {
   const { t } = useTranslation();
   const { settings, update } = useA11y();
@@ -65,7 +51,6 @@ export function A11ySettingsPanel() {
       </p>
       <div className="flex flex-col divide-y divide-border">
         <Switch label={t('a11y.dyslexiaFont')} hint={t('a11y.dyslexiaFontHint')} checked={settings.dyslexiaFont} onChange={(v) => update({ dyslexiaFont: v })} />
-        <Switch label={t('a11y.highContrast')} checked={settings.highContrast} onChange={(v) => update({ highContrast: v })} />
         <Switch label={t('a11y.reduceMotion')} checked={settings.reduceMotion} onChange={(v) => update({ reduceMotion: v })} />
         <Switch label={t('a11y.extraTime')} hint={t('a11y.extraTimeHint')} checked={settings.extraTime} onChange={(v) => update({ extraTime: v })} />
       </div>

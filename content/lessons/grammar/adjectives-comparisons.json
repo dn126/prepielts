@@ -42,15 +42,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Buses are more cheaper than taxis.", "right": "Buses are cheaper than taxis.", "why": "Use *-er* or *more*, never both." },
-            { "wrong": "This was the most high figure.", "right": "This was the highest figure.", "why": "One-syllable adjectives take *-est*." },
-            { "wrong": "Prices were higher then last year.", "right": "Prices were higher than last year.", "why": "Comparison uses *than*, not *then*." },
-            { "wrong": "The results were more bad than expected.", "right": "The results were worse than expected.", "why": "*Bad* is irregular: *worse, the worst*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Every Task 1 report needs comparisons. Do not only list numbers — show the relationship: *Spain received the largest number of visitors, while Greece had the smallest.*"
         }
@@ -146,15 +137,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Gas is as cheap than coal.", "right": "Gas is as cheap as coal.", "why": "*As … as*, not *as … than*." },
-            { "wrong": "The figure was two times higher as before.", "right": "The figure was twice as high as before. / two times higher than before.", "why": "Do not mix *as … as* and *-er than*." },
-            { "wrong": "It was similar with last year.", "right": "It was similar to last year.", "why": "*Similar to*, *different from*." },
-            { "wrong": "More you practise, better you write.", "right": "The more you practise, the better you write.", "why": "This structure needs *the* twice." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "*Twice as high as* and *roughly half as many as* make your Task 1 description precise without listing every number."
         }
@@ -243,15 +225,6 @@
             { "en": "Wind energy was **nowhere near as** important **as** coal in 1990." },
             { "en": "Women's salaries were **marginally lower** than men's." },
             { "en": "Tokyo is **one of the most crowded** cities in the world." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The price was very higher in 2020.", "right": "The price was much higher in 2020.", "why": "*Very* cannot modify a comparative." },
-            { "wrong": "It was by far largest country.", "right": "It was by far the largest country.", "why": "*By far the* + superlative." },
-            { "wrong": "One of the biggest problem is traffic.", "right": "One of the biggest problems is traffic.", "why": "*One of the* + plural noun (verb stays singular)." },
-            { "wrong": "Sales were a lot more higher.", "right": "Sales were considerably higher.", "why": "Do not combine *more* with *-er*; avoid informal *a lot*." }
           ]
         },
         {

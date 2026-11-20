@@ -9,6 +9,7 @@ import { Skeleton } from '@/components/ui/Display';
 import { ErrorPage, NotFoundPage } from '@/pages/StatusPages';
 
 const UiKitPage = lazy(() => import('@/pages/UiKitPage'));
+const InfoPage = lazy(() => import('@/pages/InfoPage'));
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
 const CategoryPage = lazy(() => import('@/pages/CategoryPage'));
@@ -73,6 +74,9 @@ export const routes: RouteObject[] = [
       { path: 'auth/reset', element: lazyEl(<ResetPage />) },
       { path: 'auth/update-password', element: lazyEl(<UpdatePasswordPage />) },
       { path: 'ui-kit', element: lazyEl(<UiKitPage />) },
+      { path: 'about', element: lazyEl(<InfoPage topic="about" />) },
+      { path: 'privacy', element: lazyEl(<InfoPage topic="privacy" />) },
+      { path: 'contact', element: lazyEl(<InfoPage topic="contact" />) },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

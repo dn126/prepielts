@@ -143,7 +143,7 @@ export function EssayEditor({ task, initial }: { task: WritingTaskRow; initial: 
         </div>
       </details>
 
-      <div className="sticky top-0 z-20 -mx-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-border bg-bg px-4 py-2">
+      <div className="sticky top-0 z-20 flex flex-wrap items-center gap-x-4 gap-y-2 border-2 border-frame bg-menu px-2 py-2">
         <TimerDisplay secondsLeft={left} />
         <p className="font-bold tabular-nums">{t('essay.words', { count: wc, min: task.min_words })}</p>
         <p className="ml-auto text-sm text-text-2">{savedAt ? t('essay.saved', { time: timeFmt.format(savedAt) }) : t('essay.notSaved')}</p>

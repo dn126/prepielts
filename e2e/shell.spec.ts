@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 test.describe('app shell', () => {
-  test('tab bar navigates between the 5 sections', async ({ page }) => {
+  test('side menu navigates between the 5 sections', async ({ page }) => {
     await page.goto('/');
     const nav = page.getByRole('navigation', { name: 'Негізгі мәзір' });
     await expect(nav).toBeVisible();
@@ -19,7 +19,7 @@ test.describe('app shell', () => {
     }
   });
 
-  test('tab bar targets are at least 48×48 px', async ({ page }) => {
+  test('side menu targets are at least 48×48 px', async ({ page }) => {
     await page.goto('/');
     const links = page.getByRole('navigation', { name: 'Негізгі мәзір' }).getByRole('link');
     await expect(links).toHaveCount(5);
@@ -99,21 +99,16 @@ test.describe('ui kit', () => {
     const slider = page.getByRole('slider', { name: 'Мәтін өлшемі' });
     await slider.fill('150');
     const fontSize = await page.evaluate(() => getComputedStyle(document.documentElement).fontSize);
-    expect(fontSize).toBe('24px');
+    expect(fontSize).toBe('19.5px');
   });
 });
 
 test.describe('axe: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        await setTheme(page, theme, hc);
-        for (const path of ['/', '/ui-kit', '/no-such-page']) {
-          await page.goto(path);
-          await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
-          await expectNoA11yViolations(page, `${path} (${theme}${hc ? ', hc' : ''})`);
-        }
-      });
+  test('retro theme', async ({ page }) => {
+    for (const path of ['/', '/ui-kit', '/no-such-page']) {
+      await page.goto(path);
+      await expect(page.getByRole('navigation', { name: 'Негізгі мәзір' })).toBeVisible();
+      await expectNoA11yViolations(page, `${path} (retro)`);
     }
-  }
+  });
 });

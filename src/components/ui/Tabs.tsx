@@ -43,7 +43,7 @@ export function Tabs({
 
   return (
     <div className={className}>
-      <div role="tablist" aria-label={label} onKeyDown={onKeyDown} className="flex gap-1 rounded-2xl border border-border bg-surface-2 p-1">
+      <div role="tablist" aria-label={label} onKeyDown={onKeyDown} className="flex gap-1 border-b-2 border-frame">
         {items.map((item) => {
           const selected = item.id === value;
           return (
@@ -60,8 +60,8 @@ export function Tabs({
               tabIndex={selected ? 0 : -1}
               onClick={() => onChange(item.id)}
               className={cn(
-                'min-h-12 flex-1 rounded-xl px-3 font-semibold cursor-pointer transition-colors',
-                selected ? 'bg-surface text-link shadow-card ring-2 ring-primary' : 'text-text-2 hover:text-text',
+                'retro-btn -mb-0.5 min-h-12 flex-1 px-3 cursor-pointer',
+                selected ? 'border-b-surface bg-surface font-bold' : 'font-normal',
               )}
             >
               {item.label}

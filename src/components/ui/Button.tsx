@@ -13,18 +13,18 @@ interface StyleProps {
 }
 
 const VARIANTS: Record<ButtonVariant, string> = {
-  primary: 'bg-primary text-on-primary hover:bg-primary-hover border border-transparent',
-  secondary: 'bg-surface text-link border border-border-strong hover:bg-primary-soft',
-  ghost: 'bg-transparent text-link border border-transparent hover:bg-primary-soft',
-  danger: 'bg-surface text-error border border-error hover:bg-error-soft',
+  primary: 'font-bold text-text',
+  secondary: 'font-normal text-text',
+  ghost: 'font-normal text-text',
+  danger: 'font-bold text-[var(--error-strong)]',
 };
 
 export function buttonClasses({ variant = 'primary', size = 'md', fullWidth }: StyleProps = {}) {
   return cn(
-    'inline-flex items-center justify-center gap-2 rounded-xl font-semibold no-underline select-none',
-    'transition-colors duration-150 cursor-pointer',
+    'retro-btn inline-flex items-center justify-center gap-2 no-underline select-none hover:no-underline',
+    'cursor-pointer',
     'disabled:cursor-not-allowed disabled:opacity-60 aria-disabled:cursor-not-allowed aria-disabled:opacity-60',
-    size === 'lg' ? 'min-h-14 px-6 text-lg' : 'min-h-12 px-5 text-base',
+    size === 'lg' ? 'min-h-14 px-6 text-lg' : 'min-h-12 px-4 text-base',
     fullWidth && 'w-full',
     VARIANTS[variant],
   );
@@ -32,7 +32,6 @@ export function buttonClasses({ variant = 'primary', size = 'md', fullWidth }: S
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement>, StyleProps {
   loading?: boolean;
-  /** Text read by screen readers while loading */
   loadingLabel?: string;
   leftIcon?: ReactNode;
   rightIcon?: ReactNode;
@@ -85,24 +84,19 @@ export function ButtonLink({ variant, size, fullWidth, leftIcon, rightIcon, clas
 }
 
 interface IconButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'aria-label' | 'children'> {
-  /** Required: icon-only buttons must have an accessible name */
   label: string;
   icon: ReactNode;
-  variant?: 'ghost' | 'secondary' | 'primary';
   ref?: Ref<HTMLButtonElement>;
 }
 
-export function IconButton({ label, icon, variant = 'ghost', className, type = 'button', ...rest }: IconButtonProps) {
+export function IconButton({ label, icon, className, type = 'button', ...rest }: IconButtonProps) {
   return (
     <button
       type={type}
       aria-label={label}
       className={cn(
-        'inline-flex size-12 shrink-0 items-center justify-center rounded-xl transition-colors cursor-pointer',
+        'retro-btn inline-flex size-12 shrink-0 items-center justify-center text-text cursor-pointer',
         'disabled:cursor-not-allowed disabled:opacity-60',
-        variant === 'ghost' && 'text-text hover:bg-surface-2',
-        variant === 'secondary' && 'bg-surface text-link border border-border-strong hover:bg-primary-soft',
-        variant === 'primary' && 'bg-primary text-on-primary hover:bg-primary-hover',
         className,
       )}
       {...rest}

@@ -42,14 +42,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The government announced her new budget.", "right": "The government announced its new budget.", "why": "Organisations and countries are *it* in academic English." },
-            { "wrong": "A student should check his work carefully.", "right": "A student should check their work carefully.", "why": "For a person in general, use singular *they* or a plural: *Students should check their work.*" },
-            { "wrong": "She is a very good doctress.", "right": "She is a very good doctor.", "why": "*Doctor* is used for both men and women." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 2, write about people in general with plural nouns (*Students who work part-time…*) or with singular *they*. This sounds natural and avoids the heavy *he or she*."
         }
@@ -161,15 +153,6 @@
             { "en": "The **criteria** for the scholarship are listed below.", "note": "*criteria* is plural, so the verb is *are*" },
             { "en": "**Children** in rural areas often travel long distances to school." },
             { "en": "The study compared the **lives** of workers in three countries." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Many peoples think that exams are stressful.", "right": "Many people think that exams are stressful.", "why": "*People* is already plural. (*Peoples* means nations or ethnic groups.)" },
-            { "wrong": "This criteria is important.", "right": "This criterion is important.", "why": "*Criterion* is singular; *criteria* is plural." },
-            { "wrong": "The number of childs increased.", "right": "The number of children increased.", "why": "*Child* has an irregular plural: *children*." },
-            { "wrong": "Two survies were conducted.", "right": "Two surveys were conducted.", "why": "After a vowel + y, just add -s." }
           ]
         },
         {
@@ -287,15 +270,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The teacher gave us many advices.", "right": "The teacher gave us a lot of advice.", "why": "*Advice* is uncountable: no plural and no *many*." },
-            { "wrong": "There were less cars on the road.", "right": "There were fewer cars on the road.", "why": "Use *fewer* with plural countable nouns." },
-            { "wrong": "The number of pollution increased.", "right": "The level of pollution increased.", "why": "*Pollution* is uncountable, so use *level* or *amount*, not *number*." },
-            { "wrong": "Researches show that exercise helps.", "right": "Research shows that exercise helps.", "why": "*Research* is uncountable; for countable meaning say *studies show*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Task 1 often needs *the number of* (countable: *the number of tourists*) or *the amount of* (uncountable: *the amount of electricity*). Check the noun before you choose."
         }
@@ -401,15 +375,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "She took a three-months course.", "right": "She took a three-month course.", "why": "When a number + noun describes another noun, the noun stays singular." },
-            { "wrong": "The rate of the birth fell.", "right": "The birth rate fell.", "why": "Use the fixed compound *birth rate*." },
-            { "wrong": "Many cars parks are full.", "right": "Many car parks are full.", "why": "Only the second noun becomes plural." },
-            { "wrong": "The consumption energy rose.", "right": "Energy consumption rose.", "why": "The main noun (*consumption*) comes last." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Compound nouns make Task 1 sentences shorter: *the rate of unemployment among young people* → *the youth unemployment rate*. Do not join more than three nouns, or the phrase becomes hard to read."
         }
@@ -505,15 +470,6 @@
             { "en": "Applicants must have **two years'** experience." },
             { "en": "**Women's** participation in the workforce has increased." },
             { "en": "The cost **of** living in the capital is high.", "note": "abstract idea → *of*" }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The students's results were good.", "right": "The students' results were good.", "why": "A plural ending in -s takes only an apostrophe." },
-            { "wrong": "The company increased it's profits.", "right": "The company increased its profits.", "why": "*its* is the possessive; *it's* means *it is*." },
-            { "wrong": "The childrens' books were new.", "right": "The children's books were new.", "why": "*Children* is already plural and does not end in -s, so add *'s*." },
-            { "wrong": "This is the car of my father.", "right": "This is my father's car.", "why": "With people, *'s* is more natural than *of*." }
           ]
         },
         {

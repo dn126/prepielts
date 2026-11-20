@@ -36,6 +36,11 @@ export function useSectionLessons(section: Section) {
   });
 }
 
+export function useWordLists() {
+  const { content } = useData();
+  return useQuery({ queryKey: ['content', 'word-lists'], queryFn: () => content.wordLists() });
+}
+
 export function useLesson(slug: string | undefined) {
   const { content } = useData();
   return useQuery({ queryKey: ['content', 'lesson', slug], queryFn: () => content.lesson(slug!), enabled: !!slug });

@@ -44,26 +44,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Writing about the general topic (for example, *technology*) instead of the specific question.",
-              "right": "Answer the exact question, for example whether smartphones harm students' concentration.",
-              "why": "Answers that drift from the question score low for Task Response."
-            },
-            {
-              "wrong": "Answering only one part of a two-part question.",
-              "right": "Give each question its own body paragraph.",
-              "why": "Every part of the task must be addressed."
-            },
-            {
-              "wrong": "Changing your position in the conclusion.",
-              "right": "Keep the same position from the introduction to the conclusion.",
-              "why": "An inconsistent position confuses the reader."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Read the instruction twice. A question with **and** or with **two question marks** usually contains two tasks: underline both before you plan."
         },
@@ -179,21 +159,6 @@
           "note": "The thesis (end of paragraph 1) and the conclusion express the same partly-agree position."
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Some people agree and some people disagree. There are many opinions on this topic.",
-              "right": "I partly agree: free tuition is fair, but it should depend on family income.",
-              "why": "A thesis must give **your** position, not describe other people's."
-            },
-            {
-              "wrong": "Writing *I agree* in the introduction and *I disagree* in the conclusion.",
-              "right": "Keep the same position throughout the essay.",
-              "why": "An inconsistent position lowers your Task Response score."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Choose the position you can **support most easily in English**, not necessarily the one you hold most strongly in real life."
         }
@@ -288,21 +253,6 @@
           "task_id": "t2-remote-work",
           "body": "Since the spread of high-speed internet, many employers have allowed staff to work from home. Some people believe this improves productivity, whereas others argue that employees achieve more in an office. In my view, most people work more effectively from home, provided that they still meet their colleagues regularly.\n\nSupporters of office work point out that a shared workplace makes cooperation easier. When colleagues sit near each other, they can solve problems quickly through short conversations instead of long chains of emails. Offices also separate work from private life, which helps many people concentrate. A young employee sharing a small flat, for instance, may find it difficult to focus at a kitchen table surrounded by family members. In addition, new employees often learn their jobs faster by watching experienced colleagues at work.\n\nOn the other hand, those in favour of remote work argue that it removes many daily distractions and wasted hours. Employees who do not commute save time and energy, which they can spend on their tasks or on rest. In addition, people working from home are often free to organise their day around the periods when they concentrate best. For tasks that require long periods of quiet, such as writing reports or analysing data, a home office can be far more productive than a noisy open-plan room. Avoiding crowded trains and traffic jams may also leave employees less tired at the end of the day.\n\nIn conclusion, offices support teamwork and a clear routine, but home working offers fewer interruptions and greater flexibility. I therefore believe that most employees are more productive at home, as long as they spend some time with their colleagues in person.",
           "note": "Body 1 reports the view the writer does not support; Body 2 explains the stronger view, which leads into the conclusion."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Describing both views and ending with *Both views have merit.*",
-              "right": "Both views have merit, but I believe that …",
-              "why": "The instruction asks for **your own** opinion."
-            },
-            {
-              "wrong": "Mixing both views in every paragraph.",
-              "right": "Give each view its own body paragraph.",
-              "why": "Clear paragraphing makes the discussion easy to follow."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -402,21 +352,6 @@
           "note": "The weaker side comes first and is answered in the second body paragraph, which leads to the judgement in the conclusion."
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Listing five advantages and five disadvantages in short sentences.",
-              "right": "Develop two or three points on each side with explanations.",
-              "why": "Depth is rewarded more than a long list."
-            },
-            {
-              "wrong": "There are both advantages and disadvantages. (no judgement)",
-              "right": "On balance, I believe the advantages outweigh the disadvantages.",
-              "why": "An *outweigh* question requires a clear judgement."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Use *outweigh* correctly: **the advantages outweigh the disadvantages**. It is a transitive verb, so no preposition or *than* follows it."
         }
@@ -510,21 +445,6 @@
           "note": "Each solution in paragraph 3 answers one cause from paragraph 2: promotions → limits and donations; labels → clearer labelling and education."
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The government should solve this problem.",
-              "right": "Local councils could collect food waste separately and turn it into compost.",
-              "why": "Say who should act and how."
-            },
-            {
-              "wrong": "Explaining the effects of food waste when the question asks for its causes.",
-              "right": "Explain why food is wasted, for example shopping habits or confusing date labels.",
-              "why": "Answer the question that is asked."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Two well-developed causes and two matching solutions are better than five of each listed briefly."
         }
@@ -614,21 +534,6 @@
           "task_id": "t2-smartphones",
           "body": "Nowadays, it is common to see people looking at their phones on buses, in cafés and even while walking. This essay will explain why smartphone use has become so widespread and argue that, despite some benefits, the trend is largely negative.\n\nThere are several reasons why people spend so many hours on their phones. Firstly, smartphones combine many devices in one: they serve as a map, a camera, a bank and a source of news, so people pick them up for practical reasons many times a day. Secondly, many apps are deliberately designed to hold attention. Endless feeds and constant notifications encourage users to keep scrolling long after they intended to stop. Finally, for many people the phone has become the main way of keeping in touch with friends, which makes it difficult to put down.\n\nIn my view, this development is mainly negative. It is true that smartphones make daily tasks more convenient and allow people to stay connected with distant relatives. However, heavy use often replaces activities that are important for well-being, such as sleep, exercise and face-to-face conversation. Students who check their phones constantly may also find it harder to concentrate on reading or homework for long periods. In addition, people who are always online can feel pressure to respond immediately, which may increase stress.\n\nIn conclusion, people spend long hours on their smartphones because the devices are extremely useful and because many apps are designed to be hard to leave. Although this brings some convenience, I believe that its effects on health, concentration and relationships make it a largely negative development.",
           "note": "Each body paragraph opens with a topic sentence that answers one of the two questions."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Two paragraphs about reasons and one sentence about whether the trend is positive or negative.",
-              "right": "Give each question a full body paragraph.",
-              "why": "Both parts of the task are equally important."
-            },
-            {
-              "wrong": "*Is this positive or negative?* → It has positive and negative sides.",
-              "right": "Although it has some benefits, I believe this trend is mainly negative.",
-              "why": "Give a clear answer; a balanced view is fine if you say which side is stronger."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -734,26 +639,6 @@
             { "label": "Signal", "text": "*In conclusion,* / *To conclude,*" },
             { "label": "Summary", "text": "Restate the main ideas of the body paragraphs in one sentence." },
             { "label": "Final position", "text": "Restate your opinion or answer, using different words from the introduction." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Nowadays, technology is everywhere and it is a hot topic in modern society.",
-              "right": "Start with a paraphrase of the specific question.",
-              "why": "General, memorised openings say nothing about the task and do not show your language ability."
-            },
-            {
-              "wrong": "Adding a new argument in the conclusion.",
-              "right": "Only summarise ideas you have already discussed.",
-              "why": "New ideas belong in the body paragraphs."
-            },
-            {
-              "wrong": "An introduction of 100 words full of background history.",
-              "right": "Two sentences of about 40–50 words in total.",
-              "why": "Save words and time for the body paragraphs."
-            }
           ]
         },
         {

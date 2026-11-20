@@ -42,15 +42,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "I think the problem will becomes worse.", "right": "I think the problem will become worse.", "why": "After *will* use the base form without -s." },
-            { "wrong": "The government going to raise taxes.", "right": "The government is going to raise taxes.", "why": "*Be going to* needs *am / is / are*." },
-            { "wrong": "In the future, people will to work from home.", "right": "In the future, people will work from home.", "why": "No *to* after *will*." },
-            { "wrong": "This will leads to unemployment.", "right": "This will lead to unemployment.", "why": "Base form after *will*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 2, *will* describes consequences: *If cities ban cars, air quality will improve.* Soften strong predictions with *is likely to* or *may* — this sounds more academic."
         }
@@ -148,15 +139,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "When the factory will close, many people will lose their jobs.", "right": "When the factory closes, many people will lose their jobs.", "why": "No *will* after *when* in a time clause." },
-            { "wrong": "We will wait until the rain will stop.", "right": "We will wait until the rain stops.", "why": "No *will* after *until*." },
-            { "wrong": "The train will leave at 6.15 tomorrow according to the timetable.", "right": "The train leaves at 6.15 tomorrow.", "why": "Timetables usually take the present simple." },
-            { "wrong": "If people will recycle more, there will be less waste.", "right": "If people recycle more, there will be less waste.", "why": "No *will* in the *if* clause." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Task 2 solutions often use this pattern: *When / If + present simple, … will + verb*. It shows clear cause and effect and accurate grammar."
         }
@@ -248,15 +230,6 @@
             { "en": "Coal consumption **is predicted to fall** to almost zero." },
             { "en": "Rural population figures **are expected to remain** stable." },
             { "en": "By 2060, solar power **will have become** the main source of electricity." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "In 2040 the figure rose to sixty per cent.", "right": "In 2040 the figure is expected to rise to sixty per cent.", "why": "Future years are predictions; do not use the past simple." },
-            { "wrong": "The population is expected reach five million.", "right": "The population is expected to reach five million.", "why": "*Expected* is followed by *to* + verb." },
-            { "wrong": "It is predicted the demand to double.", "right": "It is predicted that demand will double.", "why": "*It is predicted that* + full clause." },
-            { "wrong": "Sales are projected to rising.", "right": "Sales are projected to rise.", "why": "After *to* use the base form." }
           ]
         },
         {

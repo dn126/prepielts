@@ -1,8 +1,6 @@
 @import 'tailwindcss';
 @import './tokens.css';
 
-@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
-
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -27,17 +25,36 @@
   --color-warning-soft: var(--warning-soft);
   --color-focus: var(--focus);
   --color-overlay: var(--overlay);
+  --color-menu: var(--menu);
+  --color-news: var(--news);
+  --color-frame: var(--frame);
+  --color-badge: var(--badge);
+  --color-on-badge: var(--on-badge);
+  --color-btn-face: var(--btn-face);
   --font-sans: var(--app-font-ui);
   --font-serif: var(--app-font-reading);
-  --radius-card: 16px;
-  --shadow-card: var(--shadow);
+  --font-display: var(--app-font-display);
+  --font-logo: var(--app-font-logo);
+  --radius-card: 0px;
+  --shadow-card: none;
+}
+
+@theme {
   --breakpoint-xs: 22.5rem;
+  --breakpoint-retro: 52rem;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-4xl: 0px;
 }
 
 @layer base {
   html {
-    /* Text size 100–200 %: everything is in rem, so the whole UI scales */
-    font-size: calc(var(--font-scale) * 100%);
+    font-size: calc(var(--font-scale) * 81.25%);
     -webkit-text-size-adjust: 100%;
     background: var(--bg);
   }
@@ -49,7 +66,6 @@
     font-family: var(--app-font-ui);
     line-height: var(--leading);
     text-align: left;
-    -webkit-font-smoothing: antialiased;
   }
   :root[data-font='atkinson'] body {
     letter-spacing: 0.01em;
@@ -59,22 +75,32 @@
   h2,
   h3,
   h4 {
+    font-family: var(--app-font-display);
     line-height: 1.25;
     text-wrap: balance;
   }
   p {
     text-wrap: pretty;
   }
-  a {
+  :where(a) {
     color: var(--link);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  :where(a):hover,
+  :where(a):focus-visible {
+    text-decoration: underline;
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--hr);
   }
   :focus-visible {
     outline: var(--focus-width) solid var(--focus);
     outline-offset: 2px;
-    border-radius: 6px;
   }
   ::selection {
-    background: var(--primary-soft);
+    background: var(--menu);
     color: var(--text);
   }
   [hidden] {
@@ -82,7 +108,6 @@
   }
 }
 
-/* Reduced motion: system preference OR the in-app switch */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -102,21 +127,119 @@
   scroll-behavior: auto !important;
 }
 
+@keyframes retro-twinkle {
+  0%,
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: rotate(18deg) scale(0.85);
+  }
+}
+
+@keyframes retro-glow {
+  0%,
+  100% {
+    filter: none;
+  }
+  50% {
+    filter: brightness(1.25) saturate(1.4);
+  }
+}
+
+@keyframes retro-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-6deg);
+  }
+  75% {
+    transform: rotate(6deg);
+  }
+}
+
 @layer components {
   .reading-text {
     font-family: var(--app-font-reading);
-    font-size: 1.0625rem;
+    font-size: 1.1rem;
     line-height: calc(var(--leading) + 0.15);
     max-width: 68ch;
   }
   .card {
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    box-shadow: var(--shadow);
+    border: 2px solid var(--frame);
+    border-radius: 0;
+    box-shadow: none;
   }
-}
-
-@utility pb-tabbar {
-  padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 1rem);
+  .retro-title {
+    font-family: var(--app-font-display);
+    font-weight: 700;
+  }
+  .retro-logo {
+    font-family: var(--app-font-logo);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+  .retro-btn {
+    background: var(--btn-face);
+    color: var(--text);
+    border: 2px solid;
+    border-color: var(--btn-light) var(--btn-dark) var(--btn-dark) var(--btn-light);
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .retro-btn:hover:not(:disabled):not([aria-disabled='true']) {
+    background: #dcd8d0;
+  }
+  .retro-btn:active:not(:disabled):not([aria-disabled='true']),
+  .retro-btn[aria-pressed='true'] {
+    border-color: var(--btn-dark) var(--btn-light) var(--btn-light) var(--btn-dark);
+  }
+  .retro-input {
+    background: var(--surface);
+    color: var(--text);
+    border: 2px solid;
+    border-color: var(--btn-shade) var(--btn-light) var(--btn-light) var(--btn-shade);
+    outline: 1px solid var(--btn-dark);
+    outline-offset: -3px;
+    border-radius: 0;
+  }
+  .retro-input:focus-visible {
+    outline: var(--focus-width) solid var(--focus);
+    outline-offset: 2px;
+  }
+  .retro-input[aria-invalid='true'] {
+    border-color: var(--error);
+  }
+  .retro-badge {
+    display: inline-block;
+    padding: 0 0.35em;
+    background: var(--badge);
+    color: var(--on-badge);
+    font-family: var(--app-font-ui);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 1px solid var(--frame);
+  }
+  .retro-twinkle {
+    animation: retro-twinkle 1.2s ease-in-out 3;
+  }
+  .retro-glow {
+    animation: retro-glow 1.4s ease-in-out 3;
+  }
+  .retro-wiggle {
+    animation: retro-wiggle 0.8s ease-in-out 4;
+  }
+  .retro-pixel {
+    image-rendering: pixelated;
+  }
 }

@@ -1,6 +1,5 @@
 import {
   BookOpen,
-  Check,
   ClipboardCheck,
   FileText,
   Info,
@@ -10,7 +9,6 @@ import {
   MessageSquareQuote,
   Quote,
   Square,
-  X,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { Block, BlockOf } from '@/content/blocks';
@@ -45,8 +43,6 @@ export function LessonBlock({ block }: { block: Block }) {
       return <ExamplesBlock block={block} />;
     case 'table':
       return <TableBlock block={block} />;
-    case 'mistakes':
-      return <MistakesBlock block={block} />;
     case 'tip':
       return <TipBlock block={block} />;
     case 'steps':
@@ -277,44 +273,6 @@ export function TableBlock({ block }: { block: BlockOf<'table'> }) {
         </table>
       </div>
     </div>
-  );
-}
-
-export function MistakesBlock({ block }: { block: BlockOf<'mistakes'> }) {
-  const { t } = useTranslation();
-  return (
-    <section className="card p-4">
-      <h3 className="mb-3 font-extrabold">{t('lesson.mistakes')}</h3>
-      <ul className="flex flex-col gap-3">
-        {block.items.map((m, i) => (
-          <li key={i} className="flex flex-col gap-1.5 rounded-xl bg-surface-2 p-3">
-            <p className="flex items-start gap-2">
-              <X aria-hidden className="mt-1 size-5 shrink-0 text-error" strokeWidth={3} />
-              <span>
-                <span className="font-bold text-error">{t('common.incorrect')}: </span>
-                <s lang="en" className="decoration-error decoration-2">
-                  <InlineMd text={m.wrong} />
-                </s>
-              </span>
-            </p>
-            <p className="flex items-start gap-2">
-              <Check aria-hidden className="mt-1 size-5 shrink-0 text-success" strokeWidth={3} />
-              <span>
-                <span className="font-bold text-success">{t('common.correct')}: </span>
-                <span lang="en">
-                  <InlineMd text={m.right} />
-                </span>
-              </span>
-            </p>
-            {m.why && (
-              <p className="pl-7 text-sm text-text-2">
-                <InlineMd text={m.why} />
-              </p>
-            )}
-          </li>
-        ))}
-      </ul>
-    </section>
   );
 }
 

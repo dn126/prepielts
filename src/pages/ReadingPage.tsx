@@ -8,6 +8,7 @@ import { LessonList } from '@/components/lesson/LessonList';
 import { useCategoryTitle, useMockTest, usePassages, useSectionLessons } from '@/data/hooks';
 import { links } from '@/data/links';
 import { LoadError, PageLoading } from './states';
+import { MemeCard } from '@/components/retro/RetroBits';
 
 /** Reading hub: mock test, practice passages, guides. */
 export default function ReadingPage() {
@@ -69,6 +70,7 @@ export default function ReadingPage() {
     <>
       <PageHeader title="Reading" subtitle={t('reading.subtitle')} />
       {body()}
+      <MemeCard headingLevel="h2" className="card mt-6 bg-surface-2 p-3" />
     </>
   );
 }

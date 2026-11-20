@@ -41,15 +41,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Technology can to help students.", "right": "Technology can help students.", "why": "No *to* after modal verbs." },
-            { "wrong": "She cans speak three languages.", "right": "She can speak three languages.", "why": "Modals never take -s." },
-            { "wrong": "In the future people will can work from anywhere.", "right": "In the future people will be able to work from anywhere.", "why": "Two modals cannot go together; use *be able to*." },
-            { "wrong": "It may causes problems.", "right": "It may cause problems.", "why": "Base form after a modal." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "*Can, may, might, could* help you avoid overgeneralising in Task 2: *Social media can harm teenagers* is safer and more academic than *Social media harms teenagers*."
         }
@@ -149,15 +140,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The government should to ban plastic bags.", "right": "The government should ban plastic bags.", "why": "No *to* after *should*." },
-            { "wrong": "Yesterday I must work late.", "right": "Yesterday I had to work late.", "why": "*Must* has no past form." },
-            { "wrong": "You mustn't pay; the museum is free.", "right": "You don't have to pay; the museum is free.", "why": "No obligation → *don't have to*." },
-            { "wrong": "He have to wear a uniform.", "right": "He has to wear a uniform.", "why": "*Have to* changes for *he / she / it*: *has to*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Vary recommendations in Task 2: *should, ought to, it is essential that, it would be wise to*. Use *must* only for very strong points, or the essay sounds too forceful."
         }
@@ -247,15 +229,6 @@
             { "en": "The ancient builders **must have used** simple tools." },
             { "en": "The survey **may not have included** older people." },
             { "en": "The figures **could have changed** since the report was published." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "He mustn't be at home; the lights are off.", "right": "He can't be at home; the lights are off.", "why": "Negative deduction uses *can't*." },
-            { "wrong": "The prices must have rise.", "right": "The prices must have risen.", "why": "*Have* + past participle." },
-            { "wrong": "They might have went home.", "right": "They might have gone home.", "why": "Past participle of *go* is *gone*." },
-            { "wrong": "The lights are off, so they must leave an hour ago.", "right": "The lights are off, so they must have left an hour ago.", "why": "A deduction about the past needs *modal + have + V3*." }
           ]
         },
         {
@@ -351,15 +324,6 @@
             { "en": "**Most** parents want their children to go to university.", "note": "*most*, not *all*" },
             { "en": "There is **some evidence that** reading on paper improves memory." },
             { "en": "Strict rules **may** discourage creativity." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Everyone knows that technology makes people lazy.", "right": "Some people argue that technology can make people less active.", "why": "Avoid absolute claims (*everyone, always, never*)." },
-            { "wrong": "Video games always cause violence.", "right": "Violent video games may increase aggression in some children.", "why": "Hedge strong cause-and-effect claims." },
-            { "wrong": "It might possibly perhaps help.", "right": "It might help.", "why": "One hedge is enough." },
-            { "wrong": "Young people tend spend more.", "right": "Young people tend to spend more.", "why": "*Tend* is followed by *to* + verb." }
           ]
         },
         {

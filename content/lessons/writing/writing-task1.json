@@ -50,26 +50,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Cycling increased because people began to care about the environment.",
-              "right": "Cycling increased from about 10,000 to 70,000 daily journeys.",
-              "why": "Describe the data; do not explain causes that the chart does not show."
-            },
-            {
-              "wrong": "No overview, only a list of every number.",
-              "right": "An *Overall, …* paragraph that summarises the main trends, followed by selected figures.",
-              "why": "Without a clear overview, your Task Achievement score is seriously limited, however accurate the numbers are."
-            },
-            {
-              "wrong": "In conclusion, I think cycling is the best way to travel.",
-              "right": "Leave out personal opinions and recommendations.",
-              "why": "Task 1 is an objective report."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "You do not need to mention **every** number. Select the most important figures, such as starting points, end points, peaks and lows, and group similar data together."
         }
@@ -191,26 +171,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Bus journeys increased to 25,000 between 2010 and 2020.",
-              "right": "Bus journeys increased by 25,000 between 2010 and 2020.",
-              "why": "*To* gives the final level; *by* gives the size of the change."
-            },
-            {
-              "wrong": "There was a sharply rise.",
-              "right": "There was a sharp rise. / The number rose sharply.",
-              "why": "Use an adjective before a noun and an adverb after a verb."
-            },
-            {
-              "wrong": "Bus journeys were decreased.",
-              "right": "Bus journeys decreased.",
-              "why": "*Increase* and *decrease* describing a trend are intransitive, so there is no passive."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Use the **past simple** for past dates and future forms (*is expected to*, *is projected to*) for predictions. If the graph has no dates, use the present simple."
         }
@@ -307,26 +267,6 @@
           "task_id": "t1-bar-internet",
           "body": "The bar chart compares how likely people of different ages were to go online for social media, shopping and banking in one country in 2022.\n\nOverall, younger adults were the most likely to use social media, while online shopping and banking were most common among people aged 25 to 44. People aged 65 and over were the least likely to use social media or to shop online.\n\nSocial media showed the clearest difference between the age groups. It was used by 92% of 16–24-year-olds, but the figure declined in each older group, to 78%, 55% and only 30% among those aged 65 and over. In other words, the youngest group was three times as likely to use social media as the oldest group.\n\nThe pattern for shopping and banking was different. Both activities peaked in the 25–44 group, at 85% and 80% respectively, and remained fairly high among 45–64-year-olds, at 68% and 72%. Interestingly, while 70% of 16–24-year-olds shopped online, only 45% of them used online banking, a slightly lower proportion than among people aged 65 and over (48%).",
           "note": "The details are grouped by activity, not described bar by bar."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The percentage of people using social media was higher than online shopping.",
-              "right": "The percentage of people using social media was higher than the figure for online shopping.",
-              "why": "Compare like with like: a percentage with a percentage."
-            },
-            {
-              "wrong": "65+ was 30%.",
-              "right": "Among people aged 65 and over, the figure was 30%.",
-              "why": "Write about people, not about the label on the chart."
-            },
-            {
-              "wrong": "Young people were three times more likely as older people.",
-              "right": "Young people were three times as likely as older people.",
-              "why": "Multiples follow the pattern *three times as … as*."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -430,26 +370,6 @@
           "note": "Paragraph 3 describes the first chart; paragraph 4 describes the changes shown by the second."
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Coal was 45%.",
-              "right": "Coal accounted for 45% of electricity generation.",
-              "why": "Say what the percentage is a share of."
-            },
-            {
-              "wrong": "The share of nuclear power decreased by 2%.",
-              "right": "The share of nuclear power fell slightly, from 15% to 13%.",
-              "why": "The difference between two percentages is two percentage points; giving both values is clearer."
-            },
-            {
-              "wrong": "The amount of coal used fell.",
-              "right": "The proportion of electricity generated from coal fell.",
-              "why": "A pie chart shows shares, not amounts: total production may have changed."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Small slices that do not change can be covered in one short phrase, such as *hydroelectric power remained at 7%*. Spend your words on the big changes."
         }
@@ -544,26 +464,6 @@
           "task_id": "t1-table-museums",
           "body": "The table gives the annual number of visitors to four kinds of museum in a single city at ten-year intervals between 2005 and 2025.\n\nOverall, science and natural history museums became much more popular over the 20-year period, whereas visitor numbers at history museums fell steadily. By 2025, science museums had overtaken art museums to become the most visited type.\n\nIn 2005, art museums were the most popular, with 200,000 visitors, followed by history museums with 150,000. Science and natural history museums attracted fewer people, at 120,000 and 90,000 respectively. Over the next two decades, however, both of these types grew significantly. The number of visitors to science museums more than doubled to 260,000, while natural history museums saw an increase to 160,000.\n\nThe other two types followed different patterns. Visitor numbers at art museums remained fairly stable, rising slightly to 210,000 in 2015 before falling back to 190,000 in 2025. History museums, on the other hand, lost visitors throughout the period, dropping from 150,000 to 110,000.",
           "note": "Museums with rising numbers are grouped in paragraph 3; stable and falling ones in paragraph 4."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Describing the table row by row, with every number.",
-              "right": "Group the rows by trend (rising or falling) and select key figures.",
-              "why": "Listing all the data without selection does not show the main features."
-            },
-            {
-              "wrong": "Science museums had 260.",
-              "right": "Science museums attracted 260,000 visitors.",
-              "why": "Always include the unit: check the table title and headings."
-            },
-            {
-              "wrong": "History museums decreased.",
-              "right": "Visitor numbers at history museums decreased.",
-              "why": "The museums did not decrease; the number of visitors did."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -666,26 +566,6 @@
         {
           "type": "tip",
           "body": "The overview of a process states **how many stages** there are, **where the process starts and ends**, and whether it is a **cycle**."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The glass sorted by colour.",
-              "right": "The glass is sorted by colour.",
-              "why": "The present simple passive needs *is / are* + past participle."
-            },
-            {
-              "wrong": "Firstly, … Secondly, … Thirdly, … Fourthly, … Fifthly, …",
-              "right": "First, … Next, … After that, … Once …, … Finally, …",
-              "why": "Repeating one pattern sounds mechanical; vary the sequencing language."
-            },
-            {
-              "wrong": "Collection. Transport. Sorting.",
-              "right": "Used bottles are collected and then transported to a plant, where they are sorted.",
-              "why": "Turn the labels into full sentences; a list of labels is note form."
-            }
-          ]
         }
       ],
       "questions": [
@@ -781,26 +661,6 @@
           "task_id": "t1-map-village",
           "body": "The two maps show how the village of Elmford changed between 2000 and 2025.\n\nOverall, Elmford developed from a small rural settlement into a larger residential area with more modern facilities. Much of the farmland and the fields disappeared, although the forest, the river and the main road remained.\n\nIn the north of the village, the farmland was replaced by a new housing estate, and the forest in the north-east was reduced in size. To the west, a supermarket with a car park was built alongside the main road, which itself remained unchanged. In the centre, the original houses were kept, but the village shop was converted into a café.\n\nFurther south, the primary school in the south-west was extended, and the fields in the south were cleared to make way for a sports centre. Finally, a footbridge was constructed across the river on the eastern side of the village. As a result, by 2025 the village offered its residents considerably more housing, shopping and leisure facilities than it had in 2000.",
           "note": "The changes are described area by area (north → west → centre → south → east), comparing the two maps in each area."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "They built a supermarket.",
-              "right": "A supermarket was built.",
-              "why": "The builders are unknown and unimportant, so use the passive."
-            },
-            {
-              "wrong": "The forest was smaller.",
-              "right": "The forest was reduced in size.",
-              "why": "Describe the change, not only the result."
-            },
-            {
-              "wrong": "Describing every feature of the first map, then every feature of the second.",
-              "right": "Organise the report by area and compare each area at both times.",
-              "why": "Comparison is the main purpose of the task."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -901,21 +761,6 @@
             "According to the line graph, …",
             "Turning to the pie chart, …",
             "As for …, …"
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Writing 150 words about the line graph and one sentence about the pie chart.",
-              "right": "Give each chart roughly equal attention.",
-              "why": "Both visuals are part of the task."
-            },
-            {
-              "wrong": "Water use fell because people took shorter showers.",
-              "right": "Water use per person fell steadily, from 165 to 130 litres a day.",
-              "why": "The charts do not show causes, so do not invent links between them."
-            }
           ]
         },
         {

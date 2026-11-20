@@ -72,31 +72,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The percentage of young people who use social media, increased.",
-              "right": "The percentage of young people who use social media increased.",
-              "why": "No comma between the subject and the verb."
-            },
-            {
-              "wrong": "Many people think, that cities are too crowded.",
-              "right": "Many people think that cities are too crowded.",
-              "why": "No comma before *that*."
-            },
-            {
-              "wrong": "However the government disagreed.",
-              "right": "However, the government disagreed.",
-              "why": "Comma after an introductory linker."
-            },
-            {
-              "wrong": "Overall the trend was upward.",
-              "right": "Overall, the trend was upward.",
-              "why": "Comma after *Overall*."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Check three places in every paragraph: after the first linker (*However,*), after a starting *if / although / when* clause, and around *which* clauses."
         }
@@ -285,31 +260,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "i believe that english is important.",
-              "right": "I believe that English is important.",
-              "why": "*I* and languages always have capitals."
-            },
-            {
-              "wrong": "Visitors from france increased in Winter.",
-              "right": "Visitors from France increased in winter.",
-              "why": "Countries have capitals; seasons do not."
-            },
-            {
-              "wrong": "The Government should invest in Education.",
-              "right": "The government should invest in education.",
-              "why": "General nouns are not capitalised."
-            },
-            {
-              "wrong": "Sales peaked in september.",
-              "right": "Sales peaked in September.",
-              "why": "Months have capitals."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 1, country names and months appear constantly. One quick capitals check before you finish can remove several small errors."
         }
@@ -478,31 +428,6 @@
             },
             {
               "en": "One factor stands out**:** the cost of housing."
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "In the 1980's, computers were rare.",
-              "right": "In the 1980s, computers were rare.",
-              "why": "No apostrophe for plurals."
-            },
-            {
-              "wrong": "It's clear that we can't ignore this.",
-              "right": "It is clear that we cannot ignore this.",
-              "why": "Avoid contractions in IELTS essays."
-            },
-            {
-              "wrong": "The main problems are: noise and traffic.",
-              "right": "The main problems are noise and traffic. / There are two main problems: noise and traffic.",
-              "why": "A colon must follow a complete sentence."
-            },
-            {
-              "wrong": "Although it rained; we went out.",
-              "right": "Although it rained, we went out.",
-              "why": "A semicolon joins two full sentences, not a dependent clause and a sentence."
             }
           ]
         },

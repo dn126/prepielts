@@ -39,15 +39,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The graph show the sales of three products.", "right": "The graph shows the sales of three products.", "why": "*The graph* = it, so the verb needs -s." },
-            { "wrong": "The table doesn't shows any data for 2005.", "right": "The table doesn't show any data for 2005.", "why": "After *does / doesn't* use the base form, without -s." },
-            { "wrong": "The number of tourists increase every year.", "right": "The number of tourists increases every year.", "why": "The subject is *the number* (singular)." },
-            { "wrong": "People is worried about prices.", "right": "People are worried about prices.", "why": "*People* is plural." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Use the present simple for the first sentence of Task 1 (*The line graph illustrates…*) and for the whole of a process or map description when no years are given."
         }
@@ -141,15 +132,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Nowadays more people work from home than ever, and the number grow.", "right": "Nowadays more people work from home than ever, and the number is growing.", "why": "A trend that is happening now needs the present continuous." },
-            { "wrong": "The prices are riseing.", "right": "The prices are rising.", "why": "Drop the final *-e* before *-ing*." },
-            { "wrong": "Technology changing our lives.", "right": "Technology is changing our lives.", "why": "Do not forget *am / is / are*." },
-            { "wrong": "He is plaing tennis.", "right": "He is playing tennis.", "why": "Keep the *-y* before *-ing*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In a Task 2 introduction, the present continuous shows a current trend: *Increasingly, universities are offering courses online.* In Task 1 about past data, do not use it — use the past simple."
         }
@@ -240,15 +222,6 @@
             { "en": "This category **includes** both cars and motorbikes." },
             { "en": "Researchers **are thinking** about new ways to store energy.", "note": "*think* = mental activity, so continuous is fine" },
             { "en": "The results **seem** reliable." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "I am believing that education should be free.", "right": "I believe that education should be free.", "why": "*Believe* is stative." },
-            { "wrong": "The process is consisting of five stages.", "right": "The process consists of five stages.", "why": "*Consist of* is stative." },
-            { "wrong": "Success is depending on hard work.", "right": "Success depends on hard work.", "why": "*Depend on* is stative." },
-            { "wrong": "This book is belonging to the library.", "right": "This book belongs to the library.", "why": "*Belong* is stative." }
           ]
         },
         {

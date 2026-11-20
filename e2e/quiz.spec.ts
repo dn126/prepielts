@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 test.describe('quiz', () => {
   test('lesson self-check: answer, confirm unanswered, result, review, history', async ({ page }) => {
@@ -36,7 +36,7 @@ test.describe('quiz', () => {
     for (let run = 0; run < 8; run++) {
       await page.goto('/quiz/lesson/academic-style');
       await expect(page.getByRole('heading', { name: '1-сұрақ / 5' })).toBeVisible();
-      const labels = await page.locator('label').filter({ has: page.locator('input[type=radio]') }).allInnerTexts();
+      const labels = await page.locator('main label').filter({ has: page.locator('input[type=radio]') }).allInnerTexts();
       expect(labels.map((l) => l.slice(0, 2))).toEqual(['A.', 'B.', 'C.']);
       orders.add(labels.map((l) => l.slice(2)).join('|'));
     }
@@ -71,23 +71,18 @@ test.describe('quiz', () => {
 });
 
 test.describe('axe on quiz screens: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        test.slow();
-        await setTheme(page, theme, hc);
-        await page.goto('/quiz/lesson/reading-tfng');
-        await page.getByRole('radio', { name: 'TRUE' }).check({ force: true });
-        await expectNoA11yViolations(page, `quiz answering (${theme}${hc ? ', hc' : ''})`);
-        await page.getByRole('button', { name: 'Тестті қазір аяқтау' }).click();
-        await expectNoA11yViolations(page, `quiz confirm dialog (${theme}${hc ? ', hc' : ''})`);
-        await page.getByRole('alertdialog').getByRole('button', { name: 'Аяқтау' }).click();
-        await expect(page.getByRole('heading', { name: 'Нәтиже' })).toBeFocused();
-        await expectNoA11yViolations(page, `quiz review (${theme}${hc ? ', hc' : ''})`);
-        await page.goto('/history');
-        await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-        await expectNoA11yViolations(page, `history (${theme}${hc ? ', hc' : ''})`);
-      });
-    }
-  }
+  test('retro theme', async ({ page }) => {
+    test.slow();
+    await page.goto('/quiz/lesson/reading-tfng');
+    await page.getByRole('radio', { name: 'TRUE' }).check({ force: true });
+    await expectNoA11yViolations(page, `quiz answering (retro)`);
+    await page.getByRole('button', { name: 'Тестті қазір аяқтау' }).click();
+    await expectNoA11yViolations(page, `quiz confirm dialog (retro)`);
+    await page.getByRole('alertdialog').getByRole('button', { name: 'Аяқтау' }).click();
+    await expect(page.getByRole('heading', { name: 'Нәтиже' })).toBeFocused();
+    await expectNoA11yViolations(page, `quiz review (retro)`);
+    await page.goto('/history');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await expectNoA11yViolations(page, `history (retro)`);
+  });
 });

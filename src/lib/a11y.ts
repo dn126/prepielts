@@ -5,8 +5,6 @@ export const a11ySchema = z.object({
   textScale: z.number().int().min(100).max(200).default(100),
   lineHeight: z.union([z.literal(1.55), z.literal(1.8), z.literal(2.1)]).default(1.55),
   dyslexiaFont: z.boolean().default(false),
-  highContrast: z.boolean().default(false),
-  theme: z.enum(['system', 'light', 'dark']).default('system'),
   reduceMotion: z.boolean().default(false),
   extraTime: z.boolean().default(false),
   ttsRate: z.number().min(0.75).max(1.25).default(1),
@@ -47,21 +45,12 @@ export function saveA11y(s: A11ySettings) {
   }
 }
 
-export function resolveTheme(theme: A11ySettings['theme']): 'light' | 'dark' {
-  if (theme !== 'system') return theme;
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-}
-
 /** Mirrors the inline script in index.html. */
 export function applyA11y(s: A11ySettings, root: HTMLElement = document.documentElement) {
-  root.dataset.theme = resolveTheme(s.theme);
-  toggleAttr(root, 'contrast', s.highContrast ? 'high' : null);
   toggleAttr(root, 'font', s.dyslexiaFont ? 'atkinson' : null);
   toggleAttr(root, 'motion', s.reduceMotion ? 'reduce' : null);
   root.style.setProperty('--font-scale', String(s.textScale / 100));
   root.style.setProperty('--leading', String(s.lineHeight));
-  const meta = document.querySelector('meta[name="theme-color"]');
-  meta?.setAttribute('content', root.dataset.theme === 'dark' ? '#0B1220' : '#1D4ED8');
 }
 
 function toggleAttr(el: HTMLElement, key: string, value: string | null) {

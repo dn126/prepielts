@@ -7,7 +7,6 @@ import { useAddAttempt } from '@/data/hooks';
 import { useA11y } from '@/lib/A11yProvider';
 import { withExtraTime } from '@/lib/a11y';
 import { grade, prepareQuiz, readingBand, type Grade, type PreparedQuestion } from '@/lib/quiz';
-import { useMediaQuery } from '@/lib/useMediaQuery';
 import { QuestionView } from '@/components/quiz/QuestionView';
 import { Button, ButtonLink } from '@/components/ui/Button';
 import { Segmented } from '@/components/ui/Choice';
@@ -42,10 +41,6 @@ function groupsOf(prepared: PreparedQuestion[], offset: number): Group[] {
   return out;
 }
 
-/**
- * Timed Reading test over one passage (practice) or three (mock). Text and questions are tabs on
- * phones and two columns on wide screens. In review, each answer can be shown in the text.
- */
 export function ReadingTest({
   parts,
   minutes,
@@ -68,7 +63,6 @@ export function ReadingTest({
 }) {
   const { t } = useTranslation();
   const { settings } = useA11y();
-  const wide = useMediaQuery('(min-width: 1024px)');
   const save = useAddAttempt();
 
   const [prepared] = useState(() => parts.map((part) => prepareQuiz(part.questions, refId, { shuffleOptions: false })));
@@ -217,7 +211,7 @@ export function ReadingTest({
           </div>
         </Card>
       ) : (
-        <div className="sticky top-0 z-20 -mx-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-border bg-bg px-4 py-2">
+        <div className="sticky top-0 z-20 flex flex-wrap items-center gap-x-4 gap-y-2 border-2 border-frame bg-menu px-2 py-2">
           <TimerDisplay secondsLeft={left} />
           <p className="font-bold">{t('reading.answered', { count: answered, total })}</p>
           <Button variant="ghost" className="ml-auto" onClick={() => (answered < total ? setConfirm(true) : finish())}>
@@ -245,24 +239,15 @@ export function ReadingTest({
         />
       )}
 
-      {wide ? (
-        <div className="grid grid-cols-2 gap-6">
-          <div className="sticky top-16 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-2xl" tabIndex={0} role="region" aria-label={t('reading.textTab')}>
-            {text}
-          </div>
-          <div>{questions}</div>
-        </div>
-      ) : (
-        <Tabs
-          label={t('reading.view')}
-          value={view}
-          onChange={(v) => setView(v as 'text' | 'questions')}
-          items={[
-            { id: 'text', label: t('reading.textTab'), panel: text },
-            { id: 'questions', label: `${t('reading.questionsTab')} · ${partAnswered}/${prepared[part].length}`, panel: questions },
-          ]}
-        />
-      )}
+      <Tabs
+        label={t('reading.view')}
+        value={view}
+        onChange={(v) => setView(v as 'text' | 'questions')}
+        items={[
+          { id: 'text', label: t('reading.textTab'), panel: text },
+          { id: 'questions', label: `${t('reading.questionsTab')} · ${partAnswered}/${prepared[part].length}`, panel: questions },
+        ]}
+      />
 
       <Dialog
         open={confirm}

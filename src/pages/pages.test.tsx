@@ -13,7 +13,7 @@ describe('screens', () => {
 
   it('lesson page: summary in Kazakh, blocks, ♡ saved for the guest, next lesson link', async () => {
     renderRoute(routes, '/grammar/perfect-tenses/present-perfect');
-    expect(await screen.findByRole('heading', { level: 1, name: 'Present Perfect' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { level: 1, name: 'Present Perfect' }, { timeout: 5000 })).toBeInTheDocument();
     expect(document.querySelector('[lang="kk"]')).not.toBeNull();
     const fav = screen.getAllByRole('button', { name: 'Таңдаулыларға қосу: Present Perfect' })[0];
     expect(fav).toHaveAttribute('aria-pressed', 'false');

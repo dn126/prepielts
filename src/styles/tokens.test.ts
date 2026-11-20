@@ -13,19 +13,8 @@ function block(selector: string): Record<string, string> {
   return vars;
 }
 
-const light = block(':root');
-const themes: Record<string, Record<string, string>> = {
-  light,
-  dark: { ...light, ...block(":root[data-theme='dark']") },
-  'high-contrast': { ...light, ...block(":root[data-contrast='high']") },
-};
-themes['high-contrast-dark'] = {
-  ...themes.dark,
-  ...block(":root[data-contrast='high']"),
-  ...block(":root[data-theme='dark'][data-contrast='high']"),
-};
+const t = block(':root');
 
-// [foreground, background]
 const TEXT_PAIRS: [string, string][] = [
   ['text', 'bg'],
   ['text', 'surface'],
@@ -35,10 +24,18 @@ const TEXT_PAIRS: [string, string][] = [
   ['text-2', 'surface-2'],
   ['link', 'bg'],
   ['link', 'surface'],
+  ['link', 'surface-2'],
   ['link', 'primary-soft'],
+  ['link', 'menu'],
+  ['link', 'news'],
   ['text', 'primary-soft'],
+  ['text', 'menu'],
+  ['text', 'news'],
+  ['text', 'btn-face'],
+  ['error-strong', 'btn-face'],
   ['on-primary', 'primary'],
   ['on-primary', 'primary-hover'],
+  ['on-badge', 'badge'],
   ['accent-text', 'surface'],
   ['accent-text', 'bg'],
   ['success', 'surface'],
@@ -54,30 +51,39 @@ const TEXT_PAIRS: [string, string][] = [
 const UI_PAIRS: [string, string][] = [
   ['border-strong', 'surface'],
   ['border-strong', 'bg'],
+  ['frame', 'menu'],
+  ['frame', 'news'],
   ['focus', 'bg'],
   ['focus', 'surface'],
+  ['focus', 'menu'],
+  ['focus', 'news'],
   ['primary', 'surface'],
+  ['btn-dark', 'btn-face'],
   ...[1, 2, 3, 4, 5, 6].flatMap((n): [string, string][] => [
     [`chart-${n}`, 'surface'],
     [`chart-${n}`, 'bg'],
   ]),
 ];
 
-describe.each(Object.entries(themes))('theme %s', (_name, t) => {
+describe('retro theme contrast', () => {
   it.each(TEXT_PAIRS)('%s on %s ≥ 4.5:1', (fg, bg) => {
     expect(t[fg], fg).toBeDefined();
     expect(t[bg], bg).toBeDefined();
     expect(contrastRatio(t[fg], t[bg])).toBeGreaterThanOrEqual(4.5);
   });
   it.each(UI_PAIRS)('%s on %s ≥ 3:1', (fg, bg) => {
+    expect(t[fg], fg).toBeDefined();
     expect(contrastRatio(t[fg], t[bg])).toBeGreaterThanOrEqual(3);
   });
 });
 
-it('brand colours from the spec are kept', () => {
-  expect(light.primary.toLowerCase()).toBe('#1d4ed8');
-  expect(light.text.toLowerCase()).toBe('#0f172a');
-  expect(light['accent-text'].toLowerCase()).toBe('#b45309');
-  expect(light.success.toLowerCase()).toBe('#15803d');
-  expect(light.error.toLowerCase()).toBe('#b91c1c');
+it('keeps the early-2000s palette', () => {
+  expect(t.menu.toLowerCase()).toBe('#ffcc00');
+  expect(t.news.toLowerCase()).toBe('#e0e080');
+  expect(t.surface.toLowerCase()).toBe('#ffffff');
+  expect(t.frame.toLowerCase()).toBe('#000000');
+});
+
+it('has a single theme', () => {
+  expect(css).not.toMatch(/data-theme|data-contrast|prefers-color-scheme/);
 });

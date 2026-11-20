@@ -48,21 +48,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Choosing FALSE because the statement seems unlikely.",
-              "right": "Choose FALSE only if the passage contradicts the statement.",
-              "why": "Your opinion and general knowledge do not count."
-            },
-            {
-              "wrong": "Choosing TRUE because the statement uses the same words as the passage.",
-              "right": "Check that the meaning matches, including qualifiers such as *only* or *most*.",
-              "why": "Changed qualifiers are a common trap."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Watch the qualifiers. *Some scientists believe …* in the passage does not support *Scientists believe …*, and *often* is not the same as *always*."
         }
@@ -154,16 +139,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Answering YES because the passage mentions the view.",
-              "right": "Check whose view it is: the writer's or someone else's.",
-              "why": "Views reported by the writer are not necessarily the writer's own."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Read the first and last paragraphs of an argumentative passage carefully: writers often state their main position there."
         }
@@ -239,21 +214,6 @@
           "type": "rule",
           "title": "Three kinds of wrong heading",
           "body": "Wrong headings usually **repeat a word** from the paragraph without matching its meaning, describe only **one detail or example**, or are **too general** and could fit any paragraph."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Matching a heading because it contains a word from the paragraph.",
-              "right": "Match the meaning of the whole paragraph.",
-              "why": "Word-matching is the most common trap."
-            },
-            {
-              "wrong": "Reading the whole passage in detail before looking at the headings.",
-              "right": "Work paragraph by paragraph.",
-              "why": "This saves time and keeps each main idea fresh in your mind."
-            }
-          ]
         },
         {
           "type": "tip",
@@ -340,21 +300,6 @@
             "Read the statements and underline their key ideas.",
             "For each name, read the sentences around it and compare them with the statements.",
             "Remember that names may appear more than once and that statements are paraphrased."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Expecting the answers to follow the order of the passage.",
-              "right": "Search the whole passage for each item.",
-              "why": "Matching questions are not in passage order."
-            },
-            {
-              "wrong": "Matching a statement to the first name you see near similar words.",
-              "right": "Check who actually made the claim.",
-              "why": "One paragraph, or even one sentence, can mention two people with different views."
-            }
           ]
         },
         {
@@ -448,21 +393,6 @@
           "body": "The last question sometimes asks for the **best title** or the **writer's main purpose**. Choose the option that covers the whole passage, not just one paragraph."
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Reading the options first and looking for each of them in the text.",
-              "right": "Answer the question in your own words first, then compare with the options.",
-              "why": "The options are designed to distract you."
-            },
-            {
-              "wrong": "Choosing an option because it is true.",
-              "right": "Choose the option that answers this particular question.",
-              "why": "Several options may be true facts from the passage."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Eliminate clearly wrong options first. Choosing between two possible answers is much easier than choosing between four."
         }
@@ -553,26 +483,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The passage says *pollution*, but you write *polluted*.",
-              "right": "Copy the word exactly as it appears in the passage.",
-              "why": "When the answer comes from the passage, it must be copied in the same form."
-            },
-            {
-              "wrong": "Writing *the ancient roads* when the limit is two words.",
-              "right": "*ancient roads*",
-              "why": "Three words exceed the limit, so the answer is marked wrong."
-            },
-            {
-              "wrong": "Spelling mistakes such as *enviroment* or *goverment*.",
-              "right": "Copy carefully: *environment*, *government*.",
-              "why": "Misspelt answers are marked wrong."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "When a summary has a **box of options**, the options are often paraphrases, so you will not find them word for word in the passage. Match the meaning, then check the grammar."
         }
@@ -659,21 +569,6 @@
             "Scan for the key words or their paraphrases.",
             "Read the sentence and find the exact words that answer the question.",
             "Write only the answer, not a full sentence, within the word limit."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Q: *Which material was used for the roof?* A: *It was made of slate.*",
-              "right": "slate",
-              "why": "Write only the answer words; extra words can take you over the limit."
-            },
-            {
-              "wrong": "Writing a number twice, in words and in figures: *twelve (12)*.",
-              "right": "*12* or *twelve*",
-              "why": "One form is enough, and extra words can exceed the limit."
-            }
           ]
         },
         {

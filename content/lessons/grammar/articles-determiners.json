@@ -47,15 +47,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "She studies at an university.", "right": "She studies at a university.", "why": "*University* begins with the consonant sound /j/." },
-            { "wrong": "He is engineer.", "right": "He is an engineer.", "why": "Jobs after *be* need *a / an*." },
-            { "wrong": "Price is a important factor.", "right": "Price is an important factor.", "why": "*Important* begins with a vowel sound." },
-            { "wrong": "The website gives a useful information.", "right": "The website gives useful information.", "why": "No *a / an* with uncountable nouns." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Task 1 trend nouns need an article: *There was a sharp rise…, There was an upward trend…*. Forgetting *a / an* here is one of the most common errors at Band 5–6."
         }
@@ -158,15 +149,6 @@
             { "en": "Technology has changed the way people work.", "note": "a general idea → no article before *technology*" },
             { "en": "Visitors to **the** UK increased, while those to Spain remained stable.", "note": "*the UK*, but no article before *Spain*" },
             { "en": "**The** population of the capital has grown steadily." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The education is important for everyone.", "right": "Education is important for everyone.", "why": "A general idea with an uncountable noun takes no article." },
-            { "wrong": "Number of tourists increased.", "right": "The number of tourists increased.", "why": "*The number of* is a fixed phrase." },
-            { "wrong": "Highest point was in 2010.", "right": "The highest point was in 2010.", "why": "Superlatives need *the*." },
-            { "wrong": "The most of people own a phone.", "right": "Most people own a phone.", "why": "*Most* + noun has a general meaning and takes no *the*." }
           ]
         },
         {
@@ -275,15 +257,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Every students have a card.", "right": "Every student has a card.", "why": "*Every* takes a singular noun and a singular verb." },
-            { "wrong": "Both of country increased.", "right": "Both countries increased.", "why": "*Both* needs a plural noun; *both of* needs *the*: *both of the countries*." },
-            { "wrong": "Neither of the options are perfect.", "right": "Neither of the options is perfect.", "why": "In formal writing *neither of* takes a singular verb." },
-            { "wrong": "All of students passed.", "right": "All (of the) students passed.", "why": "*All of* must be followed by *the* or a possessive." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 1, *both* and *neither* compare two lines or countries in one sentence: *Both regions grew, but neither reached fifty per cent.*"
         }
@@ -371,15 +344,6 @@
             { "en": "The project received **a great deal of** attention." },
             { "en": "There is **little** evidence that the scheme reduced crime." },
             { "en": "**The majority of** participants were under thirty." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Much people live in cities.", "right": "Many people live in cities.", "why": "*People* is countable, so use *many*." },
-            { "wrong": "A large amount of students applied.", "right": "A large number of students applied.", "why": "*Amount* is for uncountable nouns; *students* are countable." },
-            { "wrong": "There is few information.", "right": "There is little information.", "why": "*Information* is uncountable, so use *little*." },
-            { "wrong": "Majority of people agree.", "right": "The majority of people agree.", "why": "*The majority of* always has *the*." }
           ]
         },
         {

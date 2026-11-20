@@ -42,15 +42,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "They suggested to build a new road.", "right": "They suggested building a new road.", "why": "*Suggest* + *-ing* (or *suggest that…*)." },
-            { "wrong": "Learn English is important.", "right": "Learning English is important.", "why": "A verb as the subject takes the *-ing* form." },
-            { "wrong": "I look forward to meet you.", "right": "I look forward to meeting you.", "why": "*Look forward to* + *-ing*." },
-            { "wrong": "Instead of use cars, people should walk.", "right": "Instead of using cars, people should walk.", "why": "Preposition + *-ing*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Starting a Task 2 sentence with a gerund subject is an easy way to add variety: *Investing in public transport would reduce congestion.*"
         }
@@ -145,15 +136,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Many people want buy a car.", "right": "Many people want to buy a car.", "why": "*Want* + *to* + verb." },
-            { "wrong": "She went to London for study English.", "right": "She went to London to study English.", "why": "Purpose → *to* + verb (not *for* + verb)." },
-            { "wrong": "The company decided reducing costs.", "right": "The company decided to reduce costs.", "why": "*Decide* + *to*-infinitive." },
-            { "wrong": "Teachers encourage that students read.", "right": "Teachers encourage students to read.", "why": "*Encourage* + object + *to*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "*Aim to, tend to, fail to, manage to* are short academic verbs that add precision: *Many policies fail to address the root cause.*"
         }
@@ -245,15 +227,6 @@
             { "en": "If the app freezes, **try closing** it and opening it again." },
             { "en": "The researchers **tried to contact** every participant." },
             { "en": "Prices **continued to rise** throughout the year." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Remember switching off the lights when you leave.", "right": "Remember to switch off the lights when you leave.", "why": "A task to do → *remember to*." },
-            { "wrong": "I would like studying abroad.", "right": "I would like to study abroad.", "why": "*Would like* + *to*." },
-            { "wrong": "He stopped to smoke ten years ago (meaning he quit).", "right": "He stopped smoking ten years ago.", "why": "Ending an activity → *stop* + *-ing*." },
-            { "wrong": "She forgot sending the email, so it was never sent.", "right": "She forgot to send the email.", "why": "A task not done → *forget to*." }
           ]
         },
         {

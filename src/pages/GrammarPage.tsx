@@ -5,6 +5,7 @@ import { CategoryIcon } from '@/components/CategoryIcon';
 import { useCategoryTitle, useSectionLessons } from '@/data/hooks';
 import { links } from '@/data/links';
 import { LoadError, PageLoading } from './states';
+import { MemeCard } from '@/components/retro/RetroBits';
 
 /** Grammar: all topics as cards. */
 export default function GrammarPage() {
@@ -35,6 +36,7 @@ export default function GrammarPage() {
           ))}
         </ul>
       )}
+      <MemeCard headingLevel="h2" className="card mt-6 bg-surface-2 p-3" />
     </>
   );
 }

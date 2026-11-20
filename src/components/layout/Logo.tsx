@@ -1,10 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { cn } from '@/lib/cn';
+import { PixelIcon } from '@/components/retro/RetroBits';
 
-/**
- * Brand logo. The word mark uses the text colour (not amber) so it passes contrast in every theme.
- * `decorative` hides it from screen readers when a visible name is already next to it.
- */
 export function Logo({
   variant = 'full',
   size = 40,
@@ -17,25 +14,19 @@ export function Logo({
   className?: string;
 }) {
   const { t } = useTranslation();
-  const img = (
-    <img
-      src="/logo.svg"
-      width={size}
-      height={size}
-      alt={decorative || variant === 'full' ? '' : t('app.logoAlt')}
-      className="shrink-0"
-    />
-  );
-  if (variant === 'mark') return img;
+  if (variant === 'mark') {
+    return <img src="/logo.svg" width={size} height={size} alt={decorative ? '' : t('app.logoAlt')} className="shrink-0" />;
+  }
   return (
-    <span className={cn('inline-flex items-center gap-2.5', className)}>
-      {img}
-      <span className="flex flex-col leading-tight">
-        <span className="text-lg font-extrabold tracking-tight text-text">
-          R<span className="text-accent-text">&amp;</span>W Prep
+    <span className={cn('inline-flex items-center gap-2', className)}>
+      <PixelIcon name="star" size={22} motion="twinkle" className="self-start" />
+      <span className="flex flex-col">
+        <span className="retro-logo text-4xl text-text">
+          R<span className="text-[var(--error-strong)]">&amp;</span>W Prep
         </span>
-        <span className="text-xs font-semibold text-text-2">{t('app.tagline')}</span>
+        <span className="text-xs font-bold text-text">{t('app.tagline')}</span>
       </span>
+      <PixelIcon name="star" size={16} motion="twinkle" className="self-end" />
     </span>
   );
 }

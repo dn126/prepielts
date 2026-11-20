@@ -5,6 +5,7 @@ import { ButtonLink, Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/Display';
 import { SkipLink } from '@/components/layout/AppShell';
 import { Logo } from '@/components/layout/Logo';
+import { Construction } from '@/components/retro/RetroBits';
 
 export function NotFoundPage() {
   const { t } = useTranslation();
@@ -17,11 +18,13 @@ export function NotFoundPage() {
         text={t('errors.notFoundText')}
         action={<ButtonLink to="/">{t('errors.goHome')}</ButtonLink>}
       />
+      <div className="flex justify-center">
+        <Construction />
+      </div>
     </>
   );
 }
 
-/** Route-level error boundary (React Router errorElement). Renders outside the shell. */
 export function ErrorPage() {
   const { t } = useTranslation();
   const error = useRouteError();
@@ -30,12 +33,10 @@ export function ErrorPage() {
   return (
     <div className="min-h-dvh">
       <SkipLink />
-      <header className="border-b border-border bg-surface">
-        <div className="mx-auto flex min-h-16 max-w-[1100px] items-center px-4">
-          <Logo />
-        </div>
+      <header className="mx-auto max-w-[820px] border-b-[3px] border-frame px-2 py-2">
+        <Logo />
       </header>
-      <main id="main" tabIndex={-1} className="mx-auto max-w-[1100px] px-4 py-6 outline-none">
+      <main id="main" tabIndex={-1} className="mx-auto max-w-[820px] px-2 py-6 outline-none">
         {is404 ? (
           <NotFoundPage />
         ) : (

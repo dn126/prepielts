@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 const SCREENS = [
   '/grammar',
@@ -69,17 +69,12 @@ test.describe('main scenario: home → topic → lesson', () => {
 });
 
 test.describe('axe on content screens: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        test.slow();
-        await setTheme(page, theme, hc);
-        for (const path of SCREENS) {
-          await page.goto(path);
-          await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-          await expectNoA11yViolations(page, `${path} (${theme}${hc ? ', hc' : ''})`);
-        }
-      });
+  test('retro theme', async ({ page }) => {
+    test.slow();
+    for (const path of SCREENS) {
+      await page.goto(path);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      await expectNoA11yViolations(page, `${path} (retro)`);
     }
-  }
+  });
 });

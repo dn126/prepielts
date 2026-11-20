@@ -44,15 +44,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Prices raised in 2008.", "right": "Prices rose in 2008.", "why": "*Rise* (intransitive) → *rose*. *Raise* needs an object: *The government raised taxes.*" },
-            { "wrong": "The number of cars has fallen in 2015.", "right": "The number of cars fell in 2015.", "why": "A finished time needs the past simple." },
-            { "wrong": "Sales didn't increased.", "right": "Sales didn't increase.", "why": "After *did / didn't* use the base form." },
-            { "wrong": "The rate stoped growing.", "right": "The rate stopped growing.", "why": "Double the final consonant: *stopped*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "If the chart shows only past years, write the whole Task 1 body in the past simple. Learn the trio *rise – rose – risen*, *fall – fell – fallen*, *grow – grew – grown*: they appear in almost every report."
         }
@@ -153,15 +144,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "When I arrived, they were start the meeting.", "right": "When I arrived, they were starting the meeting.", "why": "After *was / were* use the *-ing* form." },
-            { "wrong": "The students was waiting outside.", "right": "The students were waiting outside.", "why": "Plural subject → *were*." },
-            { "wrong": "While I walked home, I was seeing an accident.", "right": "While I was walking home, I saw an accident.", "why": "The longer action is continuous; the short event is past simple. *See* is usually not continuous." },
-            { "wrong": "I was knowing the answer.", "right": "I knew the answer.", "why": "*Know* is stative and is not used in continuous forms." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In Task 2, the past continuous can introduce a short personal or historical example: *While cities were expanding in the twentieth century, green spaces were often lost.* Use it sparingly — one or two sentences are enough."
         }
@@ -252,15 +234,6 @@
             { "en": "Children **didn't use to** have mobile phones." },
             { "en": "**Did** people **use to** work longer hours?" },
             { "en": "This street **used to have** three cinemas." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "People use to write letters.", "right": "People used to write letters.", "why": "In positive sentences the form is *used to*." },
-            { "wrong": "I didn't used to like vegetables.", "right": "I didn't use to like vegetables.", "why": "After *didn't* use the base form: *use to*." },
-            { "wrong": "The area would be a forest.", "right": "The area used to be a forest.", "why": "*Would* is not used for past states." },
-            { "wrong": "I am used to play football at school.", "right": "I used to play football at school.", "why": "*Be used to + -ing* means *be accustomed to*; a past habit is *used to + verb*." }
           ]
         },
         {

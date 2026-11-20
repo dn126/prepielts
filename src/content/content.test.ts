@@ -112,7 +112,6 @@ describe('grammar lesson template', () => {
       { type: 'rule', body: 'r' },
       { type: 'examples', items: Array.from({ length: 5 }, (_, i) => ({ en: `Example ${i}` })) },
       { type: 'table', caption: 'c', headers: ['a', 'b'], rows: [['1', '2']] },
-      { type: 'mistakes', items: [{ wrong: 'w', right: 'r' }] },
       { type: 'tip', body: 't' },
     ],
     questions: Array.from({ length: 5 }, (_, i) => ({ type: 'gap', prompt: `Q${i}`, answer: ['a'], explanation: 'Because of the rule.' })),
@@ -134,10 +133,10 @@ describe('grammar lesson template', () => {
   it('fewer than 5 or more than 8 questions fails', () => {
     expect(buildContent(files(lesson({ questions: [] }))).issues.map((i) => i.message).join()).toMatch(/5–8 questions/);
   });
-  it('missing mistakes block fails', () => {
+  it('missing tip block fails', () => {
     const l = lesson();
-    l.blocks = l.blocks.filter((b) => b.type !== 'mistakes');
-    expect(buildContent(files(l)).issues.map((i) => i.message).join()).toMatch(/"mistakes" block/);
+    l.blocks = l.blocks.filter((b) => b.type !== 'tip');
+    expect(buildContent(files(l)).issues.map((i) => i.message).join()).toMatch(/"tip" block/);
   });
   it('summary_kk must be Kazakh, 1–2 sentences', () => {
     expect(buildContent(files(lesson({ summary_kk: 'Only English here.' }))).issues.map((i) => i.message).join()).toMatch(/Kazakh/);

@@ -1,144 +1,57 @@
-/*
- * Design tokens. Every colour pair used for text is checked by src/styles/tokens.test.ts
- * (WCAG 2.1 AA: ≥4.5:1 for text, ≥3:1 for UI borders and focus ring).
- * Themes are switched with attributes on <html>: data-theme, data-contrast, data-font, data-motion.
- */
 :root {
   color-scheme: light;
-  --bg: #f8fafc;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f1f5f9;
-  --border: #e2e8f0;
-  --border-strong: #64748b;
-  --text: #0f172a;
-  --text-2: #475569;
-  --primary: #1d4ed8;
-  --primary-hover: #1e40af;
-  --primary-dark: #1e3a8a;
+  --surface-2: #ffffe5;
+  --border: #000000;
+  --border-strong: #000000;
+  --text: #000000;
+  --text-2: #333333;
+  --primary: #000099;
+  --primary-hover: #000066;
+  --primary-dark: #000066;
   --on-primary: #ffffff;
-  --link: #1d4ed8;
-  --primary-soft: #eff4ff;
-  --accent: #f59e0b;
-  --accent-text: #b45309;
-  --success: #15803d;
-  --success-soft: #f0fdf4;
-  --error: #b91c1c;
-  --error-soft: #fef2f2;
-  --warning: #b45309;
-  --warning-soft: #fffbeb;
-  --focus: #1d4ed8;
-  --overlay: rgb(15 23 42 / 0.55);
-  --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 1px 3px rgb(15 23 42 / 0.08);
-  /* Chart series: each ≥3:1 against surface (WCAG 1.4.11); series also differ by dash pattern / legend text */
-  --chart-1: #1d4ed8;
-  --chart-2: #b45309;
-  --chart-3: #15803d;
-  --chart-4: #7c3aed;
-  --chart-5: #be185d;
-  --chart-6: #0e7490;
+  --link: #0000cc;
+  --primary-soft: #ffffcc;
+  --accent: #ffcc00;
+  --accent-text: #805300;
+  --success: #006600;
+  --success-soft: #e5ffe5;
+  --error: #cc0000;
+  --error-soft: #ffe5e5;
+  --error-strong: #990000;
+  --warning: #805300;
+  --warning-soft: #ffffcc;
+  --focus: #0000cc;
+  --overlay: rgb(0 0 0 / 0.5);
+  --shadow: none;
+  --menu: #ffcc00;
+  --news: #e0e080;
+  --frame: #000000;
+  --badge: #cc0000;
+  --on-badge: #ffffff;
+  --btn-face: #d4d0c8;
+  --btn-light: #ffffff;
+  --btn-shade: #808080;
+  --btn-dark: #404040;
+  --hr: #999999;
+  --chart-1: #0000cc;
+  --chart-2: #b35900;
+  --chart-3: #007a00;
+  --chart-4: #990099;
+  --chart-5: #cc0000;
+  --chart-6: #006666;
 
   --font-scale: 1;
   --leading: 1.55;
-  --app-font-ui: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --app-font-reading: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --app-font-ui: Verdana, Tahoma, Geneva, 'DejaVu Sans', sans-serif;
+  --app-font-reading: Georgia, 'Times New Roman', Times, serif;
+  --app-font-display: 'Comic Sans MS', 'Comic Sans', 'Chalkboard SE', 'Comic Neue', 'Chewy', cursive;
+  --app-font-logo: 'Chewy', 'Comic Sans MS', 'Chalkboard SE', cursive;
   --focus-width: 3px;
-  --tabbar-h: 4.25rem;
-}
-
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --bg: #0b1220;
-  --surface: #131c2e;
-  --surface-2: #1b263b;
-  --border: #273349;
-  --border-strong: #7c8ba1;
-  --text: #f1f5f9;
-  --text-2: #a9b6c8;
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --primary-dark: #1e3a8a;
-  --on-primary: #ffffff;
-  --link: #8eb0ff;
-  --primary-soft: #1a2a4d;
-  --accent: #f59e0b;
-  --accent-text: #fbbf24;
-  --success: #4ade80;
-  --success-soft: #0f2a1c;
-  --error: #f87171;
-  --error-soft: #2e1416;
-  --warning: #fbbf24;
-  --warning-soft: #2b2111;
-  --focus: #8eb0ff;
-  --overlay: rgb(0 0 0 / 0.7);
-  --shadow: none;
-  --chart-1: #8eb0ff;
-  --chart-2: #fbbf24;
-  --chart-3: #4ade80;
-  --chart-4: #c4b5fd;
-  --chart-5: #f9a8d4;
-  --chart-6: #67e8f9;
-}
-
-:root[data-contrast='high'] {
-  --bg: #ffffff;
-  --surface: #ffffff;
-  --surface-2: #f1f5f9;
-  --border: #0f172a;
-  --border-strong: #000000;
-  --text: #000000;
-  --text-2: #1e293b;
-  --primary: #1e3a8a;
-  --primary-hover: #172554;
-  --link: #1e3a8a;
-  --primary-soft: #e0e9ff;
-  --accent-text: #7c2d12;
-  --success: #14532d;
-  --success-soft: #f0fdf4;
-  --error: #7f1d1d;
-  --error-soft: #fef2f2;
-  --warning: #7c2d12;
-  --warning-soft: #fffbeb;
-  --focus: #000000;
-  --focus-width: 4px;
-  --shadow: none;
-  --chart-1: #1e3a8a;
-  --chart-2: #7c2d12;
-  --chart-3: #14532d;
-  --chart-4: #4c1d95;
-  --chart-5: #831843;
-  --chart-6: #164e63;
-}
-
-:root[data-theme='dark'][data-contrast='high'] {
-  --bg: #000000;
-  --surface: #000000;
-  --surface-2: #111111;
-  --border: #ffffff;
-  --border-strong: #ffffff;
-  --text: #ffffff;
-  --text-2: #e2e8f0;
-  --primary: #1d4ed8;
-  --primary-hover: #1e40af;
-  --link: #bfd3ff;
-  --primary-soft: #0f1d3d;
-  --accent-text: #fde68a;
-  --success: #86efac;
-  --success-soft: #052e16;
-  --error: #fca5a5;
-  --error-soft: #2a0a0a;
-  --warning: #fde68a;
-  --warning-soft: #1c1405;
-  --focus: #fde047;
-  --chart-1: #bfd3ff;
-  --chart-2: #fde68a;
-  --chart-3: #86efac;
-  --chart-4: #ddd6fe;
-  --chart-5: #fbcfe8;
-  --chart-6: #a5f3fc;
 }
 
 :root[data-font='atkinson'] {
-  /* Atkinson has no Cyrillic: Kazakh/Russian UI falls back to Manrope, English content uses Atkinson */
-  --app-font-ui: 'Atkinson Hyperlegible', 'Manrope', system-ui, sans-serif;
-  --app-font-reading: 'Atkinson Hyperlegible', 'Source Serif 4', Georgia, serif;
+  --app-font-ui: 'Atkinson Hyperlegible', Verdana, Tahoma, sans-serif;
+  --app-font-reading: 'Atkinson Hyperlegible', Georgia, serif;
 }

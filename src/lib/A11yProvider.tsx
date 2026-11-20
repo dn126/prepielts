@@ -18,15 +18,6 @@ export function A11yProvider({ children }: { children: ReactNode }) {
     saveA11y(settings);
   }, [settings]);
 
-  // follow OS theme changes while "system" is selected
-  useEffect(() => {
-    if (settings.theme !== 'system') return;
-    const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const onChange = () => applyA11y(settings);
-    mq.addEventListener('change', onChange);
-    return () => mq.removeEventListener('change', onChange);
-  }, [settings]);
-
   const update = useCallback((patch: Partial<A11ySettings>) => {
     setSettings((s) => ({ ...s, ...patch }));
   }, []);

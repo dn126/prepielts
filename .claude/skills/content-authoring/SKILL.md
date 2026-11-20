@@ -26,10 +26,10 @@ Source of truth for the schema: `src/content/schema.ts` and `src/content/blocks.
 }
 ```
 
-Block types: `text {md}`, `rule {title?, formula?, body}`, `examples {title?, items:[{en, note?}]}`, `table {caption, headers, rows}` (every row has as many cells as headers), `mistakes {items:[{wrong, right, why?}]}`, `tip {title?, body}`, and guide blocks `steps {items}`, `structure {items:[{label,text}]}`, `phrases {title, items}`, `sample {title?, task_id?, body, note?}`, `checklist {items}`, `chart {task_id}`.
+Block types: `text {md}`, `rule {title?, formula?, body}`, `examples {title?, items:[{en, note?}]}`, `table {caption, headers, rows}` (every row has as many cells as headers), `tip {title?, body}`, and guide blocks `steps {items}`, `structure {items:[{label,text}]}`, `phrases {title, items}`, `sample {title?, task_id?, body, note?}`, `checklist {items}`, `chart {task_id}`.
 Inline markdown: `**bold**`, `*italic*`, `` `code` ``; blank line = new paragraph.
 
-**Grammar lessons must have**: rule, examples (≥5 items total), table, mistakes, tip blocks, and 5–8 questions. Follow the existing files in `content/lessons/grammar/` for tone and length.
+**Grammar lessons must have**: rule, examples (≥5 items total), table, tip blocks, and 5–8 questions. Follow the existing files in `content/lessons/grammar/` for tone and length.
 
 ## Questions
 

@@ -2,12 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-R&W Prep — mobile-first PWA for IELTS Academic **Reading and Writing only** (never add Speaking or Listening; "Тыңдау" is text-to-speech for accessibility, not a Listening section). University Lab 10–12 project; the full spec, labs and logos are in `reference/`.
+R&W Prep — PWA for IELTS Academic **Reading and Writing only** (never add Speaking or Listening; "Тыңдау" is text-to-speech for accessibility, not a Listening section). University Lab 10–12 project; the full spec, labs and logos are in `reference/`.
 
 ## Workflow
 
 - Work in the numbered stages agreed with the user. After each stage (or each content part): run checks (`/stage-check`), commit on `main`, report briefly **in Russian**.
-- Stage progress lives in `git log`; README documents setup, seed, data layer and the ER diagram — keep it current when those change.
+- Stage progress lives in `git log`; README documents setup, seed, data layer, retro assets and the ER diagram — keep it current when those change.
 
 ## Commands
 
@@ -26,11 +26,14 @@ R&W Prep — mobile-first PWA for IELTS Academic **Reading and Writing only** (n
 
 ## UI rules (WCAG 2.1 AA is a hard requirement)
 
-- Colours only via tokens in `src/styles/tokens.css` (light/dark/high-contrast); `tokens.test.ts` enforces 4.5:1 text / 3:1 UI contrast. Accent `#F59E0B` is decoration only.
+- Visual style: early-2000s site (Neopets-era look, nothing copied). One light theme only — no dark or high-contrast themes. 820 px three columns (`SideMenu` yellow `--menu`, `<main>`, `NewsColumn` olive `--news`), stacking below the `retro:` breakpoint (52rem). Thick black borders, radius 0 except the side columns; Verdana/Tahoma text (root 13 px), Comic Sans headings, Chewy logo; buttons use `.retro-btn` (Win98 grey, no shadows/gradients), inputs `.retro-input`.
+- Colours only via tokens in `src/styles/tokens.css`; `tokens.test.ts` enforces 4.5:1 text / 3:1 UI contrast.
+- Retro bits live in `src/components/retro/RetroBits.tsx` (pixel icons from `public/retro`, badges, `MemeCard`); memes are data in `src/content/memes.ts` with pictures in `public/memes`. Animations are CSS, limited to a few iterations, and must respect reduce-motion.
+- New code without comments.
 - Every string goes to both `src/i18n/kk.json` (default) and `ru.json`; a test enforces identical keys and `{{vars}}`.
-- Icon-only buttons use `IconButton` (label required); targets ≥48px; correct/incorrect always icon + text; no `text-align: justify`; nothing gesture-only.
+- Icon-only buttons use `IconButton` (label required); menu targets ≥48px; correct/incorrect always icon + text; no `text-align: justify`; nothing gesture-only.
 - Timers: `role="timer"`, announce via aria-live only at 5 minutes left and at 0. Apply `withExtraTime()` (+25 % setting) to every timer.
-- English learning content is wrapped in `lang="en"`. Atkinson Hyperlegible has no Cyrillic (falls back to Manrope) — expected.
+- English learning content is wrapped in `lang="en"`. Atkinson Hyperlegible and Chewy have no Cyrillic (fall back to Verdana / Comic Sans) — expected.
 - The quiz (`src/lib/quiz.ts`) shuffles lesson MCQ options with a seed and re-letters them by position (authored answers are mostly "B"); passage options keep their order. Attempts store the original option key.
 
 ## Content rules

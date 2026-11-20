@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { ReactNode } from 'react';
-import { ArrowRight, BookOpenText, Heart, PenLine, Plus, Search, SpellCheck, Trash2 } from 'lucide-react';
+import { ArrowRight, BookOpenText, Heart, PenLine, Search, SpellCheck, Trash2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useA11y } from '@/lib/A11yProvider';
 import { setLang, type Lang } from '@/i18n';
@@ -18,18 +18,18 @@ import type { Block } from '@/content/blocks';
 import { countWords } from '@/lib/text';
 
 const SWATCHES = [
-  ['primary', '--primary'],
-  ['primary-dark', '--primary-dark'],
-  ['accent (декор)', '--accent'],
-  ['accent-text', '--accent-text'],
-  ['text', '--text'],
-  ['text-2', '--text-2'],
-  ['bg', '--bg'],
+  ['menu', '--menu'],
+  ['news', '--news'],
   ['surface', '--surface'],
-  ['border', '--border'],
-  ['border-strong', '--border-strong'],
+  ['surface-2', '--surface-2'],
+  ['text', '--text'],
+  ['link', '--link'],
+  ['btn-face', '--btn-face'],
+  ['frame', '--frame'],
+  ['badge', '--badge'],
   ['success', '--success'],
   ['error', '--error'],
+  ['primary', '--primary'],
 ] as const;
 
 const SAMPLE_BLOCKS: Block[] = [
@@ -54,10 +54,6 @@ const SAMPLE_BLOCKS: Block[] = [
       ['I / you / we / they', 'have worked', 'have not worked', 'Have they worked?'],
       ['he / she / it', 'has worked', 'has not worked', 'Has it worked?'],
     ],
-  },
-  {
-    type: 'mistakes',
-    items: [{ wrong: 'The population has increased in 2015.', right: 'The population increased in 2015.', why: 'A finished time (*in 2015*) needs the past simple.' }],
   },
   { type: 'tip', body: 'In Task 1, use the past simple for dates in the past; use the present perfect only in the overview if the trend continues to now.' },
 ];
@@ -128,17 +124,6 @@ export default function UiKitPage() {
 
       <Card className="flex flex-col gap-4">
         <Segmented
-          legend={t('theme.label')}
-          name="uikit-theme"
-          value={settings.theme}
-          onChange={(v) => update({ theme: v })}
-          options={[
-            { value: 'light', label: t('theme.light') },
-            { value: 'dark', label: t('theme.dark') },
-            { value: 'system', label: t('theme.system') },
-          ]}
-        />
-        <Segmented
           legend={t('lang.label')}
           name="uikit-lang"
           value={i18n.language as Lang}
@@ -170,18 +155,18 @@ export default function UiKitPage() {
             </li>
           ))}
         </ul>
-        <p className="text-sm text-text-2">Radius: 16 px (cards), 12 px (controls). Touch targets ≥ 48 px.</p>
+        <p className="text-sm text-text-2">Borders: 2–3 px black, no radius (side columns only: 28 px). Buttons: Windows 98 grey.</p>
       </Section>
 
       <Section id="type" title={t('uikit.typography')}>
         <Card className="flex flex-col gap-3">
-          <p className="text-3xl font-extrabold">Manrope 800 · 30 / Heading 1</p>
-          <p className="text-2xl font-extrabold">Manrope 800 · 24 / Heading 2</p>
-          <p className="text-xl font-bold">Manrope 700 · 20 / Heading 3</p>
-          <p className="text-base">Manrope 400 · 16 / Body — {t('app.tagline')}</p>
-          <p className="text-sm text-text-2">Manrope 400 · 14 / Caption</p>
+          <p className="text-3xl font-extrabold">Comic Sans MS · Heading 1</p>
+          <p className="text-2xl font-extrabold">Comic Sans MS · Heading 2</p>
+          <p className="text-xl font-bold">Comic Sans MS · Heading 3</p>
+          <p className="text-base">Verdana 13 / Body — {t('app.tagline')}</p>
+          <p className="text-sm text-text-2">Verdana 11 / Caption</p>
           <p lang="en" className="reading-text">
-            Source Serif 4 · 17 / Passage — Urban green spaces have been linked to lower stress levels, although researchers
+            Georgia 14 / Passage — Urban green spaces have been linked to lower stress levels, although researchers
             disagree about the size of the effect.
           </p>
           <p lang="en" style={{ fontFamily: 'Atkinson Hyperlegible' }}>
@@ -213,10 +198,8 @@ export default function UiKitPage() {
             ButtonLink
           </ButtonLink>
         </Specimen>
-        <Specimen name="IconButton variant (aria-label обязателен)">
+        <Specimen name="IconButton (aria-label обязателен)">
           <IconButton label={t('nav.search')} icon={<Search />} />
-          <IconButton label={t('common.save')} icon={<Plus />} variant="secondary" />
-          <IconButton label={t('common.save')} icon={<Plus />} variant="primary" />
           <FavoriteToggle pressed={fav} onToggle={() => setFav((f) => !f)} label={t('common.favoriteAdd', { title: 'Present Perfect' })} />
           <FavoriteToggle pressed={false} onToggle={() => {}} label={t('common.favoriteAdd', { title: 'Articles' })} />
         </Specimen>
@@ -251,7 +234,7 @@ export default function UiKitPage() {
 
       <Section id="selection" title={t('uikit.selection')}>
         <Card className="flex flex-col gap-4">
-          <Switch label={t('a11y.highContrast')} checked={settings.highContrast} onChange={(v) => update({ highContrast: v })} />
+          <Switch label={t('a11y.reduceMotion')} checked={settings.reduceMotion} onChange={(v) => update({ reduceMotion: v })} />
           <Switch label={t('a11y.extraTime')} hint={t('a11y.extraTimeHint')} checked={sw} onChange={setSw} />
           <Switch label="Disabled" checked={false} onChange={() => {}} disabled />
           <Checkbox label="Checkbox — I agree" defaultChecked />
@@ -377,7 +360,7 @@ export default function UiKitPage() {
       </Section>
 
       <Section id="nav" title={t('uikit.navigation')}>
-        <p className="text-text-2">TabBar (bottom &lt; 1024 px, top ≥ 1024 px), PageHeader + back, SkipLink (Tab).</p>
+        <p className="text-text-2">SideMenu (left column, stacks on top below 832 px), NewsColumn, PageHeader + back, SkipLink (Tab).</p>
         <Tabs
           label="Passage"
           value={tab}

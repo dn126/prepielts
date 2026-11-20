@@ -6,9 +6,9 @@ import { cn } from '@/lib/cn';
 
 const controlClasses = (invalid?: boolean) =>
   cn(
-    'w-full rounded-xl border bg-surface px-4 text-base text-text placeholder:text-text-2',
-    'min-h-12 transition-colors',
-    invalid ? 'border-error border-2' : 'border-border-strong',
+    'retro-input w-full px-3 text-base placeholder:text-text-2',
+    'min-h-12',
+    invalid && 'border-error',
     'disabled:bg-surface-2 disabled:cursor-not-allowed',
   );
 

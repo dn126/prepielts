@@ -54,26 +54,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Reading the whole passage slowly and carefully before looking at the questions.",
-              "right": "Skim the passage quickly, then read the questions and scan for the answers.",
-              "why": "Reading every word carefully takes far too long."
-            },
-            {
-              "wrong": "Spending ten minutes on one difficult question.",
-              "right": "Guess, mark the question and return to it at the end.",
-              "why": "Each question is worth only one mark."
-            },
-            {
-              "wrong": "Writing *enviroment*, or three words when the limit is two.",
-              "right": "Copy the spelling exactly from the passage and respect the word limit.",
-              "why": "Misspelt answers and answers over the word limit are marked wrong."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "As a rough guide, about **30 correct answers out of 40** is usually enough for band 7 in Academic Reading. The exact conversion can vary slightly between versions of the test."
         }
@@ -185,21 +165,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Scanning for a common word such as *people* or *important*.",
-              "right": "Scan for a distinctive word, a name or a number.",
-              "why": "Common words appear everywhere and are usually paraphrased."
-            },
-            {
-              "wrong": "Choosing an answer as soon as you find a matching word.",
-              "right": "Read the whole sentence around it before answering.",
-              "why": "A matching word can be a trap: the meaning may be different."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Skim first, then scan. A quick skim tells you **where** information is likely to be, so scanning becomes much faster."
         }
@@ -299,21 +264,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Choosing an option because it repeats three words from the passage.",
-              "right": "Check that the option has the same meaning as the passage.",
-              "why": "Repeated words are a common trap."
-            },
-            {
-              "wrong": "Ignoring small words such as *only*, *all*, *some* and *never*.",
-              "right": "Underline qualifiers in the question and look for them in the passage.",
-              "why": "One qualifier can change the answer completely."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Keep a personal list of paraphrase pairs from every practice test. The same pairs, such as *rise / increase* and *not enough / a lack of*, appear again and again."
         }
@@ -409,21 +359,6 @@
             "Look for clues before and after it: definitions, examples, contrasts.",
             "Decide whether its meaning is positive or negative.",
             "Move on after a few seconds."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Stopping at every unknown word.",
-              "right": "Keep reading; return to a word only if a question depends on it.",
-              "why": "Time is limited."
-            },
-            {
-              "wrong": "Guessing from a word that only looks similar, such as reading *sensible* as *sensitive*.",
-              "right": "Check your guess against the context.",
-              "why": "Similar-looking words can have very different meanings."
-            }
           ]
         },
         {
@@ -528,21 +463,6 @@
           "type": "rule",
           "title": "Main idea or supporting detail?",
           "body": "The main idea of a paragraph is usually in the **first or second sentence**, but a **contrast signpost** (*However, …*) can introduce the real point later. Examples and figures are supporting details, so they rarely make good headings."
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Choosing a heading that matches one example in the paragraph.",
-              "right": "Choose the heading that matches the paragraph's main idea.",
-              "why": "Examples are details, not the main idea."
-            },
-            {
-              "wrong": "Ignoring *however* in the middle of a paragraph.",
-              "right": "Read the sentence after *however* carefully.",
-              "why": "It often changes the direction of the paragraph."
-            }
-          ]
         },
         {
           "type": "tip",

@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 test.describe('reading practice', () => {
   test('answer, finish, review and jump to the evidence in the text', async ({ page }) => {
@@ -33,11 +33,12 @@ test.describe('reading practice', () => {
     await expect(page.getByText('Gardens in the Sky')).toBeVisible();
   });
 
-  test('wide screen shows text and questions side by side', async ({ page }) => {
+  test('desktop keeps text and questions in tabs inside the centre column', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto('/reading/passages/story-of-salt');
-    await expect(page.getByRole('tab')).toHaveCount(0);
+    await expect(page.getByRole('tab')).toHaveCount(2);
     await expect(page.getByRole('heading', { name: 'The Story of Salt', level: 2 })).toBeVisible();
+    await page.getByRole('tab', { name: /Сұрақтар/ }).click();
     await expect(page.getByRole('heading', { name: '1–5 сұрақтар' })).toBeVisible();
   });
 });
@@ -85,32 +86,27 @@ test.describe('mock test', () => {
 });
 
 test.describe('axe on reading screens: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        test.slow();
-        await setTheme(page, theme, hc);
-        const label = (s: string) => `${s} (${theme}${hc ? ', hc' : ''})`;
-        await page.goto('/reading/passages/green-roofs');
-        await expect(page.getByRole('timer')).toBeVisible();
-        await expectNoA11yViolations(page, label('passage text'));
-        await page.getByRole('tab', { name: /Сұрақтар/ }).click();
-        await expectNoA11yViolations(page, label('passage questions'));
-        await page.getByRole('button', { name: 'Тестті аяқтау' }).first().click();
-        await page.getByRole('alertdialog').getByRole('button', { name: 'Аяқтау' }).click();
-        await page.getByRole('tab', { name: /Сұрақтар/ }).click();
-        await expectNoA11yViolations(page, label('passage review'));
-        await page.getByRole('button', { name: /Мәтінде көрсету/ }).first().click();
-        await expect(page.locator('mark#evidence-mark')).toBeFocused();
-        await expectNoA11yViolations(page, label('evidence highlighted'));
+  test('retro theme', async ({ page }) => {
+    test.slow();
+    const label = (s: string) => `${s} (retro)`;
+    await page.goto('/reading/passages/green-roofs');
+    await expect(page.getByRole('timer')).toBeVisible();
+    await expectNoA11yViolations(page, label('passage text'));
+    await page.getByRole('tab', { name: /Сұрақтар/ }).click();
+    await expectNoA11yViolations(page, label('passage questions'));
+    await page.getByRole('button', { name: 'Тестті аяқтау' }).first().click();
+    await page.getByRole('alertdialog').getByRole('button', { name: 'Аяқтау' }).click();
+    await page.getByRole('tab', { name: /Сұрақтар/ }).click();
+    await expectNoA11yViolations(page, label('passage review'));
+    await page.getByRole('button', { name: /Мәтінде көрсету/ }).first().click();
+    await expect(page.locator('mark#evidence-mark')).toBeFocused();
+    await expectNoA11yViolations(page, label('evidence highlighted'));
 
-        await page.setViewportSize({ width: 1280, height: 900 });
-        await page.goto('/reading/mock');
-        await expectNoA11yViolations(page, label('mock rules'));
-        await page.getByRole('button', { name: 'Тестті бастау' }).click();
-        await expect(page.getByRole('timer')).toBeVisible();
-        await expectNoA11yViolations(page, label('mock running, wide layout'));
-      });
-    }
-  }
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto('/reading/mock');
+    await expectNoA11yViolations(page, label('mock rules'));
+    await page.getByRole('button', { name: 'Тестті бастау' }).click();
+    await expect(page.getByRole('timer')).toBeVisible();
+    await expectNoA11yViolations(page, label('mock running, desktop'));
+  });
 });

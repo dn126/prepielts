@@ -97,31 +97,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The population has increased in 2015.",
-              "right": "The population increased in 2015.",
-              "why": "A finished time (*in 2015*) needs the past simple."
-            },
-            {
-              "wrong": "Prices have rose sharply.",
-              "right": "Prices have risen sharply.",
-              "why": "Use the past participle (V3): *rise – rose – risen*."
-            },
-            {
-              "wrong": "The town has had a library since ten years.",
-              "right": "The town has had a library for ten years.",
-              "why": "*for* + a length of time; *since* + a starting point."
-            },
-            {
-              "wrong": "The number of students have increased.",
-              "right": "The number of students has increased.",
-              "why": "The subject is *the number* (singular), so use *has*."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "**Writing Task 1:** if the graph shows only past dates (*from 1990 to 2010*), use the past simple. The present perfect fits only when the data reaches the present.\n\n**Writing Task 2:** the present perfect is useful in the introduction to describe a current trend: *In recent decades, remote work has become increasingly common.*"
         }
@@ -315,31 +290,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "I have been knowing him since school.",
-              "right": "I have known him since school.",
-              "why": "*Know* is stative."
-            },
-            {
-              "wrong": "She has been writing four essays this week.",
-              "right": "She has written four essays this week.",
-              "why": "A number of finished items → present perfect simple."
-            },
-            {
-              "wrong": "They have been work here for years.",
-              "right": "They have been working here for years.",
-              "why": "*been* + *-ing* form."
-            },
-            {
-              "wrong": "Unemployment is rising since 2019.",
-              "right": "Unemployment has been rising since 2019.",
-              "why": "*Since* + a period up to now needs a perfect form."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "In a Task 2 introduction, this form shows a long-term ongoing trend: *Governments have been debating this issue for decades.* In Task 1 it is rarely needed."
         }
@@ -495,31 +445,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "By 2010, the figure has doubled.",
-              "right": "By 2010, the figure had doubled.",
-              "why": "*By* + a past year → past perfect."
-            },
-            {
-              "wrong": "When I arrived, the lecture already started.",
-              "right": "When I arrived, the lecture had already started.",
-              "why": "The lecture started before I arrived."
-            },
-            {
-              "wrong": "The price had rose before the crisis.",
-              "right": "The price had risen before the crisis.",
-              "why": "Use the past participle after *had*."
-            },
-            {
-              "wrong": "I had visited Paris last year.",
-              "right": "I visited Paris last year.",
-              "why": "With only one past event and a time, use the past simple."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "*By + year + past perfect* is a strong Task 1 structure: *By 2005, the proportion had fallen to a quarter.* Use it once or twice to show range, not in every sentence."
         }
@@ -666,31 +591,6 @@
             },
             {
               "en": "By 2040, electric cars **may have replaced** most petrol cars."
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "By 2030, the figure will has doubled.",
-              "right": "By 2030, the figure will have doubled.",
-              "why": "After *will* always *have*, never *has*."
-            },
-            {
-              "wrong": "By 2030, the population will have grew.",
-              "right": "By 2030, the population will have grown.",
-              "why": "Use the past participle after *have*."
-            },
-            {
-              "wrong": "By next year, I finish my degree.",
-              "right": "By next year, I will have finished my degree.",
-              "why": "*By* + a future time with a completed action → future perfect."
-            },
-            {
-              "wrong": "When the bridge will have opened, traffic will fall.",
-              "right": "When the bridge has opened (opens), traffic will fall.",
-              "why": "No *will* after *when*."
             }
           ]
         },

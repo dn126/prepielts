@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { expectNoA11yViolations, setTheme } from './helpers';
+import { expectNoA11yViolations } from './helpers';
 
 const EMAIL = 'aru@mail.kz';
 const PASSWORD = 'secret-pass-1';
@@ -23,7 +23,7 @@ test.describe('account', () => {
     await expect(page.getByRole('status').filter({ hasText: 'Деректеріңіз аккаунтқа көшірілді' })).toBeVisible();
     await expect(page.getByText('Аружан')).toBeVisible();
 
-    await page.getByRole('link', { name: /Таңдаулылар/ }).click();
+    await page.locator('main').getByRole('link', { name: /Таңдаулылар/ }).click();
     await expect(page.getByRole('link', { name: /Present Perfect/ })).toBeVisible();
 
     await page.goto('/profile');
@@ -89,21 +89,22 @@ test.describe('profile, search, favourites', () => {
     await page.goto('/profile');
     await page.getByLabel('Мақсатты балл (band)').selectOption('7');
     await expect(page.getByRole('status').filter({ hasText: 'Сақталды' })).toBeVisible();
-    await page.getByRole('switch', { name: 'Жоғары контраст' }).click();
-    await expect(page.locator('html')).toHaveAttribute('data-contrast', 'high');
+    await page.getByRole('switch', { name: 'Анимацияны азайту' }).click();
+    await expect(page.locator('html')).toHaveAttribute('data-motion', 'reduce');
     await page.getByText('Русский').click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Профиль');
     await page.reload();
     await expect(page.getByLabel('Целевой балл (band)')).toHaveValue('7');
-    await expect(page.locator('html')).toHaveAttribute('data-contrast', 'high');
+    await expect(page.locator('html')).toHaveAttribute('data-motion', 'reduce');
   });
 
   test('search finds a lesson and keeps the query in the URL', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: 'Іздеу' }).click();
-    await page.getByLabel('Сабақтарды, мәтіндерді және тапсырмаларды іздеу').fill('passive');
+    await page.getByLabel('Сайттан іздеу').fill('passive');
+    await page.getByRole('button', { name: 'Go!' }).click();
     await expect(page.getByRole('status').filter({ hasText: /Табылды/ })).toBeVisible();
     await expect(page).toHaveURL(/\?q=passive$/);
+    await expect(page.getByLabel('Сабақтарды, мәтіндерді және тапсырмаларды іздеу')).toHaveValue('passive');
     await page.getByRole('link', { name: /^Passive voice: form and use/ }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Passive voice: form and use');
     await page.goBack();
@@ -137,22 +138,17 @@ test.describe('profile, search, favourites', () => {
 });
 
 test.describe('axe on account screens: 0 serious/critical', () => {
-  for (const theme of ['light', 'dark'] as const) {
-    for (const hc of [false, true]) {
-      test(`${theme}${hc ? ' high-contrast' : ''}`, async ({ page }) => {
-        test.slow();
-        await setTheme(page, theme, hc);
-        for (const path of ['/profile', '/search', '/search?q=passive', '/favorites', '/auth/sign-up', '/auth/reset']) {
-          await page.goto(path);
-          await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-          await expectNoA11yViolations(page, `${path} (${theme}${hc ? ', hc' : ''})`);
-        }
-        // form with errors shown
-        await page.goto('/auth/sign-in');
-        await page.getByRole('button', { name: 'Кіру' }).click();
-        await expect(page.getByLabel('Email')).toHaveAttribute('aria-invalid', 'true');
-        await expectNoA11yViolations(page, `/auth/sign-in with errors (${theme}${hc ? ', hc' : ''})`);
-      });
+  test('retro theme', async ({ page }) => {
+    test.slow();
+    for (const path of ['/profile', '/search', '/search?q=passive', '/favorites', '/auth/sign-up', '/auth/reset']) {
+      await page.goto(path);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      await expectNoA11yViolations(page, `${path} (retro)`);
     }
-  }
+    // form with errors shown
+    await page.goto('/auth/sign-in');
+    await page.getByRole('button', { name: 'Кіру' }).click();
+    await expect(page.getByLabel('Email')).toHaveAttribute('aria-invalid', 'true');
+    await expectNoA11yViolations(page, `/auth/sign-in with errors (retro)`);
+  });
 });

@@ -7,6 +7,7 @@ import { LessonList } from '@/components/lesson/LessonList';
 import { TaskList } from '@/components/writing/TaskList';
 import { useCategoryTitle, useEssays, useSectionLessons, useWritingTasks } from '@/data/hooks';
 import { LoadError, PageLoading } from './states';
+import { MemeCard } from '@/components/retro/RetroBits';
 
 /** Writing hub: guides (by category) and practice tasks. */
 export default function WritingPage() {
@@ -62,6 +63,7 @@ export default function WritingPage() {
     <>
       <PageHeader title="Writing" subtitle={t('writing.subtitle')} />
       {body()}
+      <MemeCard headingLevel="h2" className="card mt-6 bg-surface-2 p-3" />
     </>
   );
 }

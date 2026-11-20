@@ -108,31 +108,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Between 2000 to 2010, sales doubled.",
-              "right": "Between 2000 and 2010, sales doubled. / From 2000 to 2010, …",
-              "why": "*between … and*, *from … to*."
-            },
-            {
-              "wrong": "The meeting is in Monday.",
-              "right": "The meeting is on Monday.",
-              "why": "Days take *on*."
-            },
-            {
-              "wrong": "During ten years, prices rose.",
-              "right": "For ten years, prices rose. / Over ten years, …",
-              "why": "A length of time takes *for* or *over*, not *during*."
-            },
-            {
-              "wrong": "I will finish the essay until Friday.",
-              "right": "I will finish the essay by Friday.",
-              "why": "*By* = not later than; *until* = continuing up to."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Vary time expressions in Task 1: *in 2005*, *over the next five years*, *by the end of the period*, *between 2010 and 2015*. Repeating *in* + year in every sentence sounds mechanical."
         }
@@ -310,31 +285,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "The price rose to 10% (meaning: it went up 10 per cent).",
-              "right": "The price rose by 10%.",
-              "why": "*By* = the size of the change; *to* = the final level."
-            },
-            {
-              "wrong": "There was an increase of sales.",
-              "right": "There was an increase in sales.",
-              "why": "*An increase in* + the thing that changed; *an increase of* + the amount."
-            },
-            {
-              "wrong": "The figure stood on 30%.",
-              "right": "The figure stood at 30%.",
-              "why": "*Stand at* a level."
-            },
-            {
-              "wrong": "Gas accounted 40% of the total.",
-              "right": "Gas accounted for 40% of the total.",
-              "why": "*Account for* always has *for*."
-            }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Before you write a trend sentence, ask: is my number the **difference** (*by*) or the **new level** (*to*)? This one check removes the most common factual error in Task 1."
         }
@@ -507,31 +457,6 @@
             {
               "en": "Higher taxes may **result in** lower consumption.",
               "note": "cause → effect"
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "It depends from the weather.",
-              "right": "It depends on the weather.",
-              "why": "*Depend on*."
-            },
-            {
-              "wrong": "Smoking has a negative effect to health.",
-              "right": "Smoking has a negative effect on health.",
-              "why": "*Effect on*, *impact on*."
-            },
-            {
-              "wrong": "Parents are responsible of their children.",
-              "right": "Parents are responsible for their children.",
-              "why": "*Responsible for*."
-            },
-            {
-              "wrong": "This can lead to reduce costs.",
-              "right": "This can lead to reduced costs. / This can reduce costs.",
-              "why": "*To* here is a preposition, so it is followed by a noun or *-ing*, not a base verb."
             }
           ]
         },

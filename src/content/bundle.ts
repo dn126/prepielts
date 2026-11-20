@@ -150,7 +150,7 @@ export function checkBundle(b: ContentBundle): ContentIssue[] {
 
     if (section === 'grammar') {
       const types = new Set(lesson.blocks.map((x) => x.type));
-      for (const need of ['rule', 'examples', 'table', 'mistakes', 'tip'] as const)
+      for (const need of ['rule', 'examples', 'table', 'tip'] as const)
         if (!types.has(need)) add(file, p('blocks'), `grammar lesson needs a "${need}" block`);
       const examples = lesson.blocks.reduce((n, x) => n + (x.type === 'examples' ? x.items.length : 0), 0);
       if (examples < GRAMMAR_RULES.minExamples) add(file, p('blocks'), `needs ≥${GRAMMAR_RULES.minExamples} examples (has ${examples})`);

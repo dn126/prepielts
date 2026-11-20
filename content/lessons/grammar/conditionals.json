@@ -38,15 +38,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "If the government will ban cars, the air will be cleaner.", "right": "If the government bans cars, the air will be cleaner.", "why": "No *will* in the *if* clause." },
-            { "wrong": "Unless people don't recycle, waste will grow.", "right": "Unless people recycle, waste will grow.", "why": "*Unless* already means *if not*; do not add another negative." },
-            { "wrong": "If it rains we will cancel the trip.", "right": "If it rains, we will cancel the trip.", "why": "Use a comma when the *if* clause comes first." },
-            { "wrong": "If prices rise, people buy less next year.", "right": "If prices rise, people will buy less next year.", "why": "A specific future result needs *will* (first conditional)." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Task 2 solution paragraphs love the first conditional: *If governments invest in public transport, fewer people will drive.* It links a cause and an effect clearly."
         }
@@ -136,15 +127,6 @@
             { "en": "If I **were** a teacher, I **would set** less homework." },
             { "en": "If everyone **recycled**, landfill sites **could close**." },
             { "en": "What **would** you **do** if you **lost** your phone?" }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "If I would have more time, I would read more.", "right": "If I had more time, I would read more.", "why": "No *would* in the *if* clause." },
-            { "wrong": "If education was free, more people would study.", "right": "If education were free, more people would study.", "why": "In formal writing use *were* for all persons." },
-            { "wrong": "If people used less plastic, the oceans will be cleaner.", "right": "If people used less plastic, the oceans would be cleaner.", "why": "Second conditional: *would* in the main clause." },
-            { "wrong": "If I won the lottery, I would to buy a house.", "right": "If I won the lottery, I would buy a house.", "why": "No *to* after *would*." }
           ]
         },
         {
@@ -238,15 +220,6 @@
             { "en": "If the railway **had been built**, the town **would be** more prosperous today.", "note": "mixed: past cause, present result" },
             { "en": "We **could have avoided** the delay if we **had checked** the timetable." },
             { "en": "If I **had known** about the scholarship, I **would have applied**." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "If I would have known, I would have helped.", "right": "If I had known, I would have helped.", "why": "No *would* in the *if* clause; use the past perfect." },
-            { "wrong": "If they had trained more, they would won.", "right": "If they had trained more, they would have won.", "why": "Main clause: *would have* + V3." },
-            { "wrong": "If he had studied, he would have pass the exam.", "right": "If he had studied, he would have passed the exam.", "why": "Use the past participle after *have*." },
-            { "wrong": "If I had taken the job, I would have lived in London now.", "right": "If I had taken the job, I would live in London now.", "why": "A present result (*now*) → mixed conditional: *would* + base verb." }
           ]
         },
         {

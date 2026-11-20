@@ -43,15 +43,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "The report was publish last year.", "right": "The report was published last year.", "why": "The passive needs the past participle." },
-            { "wrong": "A new road is building now.", "right": "A new road is being built now.", "why": "Present continuous passive: *is being* + V3." },
-            { "wrong": "The problem has solved.", "right": "The problem has been solved.", "why": "Present perfect passive: *has been* + V3." },
-            { "wrong": "The accident was happened at night.", "right": "The accident happened at night.", "why": "Verbs with no object (*happen, arrive, die, rise*) have no passive." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "Use the passive in Task 1 when the chart is about things, not people: *Most electricity was generated from gas.* In Task 2, it helps to focus on the issue: *More money should be spent on education.*"
         }
@@ -146,15 +137,6 @@
           ]
         },
         {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "First, the farmers is collecting the fruit.", "right": "First, the fruit is collected.", "why": "Focus on the material and use the present simple passive." },
-            { "wrong": "The glass are melted.", "right": "The glass is melted.", "why": "*Glass* is uncountable → singular *is*." },
-            { "wrong": "Then the water is evaporated by itself.", "right": "Then the water evaporates.", "why": "Natural processes with no agent stay active." },
-            { "wrong": "Next, it put into a machine.", "right": "Next, it is put into a machine.", "why": "Do not forget *is / are*." }
-          ]
-        },
-        {
           "type": "tip",
           "body": "A good process report has an overview: *The process consists of six stages, beginning with… and ending with…*. Then describe every stage in order, without skipping any."
         }
@@ -245,15 +227,6 @@
             { "en": "The bridge **is thought to have been** built by Roman engineers.", "note": "*to have been* + V3: an earlier action" },
             { "en": "**It is estimated that** a third of food is wasted.", "note": "a general estimate, often heard in public debate" },
             { "en": "Electric cars **are expected to** become cheaper." }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "It is believed sugar to be harmful.", "right": "It is believed that sugar is harmful.", "why": "After *It is believed* use *that* + clause." },
-            { "wrong": "Prices are expected rise.", "right": "Prices are expected to rise.", "why": "Subject pattern: *are expected to* + verb." },
-            { "wrong": "The castle is said to be built in 1200.", "right": "The castle is said to have been built in 1200.", "why": "For a past action use *to have been* + V3." },
-            { "wrong": "It says that exercise is useful.", "right": "It is said that exercise is useful.", "why": "The impersonal structure is passive: *It is said*." }
           ]
         },
         {
