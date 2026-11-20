@@ -24,7 +24,7 @@ Without `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` the app runs in **demo mo
 | `npm run dev` | dev server |
 | `npm run build` | typecheck + production build (PWA service worker included) |
 | `npm test` | unit tests (Vitest): contrast of all colour tokens, i18n parity, components, helpers |
-| `npm run test:e2e` | Playwright at 390×844 + axe (WCAG 2.1 AA, 0 serious/critical) |
+| `npm run test:e2e` | Playwright at 390×844 + axe (WCAG 2.1 AA, 0 serious/critical); always builds in demo mode, even when `.env.local` has Supabase keys |
 | `npm run icons` | regenerate favicon / PWA icons from `public/logo.svg` |
 | `npm run lint` | ESLint |
 
