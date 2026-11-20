@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1702" viewBox="0 0 1920 1702">
+<rect width="1920" height="1702" fill="#F8FAFC"/>
+<text x="80" y="108" font-family="Manrope, Arial, sans-serif" font-size="48" font-weight="800" fill="#0F172A" >UX Flow — R&amp;W Prep</text>
+<text x="80" y="152" font-family="Manrope, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569" >Каждый сценарий: Запуск → Навигация → Действие → Ввод данных → Обработка → Результат. Номера — экраны на странице Screens.</text>
+<rect x="80" y="176" width="120" height="6" rx="3" fill="#F59E0B"/>
+<text x="80" y="238" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A" >Сценарий 1 — урок грамматики и самопроверка</text>
+<rect x="80" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="100" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >1 · Запуск</text>
+<text x="100" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Главный экран</text>
+<text x="100" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Басты»</text>
+<rect x="100" y="384" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="112" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >01</text>
+<path d="M346 346 H372" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M370 339 L380 346 L370 353 Z" fill="#64748B"/>
+<rect x="380" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="400" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >2 · Навигация</text>
+<text x="400" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Грамматика →</text>
+<text x="400" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Perfect шақтары</text>
+<rect x="400" y="384" width="94" height="30" rx="15" fill="#EFF4FF"/>
+<text x="412" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >02 → 03</text>
+<path d="M646 346 H672" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M670 339 L680 346 L670 353 Z" fill="#64748B"/>
+<rect x="680" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="700" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >3 · Действие</text>
+<text x="700" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Урок Present Perfect,</text>
+<text x="700" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >сохранить в избранное</text>
+<rect x="700" y="384" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="712" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >04</text>
+<path d="M946 346 H972" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M970 339 L980 346 L970 353 Z" fill="#64748B"/>
+<rect x="980" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1000" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >4 · Ввод данных</text>
+<text x="1000" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Ответы в тесте</text>
+<text x="1000" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Өзіңді тексер»</text>
+<rect x="1000" y="384" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1012" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >05</text>
+<path d="M1246 346 H1272" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1270 339 L1280 346 L1270 353 Z" fill="#64748B"/>
+<rect x="1280" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1300" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >5 · Обработка</text>
+<text x="1300" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Проверка; пропуски →</text>
+<text x="1300" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >диалог подтверждения</text>
+<rect x="1300" y="384" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1312" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >05</text>
+<path d="M1546 346 H1572" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1570 339 L1580 346 L1570 353 Z" fill="#64748B"/>
+<rect x="1580" y="262" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1600" y="298" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >6 · Результат</text>
+<text x="1600" y="334" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Балл, разбор с</text>
+<text x="1600" y="360" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >объяснениями, история</text>
+<rect x="1600" y="384" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1612" y="405" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >06</text>
+<text x="80" y="488" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A" >Сценарий 2 — Writing: эссе с автоматической проверкой</text>
+<rect x="80" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="100" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >1 · Запуск</text>
+<text x="100" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Главный экран</text>
+<text x="100" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Басты»</text>
+<rect x="100" y="634" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="112" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >01</text>
+<path d="M346 596 H372" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M370 589 L380 596 L370 603 Z" fill="#64748B"/>
+<rect x="380" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="400" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >2 · Навигация</text>
+<text x="400" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Writing → задание</text>
+<text x="400" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Task 1 / Task 2</text>
+<rect x="400" y="634" width="94" height="30" rx="15" fill="#EFF4FF"/>
+<text x="412" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >07 → 08</text>
+<path d="M646 596 H672" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M670 589 L680 596 L670 603 Z" fill="#64748B"/>
+<rect x="680" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="700" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >3 · Действие</text>
+<text x="700" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Жауап жазу»: таймер</text>
+<text x="700" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >+25 % по настройке</text>
+<rect x="700" y="634" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="712" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >09</text>
+<path d="M946 596 H972" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M970 589 L980 596 L970 603 Z" fill="#64748B"/>
+<rect x="980" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1000" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >4 · Ввод данных</text>
+<text x="1000" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Текст эссе,</text>
+<text x="1000" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >черновик сохраняется</text>
+<rect x="1000" y="634" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1012" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >09</text>
+<path d="M1246 596 H1272" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1270 589 L1280 596 L1270 603 Z" fill="#64748B"/>
+<rect x="1280" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1300" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >5 · Обработка</text>
+<text x="1300" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >14 проверок формы:</text>
+<text x="1300" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >объём, абзацы, стиль</text>
+<rect x="1300" y="634" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1312" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >09</text>
+<path d="M1546 596 H1572" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1570 589 L1580 596 L1570 603 Z" fill="#64748B"/>
+<rect x="1580" y="512" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1600" y="548" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >6 · Результат</text>
+<text x="1600" y="584" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Замечания и ссылки</text>
+<text x="1600" y="610" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >на уроки</text>
+<rect x="1600" y="634" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1612" y="655" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >10</text>
+<text x="80" y="738" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A" >Сценарий 3 — Reading: текст с проверкой и доказательством</text>
+<rect x="80" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="100" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >1 · Запуск</text>
+<text x="100" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Главный экран</text>
+<text x="100" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Басты»</text>
+<rect x="100" y="884" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="112" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >01</text>
+<path d="M346 846 H372" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M370 839 L380 846 L370 853 Z" fill="#64748B"/>
+<rect x="380" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="400" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >2 · Навигация</text>
+<text x="400" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Reading →</text>
+<text x="400" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Gardens in the Sky</text>
+<rect x="400" y="884" width="94" height="30" rx="15" fill="#EFF4FF"/>
+<text x="412" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >11 → 12</text>
+<path d="M646 846 H672" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M670 839 L680 846 L670 853 Z" fill="#64748B"/>
+<rect x="680" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="700" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >3 · Действие</text>
+<text x="700" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Чтение, вкладки</text>
+<text x="700" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Мәтін / Сұрақтар»</text>
+<rect x="700" y="884" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="712" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >12</text>
+<path d="M946 846 H972" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M970 839 L980 846 L970 853 Z" fill="#64748B"/>
+<rect x="980" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1000" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >4 · Ввод данных</text>
+<text x="1000" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >TFNG, заголовки,</text>
+<text x="1000" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >пропуски</text>
+<rect x="1000" y="884" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1012" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >12</text>
+<path d="M1246 846 H1272" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1270 839 L1280 846 L1270 853 Z" fill="#64748B"/>
+<rect x="1280" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1300" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >5 · Обработка</text>
+<text x="1300" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Проверка ответов,</text>
+<text x="1300" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >лимит слов, таймер</text>
+<rect x="1300" y="884" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1312" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >12</text>
+<path d="M1546 846 H1572" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1570 839 L1580 846 L1570 853 Z" fill="#64748B"/>
+<rect x="1580" y="762" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1600" y="798" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >6 · Результат</text>
+<text x="1600" y="834" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Балл и цитата</text>
+<text x="1600" y="860" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Мәтінде көрсету»</text>
+<rect x="1600" y="884" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1612" y="905" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >13</text>
+<text x="80" y="988" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A" >Сценарий 4 — регистрация с переносом данных гостя</text>
+<rect x="80" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="100" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >1 · Запуск</text>
+<text x="100" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Гость: избранное</text>
+<text x="100" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >и пройденные тесты</text>
+<rect x="100" y="1134" width="74" height="30" rx="15" fill="#EFF4FF"/>
+<text x="112" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >01–06</text>
+<path d="M346 1096 H372" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M370 1089 L380 1096 L370 1103 Z" fill="#64748B"/>
+<rect x="380" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="400" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >2 · Навигация</text>
+<text x="400" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Профиль →</text>
+<text x="400" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >«Тіркелу»</text>
+<rect x="400" y="1134" width="94" height="30" rx="15" fill="#EFF4FF"/>
+<text x="412" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >16 → 17</text>
+<path d="M646 1096 H672" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M670 1089 L680 1096 L670 1103 Z" fill="#64748B"/>
+<rect x="680" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="700" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >3 · Действие</text>
+<text x="700" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Заполнение</text>
+<text x="700" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >формы</text>
+<rect x="700" y="1134" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="712" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >17</text>
+<path d="M946 1096 H972" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M970 1089 L980 1096 L970 1103 Z" fill="#64748B"/>
+<rect x="980" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1000" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >4 · Ввод данных</text>
+<text x="1000" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Имя, email,</text>
+<text x="1000" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >пароль дважды</text>
+<rect x="1000" y="1134" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1012" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >17</text>
+<path d="M1246 1096 H1272" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1270 1089 L1280 1096 L1270 1103 Z" fill="#64748B"/>
+<rect x="1280" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1300" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >5 · Обработка</text>
+<text x="1300" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Ошибка → фокус на</text>
+<text x="1300" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >поле; иначе перенос</text>
+<rect x="1300" y="1134" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1312" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >17</text>
+<path d="M1546 1096 H1572" stroke="#64748B" stroke-width="3" fill="none"/>
+<path d="M1570 1089 L1580 1096 L1570 1103 Z" fill="#64748B"/>
+<rect x="1580" y="1012" width="260" height="168" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="1600" y="1048" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >6 · Результат</text>
+<text x="1600" y="1084" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >Профиль и</text>
+<text x="1600" y="1110" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500" fill="#0F172A" >уведомление о переносе</text>
+<rect x="1600" y="1134" width="44" height="30" rx="15" fill="#EFF4FF"/>
+<text x="1612" y="1155" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" >16</text>
+<text x="80" y="1250" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A" >Обработка ошибок — что видит пользователь</text>
+<rect x="80" y="1278" width="1760" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="100" y="1307" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Нет интернета</text>
+<text x="500" y="1307" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >баннер «Интернет байланысы жоқ», открытые уроки доступны офлайн (PWA)</text>
+<rect x="80" y="1330" width="1760" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="100" y="1359" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Не загрузились данные</text>
+<text x="500" y="1359" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >сообщение об ошибке и кнопка «Қайталау»</text>
+<rect x="80" y="1382" width="1760" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="100" y="1411" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Неверная ссылка</text>
+<text x="500" y="1411" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >страница 404 с кнопкой на главную</text>
+<rect x="80" y="1434" width="1760" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="100" y="1463" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Ошибка в форме</text>
+<text x="500" y="1463" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >текст ошибки под полем, фокус на первое неверное поле</text>
+<rect x="80" y="1486" width="1760" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="100" y="1515" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Неверный пароль / email занят</text>
+<text x="500" y="1515" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >сообщение role=&quot;alert&quot; над формой</text>
+<rect x="80" y="1538" width="1760" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="100" y="1567" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" >Время теста вышло</text>
+<text x="500" y="1567" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" >практика — предупреждение; пробный тест — автоматическая сдача</text>
+</svg>
