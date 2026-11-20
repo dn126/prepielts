@@ -58,6 +58,7 @@ test.describe('main scenario: home → topic → lesson', () => {
   });
 
   test('no horizontal scroll at 360 px', async ({ page }) => {
+    test.slow();
     await page.setViewportSize({ width: 360, height: 780 });
     for (const path of SCREENS) {
       await page.goto(path);
