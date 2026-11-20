@@ -11,3 +11,6 @@ test-results
 *.log
 supabase/seed.sql
 supabase/.temp
+
+tsconfig.tsbuildinfo
+neopets-2001.png
