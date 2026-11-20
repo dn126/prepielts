@@ -3,7 +3,7 @@
 **IELTS Reading және Writing дайындығы** — a PWA for IELTS Academic Reading and Writing
 (no Speaking / Listening). Final project for Lab 10–12.
 
-The interface is styled after early-2000s websites: an 820 px three-column page (yellow menu on the left,
+The interface is styled after early-2000s websites: a 1024 px three-column page (yellow menu on the left,
 content in the centre, an olive "news" column on the right), thick black borders, Verdana text, cartoon
 headings, Windows 98 grey buttons, pixel icons and NEW! / FREE! / HOT! badges. Below 832 px the columns
 stack into one. There is a single light theme.

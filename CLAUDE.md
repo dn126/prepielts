@@ -26,7 +26,7 @@ R&W Prep — PWA for IELTS Academic **Reading and Writing only** (never add Spea
 
 ## UI rules (WCAG 2.1 AA is a hard requirement)
 
-- Visual style: early-2000s site (Neopets-era look, nothing copied). One light theme only — no dark or high-contrast themes. 820 px three columns (`SideMenu` yellow `--menu`, `<main>`, `NewsColumn` olive `--news`), stacking below the `retro:` breakpoint (52rem). Thick black borders, radius 0 except the side columns; Verdana/Tahoma text (root 13 px), Comic Sans headings, Chewy logo; buttons use `.retro-btn` (Win98 grey, no shadows/gradients), inputs `.retro-input`.
+- Visual style: early-2000s site (Neopets-era look, nothing copied). One light theme only — no dark or high-contrast themes. 1024 px three columns (180 / fluid / 230) (`SideMenu` yellow `--menu`, `<main>`, `NewsColumn` olive `--news`), stacking below the `retro:` breakpoint (52rem). Thick black borders, radius 0 except the side columns; Verdana/Tahoma text (root 13 px), Comic Sans headings, Chewy logo; buttons use `.retro-btn` (Win98 grey, no shadows/gradients), inputs `.retro-input`.
 - Colours only via tokens in `src/styles/tokens.css`; `tokens.test.ts` enforces 4.5:1 text / 3:1 UI contrast.
 - Retro bits live in `src/components/retro/RetroBits.tsx` (pixel icons from `public/retro`, badges, `MemeCard`); memes are data in `src/content/memes.ts` with pictures in `public/memes`. Animations are CSS, limited to a few iterations, and must respect reduce-motion.
 - New code without comments.

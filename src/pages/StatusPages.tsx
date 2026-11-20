@@ -33,10 +33,10 @@ export function ErrorPage() {
   return (
     <div className="min-h-dvh">
       <SkipLink />
-      <header className="mx-auto max-w-[820px] border-b-[3px] border-frame px-2 py-2">
+      <header className="mx-auto max-w-[1024px] border-b-[3px] border-frame px-2 py-2">
         <Logo />
       </header>
-      <main id="main" tabIndex={-1} className="mx-auto max-w-[820px] px-2 py-6 outline-none">
+      <main id="main" tabIndex={-1} className="mx-auto max-w-[1024px] px-2 py-6 outline-none">
         {is404 ? (
           <NotFoundPage />
         ) : (

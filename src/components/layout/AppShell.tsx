@@ -28,7 +28,7 @@ export function OfflineBanner() {
   if (online) return null;
   return (
     <div role="status" className="sticky top-0 z-40 border-b-2 border-frame bg-warning-soft">
-      <div className="mx-auto flex max-w-[820px] items-center gap-3 px-4 py-2">
+      <div className="mx-auto flex max-w-[1024px] items-center gap-3 px-4 py-2">
         <WifiOff aria-hidden className="size-5 shrink-0 text-warning" />
         <p className="flex-1 text-sm">
           <strong>{t('offline.title')}.</strong> {t('offline.text')}
@@ -60,14 +60,14 @@ export function AppShell() {
     <div className="min-h-dvh">
       <SkipLink />
       <OfflineBanner />
-      <div className="mx-auto w-full max-w-[820px] px-2 pt-2 retro:px-0">
+      <div className="mx-auto w-full max-w-[1024px] px-2 pt-2 retro:px-0">
         <header className="mb-3 flex items-center border-b-[3px] border-frame pb-2">
           <Link to="/" className="no-underline hover:no-underline">
             <Logo decorative />
             <span className="sr-only"> — {t('nav.home')}</span>
           </Link>
         </header>
-        <div className="flex flex-col gap-3 retro:grid retro:grid-cols-[150px_minmax(0,1fr)_190px] retro:items-start">
+        <div className="flex flex-col gap-3 retro:grid retro:grid-cols-[180px_minmax(0,1fr)_230px] retro:items-start">
           <SideMenu />
           <main id="main" tabIndex={-1} className="min-w-0 px-1 outline-none retro:px-0">
             <MigrationNotice />
