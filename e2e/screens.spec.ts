@@ -38,7 +38,7 @@ test.describe('main scenario: home → topic → lesson', () => {
 
   test('writing task: chart with a data table and a link to the guide', async ({ page }) => {
     await page.goto('/writing');
-    await page.getByRole('link', { name: /Average daily journeys/ }).click();
+    await page.getByRole('link', { name: /^Average daily journeys/ }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Task 1 · Сызықтық график');
     await page.getByText('Деректерді кесте түрінде көрсету').click();
     await expect(page.getByRole('region', { name: /Average daily journeys/ }).getByRole('row')).toHaveCount(6);

@@ -4,6 +4,16 @@ import { expectNoA11yViolations } from './helpers';
 const WEAK = "Nowadays people use phones a lot.\nI think it's bad because kids don't sleep.\nIn conclusion, phones are bad.";
 
 test.describe('essay editor', () => {
+  test('Writing hub explains how to write and opens the editor from a task row', async ({ page }) => {
+    await page.goto('/writing');
+    await expect(page.getByRole('heading', { name: /Эссе қалай жазылады/ })).toBeVisible();
+    await page.getByRole('link', { name: 'Task 2 эссе жазу' }).click();
+    await expect(page).toHaveURL(/#writing-task2$/);
+    await page.getByRole('link', { name: /Жазу\s*: Many people now spend several hours/ }).click();
+    await expect(page).toHaveURL(/\/writing\/tasks\/t2-smartphones\/write$/);
+    await expect(page.getByLabel('Сіздің жауабыңыз')).toBeVisible();
+  });
+
   test('task page → write → autosave → reopen the draft → check → results', async ({ page }) => {
     await page.goto('/writing/tasks/t2-smartphones');
     await page.getByRole('link', { name: 'Жауап жазу' }).click();
