@@ -215,6 +215,16 @@ erDiagram
 Animations (twinkling stars, glowing bulb, wiggling sign) are CSS, run at most ~4 s and stop with the
 "reduce motion" setting or the system preference.
 
+## Figma
+
+The Figma file has three pages (Starter plan limit): **UI Kit** (cover, foundations, icons, core, retro and
+forms/feedback/layout components), **Screens** (mobile 390 px flows and desktop 1024 px) and **UX Flow**.
+
+`tools/figma-finish/` is a local development plugin that adds the account, mock-test, status and extra desktop
+screens and fixes the Home screens (pixel-star section titles, HOT/FREE/NEW badges, centred hero, full-height
+mobile frames). Run it in Figma Desktop: *Plugins → Development → Import plugin from manifest…*, pick
+`tools/figma-finish/manifest.json`, then run it in the file. It is safe to run again: it replaces its own sections.
+
 ## Structure
 
 ```
